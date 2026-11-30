@@ -1,0 +1,70 @@
+IB sync: holdings are already live from the Mac (2026-11-30), newer than IB's report (2026-11-27); kept them; 0 new trade(s) saved
+Portfolio as of 2026-11-30
+Value $965.23 · cost $935.83 · P&L $29.40 (+3.1%) · net delta 2 shares · theta $0.00/day · 2/2 positions priced
+
+- GOOGL shares x2: mark $295.16, value $590.32, P&L $29.40 (+5.2%). No target or stop set. YOUR PLAN: HOLD (no target or stop set).
+- CASH shares x374.91: mark $1.00, value $374.91, P&L $0.00 (+0.0%). Cash. YOUR PLAN: HOLD (cash).
+
+ANALYTICS
+Net delta 2 shares-equivalent · daily theta $0.00 (what the book loses per day if nothing moves) · net vega $0.00 per IV point
+
+By ticker: GOOGL 61% (over cap), CASH 39%
+By sector: Communication Services 61% (over cap), Cash 39%
+
+Flags:
+- [info] GOOGL is 61% of the book (cap 40%).
+- [info] Communication Services is 61% of the book (cap 60%).
+
+MARKET ENVIRONMENT (macro gate)
+52/100 · Mixed (vix level 64, vix percentile 15, term structure 43, breadth 64, credit 60)
+
+NEWS (Claude summaries, facts only)
+- GOOGL [positive]: Alphabet shares rose sharply on Monday as AI stocks extended a recovery from a recent selloff. Coverage tied the move to a plan to make Search a 'personal knowledge agent' and to Google overtaking Anthropic in customer spending on the OpenRouter AI model marketplace. Jefferies reiterated its rating and cited Gemini AI momentum.
+  Drivers: Rebound in AI stocks after a recent selloff; Plan to make Search a 'personal knowledge agent'; Gemini AI momentum cited by Jefferies; Google overtook Anthropic in OpenRouter AI model spending
+Claude cost this run: $0.0004
+
+OPPORTUNITIES (candidates to research, not recommendations)
+Scanned 529 of 531 stocks.
+- Watchlist SPCX 137.92: 25.4% above your buy level -> YOUR PLAN: WAIT
+- Watchlist ANT -: no price data (not trading yet?)
+- Watchlist PLTR 168.39: watching (no buy level set) -> YOUR PLAN: WAIT
+Momentum leaders: MRNA (+791% over 12 months), SNDK (+413% over 12 months), MU (+306% over 12 months), DELL (+261% over 12 months), LITE (+198% over 12 months)
+Pullbacks in uptrends: MDT (+9% above its 200-day average, RSI-2 3 after a sharp drop), HRL (+1% above its 200-day average, RSI-2 6 after a sharp drop), KDP (+12% above its 200-day average, RSI-2 6 after a sharp drop), EBAY (+3% above its 200-day average, RSI-2 10 after a sharp drop), BF.B (+5% above its 200-day average, RSI-2 10 after a sharp drop)
+New 52-week highs: MSI (new 52-week high at 546.75), DRI (new 52-week high at 244.26), VRSN (new 52-week high at 323.26), TECH (new 52-week high at 72.88), DIS (new 52-week high at 128.59)
+Unusual volume: MKC (volume 6.7x normal, -3% on the day), DECK (volume 5.7x normal, -4% on the day), MRNA (volume 4.0x normal, +7% on the day)
+  MRNA [positive]: Moderna shares rose 17% over the week ending November 28, outpacing the Nasdaq 100, amid a broader market rally and a rotation into biotech stocks. Coverage highlights the company's push to build a diversified oncology business beyond intismeran, with kidney cancer data on that vaccine possibly arriving by year-end and a melanoma filing also referenced. A TheStreet headline also notes a Goldman Sachs signal on the stock's 675% run.
+  SNDK [positive]: Sandisk shares rose on Monday, November 30, 2026, as memory and storage stocks rallied broadly ahead of Nvidia CEO Jensen Huang's congressional hearings. Headlines cite a 5% gain for Sandisk and a Citi view that NAND demand is not slowing. The general market was mixed, and the rebound followed a weak November for investors.
+  MU [positive]: Micron shares rose about 8% on Monday, November 30, 2026, as memory stocks rallied ahead of Jensen Huang's Congressional hearings. Citi said it sees no slowdown in NAND demand, which headlines describe as good news for Micron.
+  DELL [positive]: Dell Technologies shares rose 5.86% on November 30, 2026, as AI server demand rebounded after a post-earnings slide, according to a GuruFocus report. The report cites a $132 billion backlog, record revenue of $54.9 billion, and $202 billion in full-year guidance. Broader market headlines that day centered on Nvidia and AI chip competition, which were not specific to Dell.
+  LITE [positive]: Lumentum (LITE) rose 5.40% on November 30, 2026, as optical networking stocks joined a broader AI hardware rebound, according to GuruFocus. The same day, Insider Monkey described a recent pullback in the stock and characterized the company as an AI photonics leader.
+  SPCX [neutral]: SpaceX (SPCX) shares rose after SpaceX and the Pentagon denied a report that Iran used Starlink to strike a U.S. base. Separately, reports said merger talks with Tesla (TSLA) were advancing toward a possible agreement by year-end, and SPCX slipped on that news. Commentary also covered possible regulatory obstacles to a merger and the stock's inclusion in Renaissance Technologies' holdings.
+  PLTR [neutral]: Palantir shares have fallen about 19% over the past month and are down this year, despite a record quarter and what one article describes as the fastest growth in its history as a public company. Coverage also cites rising dilution, slowing bookings, and insider buying, and one article reports a 40% upside figure attributed to Wall Street.
+
+ROTATION (follow the money)
+Strongest stocks you don't own: MRNA (98), TGT (92), PANW (90), MSI (86), DRI (82)
+Status: 8-fund plan: GOOGL held (switch not armed yet), -12.1% vs 200-day
+
+AUTOPILOT (practice account): off (add ALPACA_AUTO_KEY / ALPACA_AUTO_SECRET to turn on the practice autopilot)
+
+WINS & LOSSES
+Locked-in (realized) -132.26 from 9 win(s) / 25 loss(es), win rate 26%; fees 34.52
+Open (not locked in) +29.40 · total -102.86
+
+SWAP SCORECARD (bought stock vs sold stock since the idea; + means the swap helped)
+- 2026-11-05 ASML -> MRK [yes]: -0.3 pts after 25 day(s)
+- 2026-11-05 DIS -> MRNA [yes]: -8.7 pts after 25 day(s)
+- 2026-11-05 LRCX -> TXN [yes]: -4.7 pts after 25 day(s)
+- 2026-11-05 QQQ -> CNC [yes]: -12.0 pts after 25 day(s)
+- 2026-11-10 MRNA -> TGT [yes]: +8.5 pts after 20 day(s)
+- 2026-11-12 CNC -> BEN [yes]: +2.0 pts after 18 day(s)
+- 2026-11-12 MRK -> VTRS [yes]: +1.8 pts after 18 day(s)
+- 2026-11-16 TGT -> HUM [partly]: -17.1 pts after 14 day(s)
+- 2026-11-18 VTRS -> CPAY [partly]: -0.9 pts after 12 day(s)
+
+YOU vs S&P 500 (same buys and sells made in SPY, since 2026-03-27): your stocks 942.41 vs 1,043.98 -> -101.57
+3 of 9 swap ideas are ahead; average edge -3.5 pts
+
+ALERTS (2)
+- [info] NEW GOOGL is 61% of the book (cap 40%). -> YOUR PLAN: REVIEW
+- [info] NEW Communication Services is 61% of the book (cap 60%). -> YOUR PLAN: REVIEW
+Notifier: sent

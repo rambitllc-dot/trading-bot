@@ -1,14 +1,14 @@
 {
- "id": "2026-11-27T21:32:44Z",
- "asof": "2026-11-27",
+ "id": "2026-11-30T21:32:33Z",
+ "asof": "2026-11-30",
  "strategy": "themes",
  "funds": {
   "GOOGL": {
    "armed": false,
    "in": true,
-   "close": 274.9599914550781,
-   "ma200": 335.8841963195801,
-   "gap": -18.138455316467194
+   "close": 295.1600036621094,
+   "ma200": 335.81799682617185,
+   "gap": -12.107151358272239
   }
  },
  "in_funds": [
@@ -16,38 +16,9 @@
  ],
  "out_funds": [],
  "fallback": "SGOV",
- "equity": 934.2199993896485,
- "cash": 13.33,
- "sells": [
-  {
-   "ticker": "PAVE",
-   "reason": "not part of the 8-fund plan"
-  },
-  {
-   "ticker": "SPYM",
-   "reason": "not part of the 8-fund plan"
-  },
-  {
-   "ticker": "PPA",
-   "reason": "not part of the 8-fund plan"
-  },
-  {
-   "ticker": "AIQ",
-   "reason": "not part of the 8-fund plan"
-  },
-  {
-   "ticker": "NLR",
-   "reason": "not part of the 8-fund plan"
-  },
-  {
-   "ticker": "XLV",
-   "reason": "not part of the 8-fund plan"
-  },
-  {
-   "ticker": "CIBR",
-   "reason": "not part of the 8-fund plan"
-  }
- ],
+ "equity": 965.2300073242188,
+ "cash": 374.91,
+ "sells": [],
  "buys": [
   {
    "ticker": "GOOGL",
@@ -59,79 +30,16 @@
  "deposit_candidates": [],
  "earnings_soon": {},
  "storm": true,
- "weather": "STORM: S&P 500 (SPY 728.32) is -0.4% vs its 200-day average (730.98). Money waits in SGOV until SPY closes 2%+ above the average (745.60) 2 days in a row.",
+ "weather": "STORM: S&P 500 (SPY 732.92) is +0.2% vs its 200-day average (731.27). Money waits in SGOV until SPY closes 2%+ above the average (745.89) 2 days in a row.",
  "holdings": [
   {
-   "ticker": "AIQ",
-   "value": 110.95999908447266,
-   "pnl": 0.2989990844726549,
-   "pnl_pct": 0.2701937308289776,
-   "entry_price": 55.3305,
-   "mark": 55.47999954223633,
-   "entry_date": "2026-11-23"
-  },
-  {
-   "ticker": "CIBR",
-   "value": 97.69000244140625,
-   "pnl": 2.229502441406254,
-   "pnl_pct": 2.335523532148118,
-   "entry_price": 95.4605,
-   "mark": 97.69000244140625,
-   "entry_date": "2026-11-23"
-  },
-  {
-   "ticker": "NLR",
-   "value": 80.5999984741211,
-   "pnl": -0.14050152587890352,
-   "pnl_pct": -0.1740161701734613,
-   "entry_price": 80.7405,
-   "mark": 80.5999984741211,
-   "entry_date": "2026-11-23"
-  },
-  {
-   "ticker": "PAVE",
-   "value": 104.5999984741211,
-   "pnl": 1.3645984741210953,
-   "pnl_pct": 1.3218319240503695,
-   "entry_price": 51.6177,
-   "mark": 52.29999923706055,
-   "entry_date": "2026-11-23"
-  },
-  {
-   "ticker": "PPA",
-   "value": 156.3800048828125,
-   "pnl": 4.084504882812496,
-   "pnl_pct": 2.681960322407751,
-   "entry_price": 152.2955,
-   "mark": 156.3800048828125,
-   "entry_date": "2026-11-23"
-  },
-  {
-   "ticker": "SGOV",
-   "value": 100.70999908447266,
-   "pnl": -1.5233009155273436,
-   "pnl_pct": -1.4900242049580161,
-   "entry_price": 102.2333,
-   "mark": 100.70999908447266,
-   "entry_date": "2026-11-25"
-  },
-  {
-   "ticker": "SPYM",
-   "value": 85.75,
-   "pnl": 0.24150000000000205,
-   "pnl_pct": 0.28242806270721865,
-   "entry_price": 85.5085,
-   "mark": 85.75,
-   "entry_date": "2026-11-23"
-  },
-  {
-   "ticker": "XLV",
-   "value": 184.1999969482422,
-   "pnl": 4.58449694824219,
-   "pnl_pct": 2.552394948232302,
-   "entry_price": 179.6155,
-   "mark": 184.1999969482422,
-   "entry_date": "2026-11-23"
+   "ticker": "GOOGL",
+   "value": 590.3200073242188,
+   "pnl": 29.399407324218714,
+   "pnl_pct": 5.241277878583656,
+   "entry_price": 280.4603,
+   "mark": 295.1600036621094,
+   "entry_date": "2026-11-30"
   }
  ],
  "source": "positions.json (synced from IB)"
