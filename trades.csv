@@ -52,3 +52,5 @@ time_utc,strategy,side,symbol,qty,price,strategy_cash_after
 2026-11-27 14:31,Amazon trend (200 day),SELL,AMZN,0.40002091,249.53,100.33
 2026-11-27 14:31,Tesla trend (200 day),SELL,TSLA,0.20372144,393.25,80.52
 2026-11-27 14:31,Anthropic gradual buy ($25 a week for 4 weeks),BUY,ANT,0.29112302,85.84,50.02
+2026-11-30 14:31,Amazon trend (200 day),BUY,AMZN,0.38844435,256.95,0.52
+2026-11-30 14:31,Tesla trend (200 day),BUY,TSLA,0.19218865,416.78,0.42
