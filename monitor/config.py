@@ -103,7 +103,7 @@ STRATEGY = "themes"
 # Nov 27 2026, your choice: the whole account in Alphabet (Google), held with no protection (no switch).
 # The 8-fund plan (Nov 23-27) was: {"SPYM": "S&P 500", "SMH": "Chips (semiconductors)", "CIBR": "Cybersecurity",
 #   "AIQ": "AI", "PAVE": "Power & infrastructure", "PPA": "Defense", "XLV": "Health care", "NLR": "Nuclear"}
-THEME_FUNDS = {"GOOGL": "Alphabet (Google)", "ANT": "Anthropic"}  # Dec 1: Anthropic added (1 share from SGOV + cash)
+THEME_FUNDS = {"GOOGL": "Alphabet (Google)"}  # Dec 1: Anthropic (ANT) added, then put on hold: wait for a lower price
 # New money (and SGOV, when cash + SGOV covers a share) buys more of whichever holding is smaller in value.
 FUND_SWITCH = False  # True = each holding gets its own 200-day switch (monitor/funds.py); False = just hold
 PARK_SPARE_CASH = False  # True = spare cash goes into SGOV; False = it stays as cash (all-in Google, Nov 27)

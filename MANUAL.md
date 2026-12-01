@@ -10,10 +10,9 @@ A plain-English guide to how your trading system works, how to turn it on and of
 
 Every rule below serves these three goals, in this order.
 
-## Current strategy: Google + Anthropic (since Dec 1, 2026)
+## Current strategy: Google; Anthropic on hold (since Dec 1, 2026)
 
-- Holdings: Alphabet (GOOGL) and Anthropic (ANT), whole shares, no protection (no stops, no switch).
-- Dec 1: 1 ANT bought with the SGOV share + cash.
+- Holdings: Alphabet (GOOGL), whole shares, no protection (no stops, no switch). Anthropic (ANT) is on hold: you'll wait for a lower price. To add it, put it back in `THEME_FUNDS`.
 - New money buys more of **whichever holding is smaller in value**; if cash alone is short but cash + SGOV covers a share, just enough SGOV is sold.
 - Settings: `THEME_FUNDS` in `monitor/config.py`.
 
