@@ -196,4 +196,4 @@ VOL_SIZING = True           # steadier stocks get more money, jumpy ones less (0
 VOL_SIZE_MIN, VOL_SIZE_MAX = 0.5, 1.5
 MAX_POSITION_PCT = 35       # no single buy larger than this share of the account
 
-PARKING = {PARK_FUND, "SGOV", INDEX_FUND} | set(THEME_FUNDS)  # funds that hold idle money: not one of the 5 stock slots, no stop, never ranked
+PARKING = {PARK_FUND, "SGOV", INDEX_FUND} | set(THEME_FUNDS) | set(HOLD_ONLY)  # held funds/stocks: no stops, labels or swaps; never ranked

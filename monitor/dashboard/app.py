@@ -177,10 +177,11 @@ def current_book():
         if b["asset_type"] != "shares":
             continue
         e = evening.get(b["ticker"], {})
+        held_only = b["ticker"] in config.PARKING or config.STRATEGY != "stocks"  # just held: no stop or target
         out.append({**b, "mark": e.get("mark") or b.get("entry_price"),
-                    "stop_price": b.get("stop_price") or e.get("stop_price")
-                    or (b.get("entry_price") or 0) * (1 - config.TRAIL_PCT / 100),
-                    "target_price": b.get("target_price") or e.get("target_price")})
+                    "stop_price": None if held_only else (b.get("stop_price") or e.get("stop_price")
+                                                         or (b.get("entry_price") or 0) * (1 - config.TRAIL_PCT / 100)),
+                    "target_price": None if held_only else (b.get("target_price") or e.get("target_price"))})
     cash = sum(b.get("contracts") or 0 for b in book if b["asset_type"] == "cash")
     return out, cash
 
