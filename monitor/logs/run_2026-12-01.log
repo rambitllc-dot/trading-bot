@@ -1,0 +1,73 @@
+IB sync: 2 position(s) as of 2026-11-30 (GOOGL, SGOV), cash 30.08; 11 new trade(s) saved
+Portfolio as of 2026-12-01
+Value $1,016.27 · cost $983.50 · P&L $32.77 (+3.3%) · net delta 4 shares · theta $0.00/day · 3/3 positions priced
+
+- GOOGL shares x3: mark $295.16, value $885.48, P&L $33.79 (+4.0%). No target or stop set. YOUR PLAN: HOLD (no target or stop set).
+- SGOV shares x1: mark $100.71, value $100.71, P&L -$1.01 (-1.0%). No target or stop set. YOUR PLAN: HOLD (no target or stop set).
+- CASH shares x30.08: mark $1.00, value $30.08, P&L $0.00 (+0.0%). Cash. YOUR PLAN: HOLD (cash).
+
+ANALYTICS
+Net delta 4 shares-equivalent · daily theta $0.00 (what the book loses per day if nothing moves) · net vega $0.00 per IV point
+
+By ticker: GOOGL 87% (over cap), SGOV 10%, CASH 3%
+By sector: Communication Services 87% (over cap), Ultrashort Bond (ETF) 10%, Cash 3%
+
+Flags:
+- [info] GOOGL is 87% of the book (cap 40%).
+- [info] Communication Services is 87% of the book (cap 60%).
+
+MARKET ENVIRONMENT (macro gate)
+54/100 · Mixed (vix level 66, vix percentile 17, term structure 52, breadth 64, credit 60)
+
+NEWS (Claude summaries, facts only)
+- GOOGL [neutral]: Headlines tied to Alphabet on Dec 1, 2026 were mainly commentary: Motley Fool pieces noted that Berkshire Hathaway holds Alphabet among its largest positions, and a TIKR headline said Google leads the field in an AI legal-task comparison. Asian tech stocks rose on an AI-led rebound, but no headline reported a company-specific Alphabet event such as earnings, a product launch, or a legal ruling.
+  Drivers: Berkshire Hathaway holds Alphabet as a large position; AI-driven rebound in Asian tech stocks; TIKR says Google leads an AI legal-task comparison
+- SGOV [neutral]: A 24/7 Wall St. article frames SGOV as a monthly-income option for covering Medicare Part B premiums, noting that only one of three funds holds up in every calendar month. A Daily Upside article says a forthcoming ETF may need to show investor demand for very short-duration cash alternatives, amid competition in that space. Neither headline reports a company-specific event for SGOV.
+  Drivers: Cash-alternative product competition; Short-duration fund demand; Medicare premium income framing
+Claude cost this run: $0.0007
+
+OPPORTUNITIES (candidates to research, not recommendations)
+Scanned 529 of 531 stocks.
+- Watchlist SPCX 137.92: 25.4% above your buy level -> YOUR PLAN: WAIT
+- Watchlist ANT -: no price data (not trading yet?)
+- Watchlist PLTR 168.39: watching (no buy level set) -> YOUR PLAN: WAIT
+Momentum leaders: MRNA (+791% over 12 months), SNDK (+519% over 12 months), MU (+306% over 12 months), DELL (+261% over 12 months), LITE (+198% over 12 months)
+Pullbacks in uptrends: MDT (+9% above its 200-day average, RSI-2 3 after a sharp drop), HRL (+1% above its 200-day average, RSI-2 6 after a sharp drop), KDP (+12% above its 200-day average, RSI-2 6 after a sharp drop), EBAY (+3% above its 200-day average, RSI-2 10 after a sharp drop), BF.B (+5% above its 200-day average, RSI-2 10 after a sharp drop)
+New 52-week highs: MSI (new 52-week high at 546.75), DRI (new 52-week high at 244.26), VRSN (new 52-week high at 323.26), TECH (new 52-week high at 72.88), DIS (new 52-week high at 128.59)
+Unusual volume: MKC (volume 6.8x normal, -3% on the day), DECK (volume 5.7x normal, -4% on the day), MRNA (volume 4.0x normal, +7% on the day), VYLR (volume 3.1x normal, -4% on the day)
+  MRNA [positive]: Moderna shares rose about 17% in the week to November 28, outpacing the Nasdaq 100 as money rotated into biotech, and headlines describe a stock up more than 700% over 12 months. Coverage highlights kidney cancer data on intismeran, which Moderna shares with Merck, that could come as soon as year-end, along with a melanoma filing and a broader oncology pipeline.
+  SNDK [positive]: SanDisk (SNDK) stock rose nearly 40% over three sessions as AI memory demand returned, according to BeInCrypto, and Yahoo Finance reported memory chip stocks extending gains ahead of Nvidia CEO Jensen Huang's congressional hearings. Morningstar expects memory chip prices to peak in 2028 and then fall more than 75% by 2031, while Citi sees no slowdown in NAND demand.
+  MU [neutral]: Micron (MU) appeared in several headlines over Nov 30 to Dec 1, 2026. Coverage cited memory chip prices expected to peak in 2028 per Morningstar, analyst expectations that Micron's capital spending will rise about 78% to $54 billion, and a Motley Fool piece on share buybacks ahead of Dec. 9. MU also ended November in the red, per Stocktwits.
+  DELL [positive]: Dell shares rose 5.86% on November 30 as its AI server business rebounded from a post-earnings slide. Coverage cited record $54.9 billion revenue, a $132 billion backlog, and $202 billion in full-year guidance.
+  LITE [neutral]: Lumentum (LITE) shares rose 5.40% on November 30 as optical networking names joined an AI hardware rebound, according to GuruFocus, which cites Nvidia's earlier investment in the group. Peer Coherent has fallen about 40% over six months despite record revenue, with a cash flow concern cited as the spur for investor selling. A Stocktwits item on Marvell says a Lumentum acquisition is in focus ahead of Marvell's Q3 results.
+  SPCX [neutral]: SpaceX (SPCX) rallied on Monday alongside Tesla, according to Investor's Business Daily. Benzinga reported that a five-director group is overseeing discussions on a possible $3.5 trillion merger between SpaceX and Tesla. A Motley Fool piece said SpaceX's performance so far is in line with other big IPOs.
+  PLTR [neutral]: Palantir shares have slid roughly 19% over the past month despite a record quarter and the fastest growth in its history as a public company. Bernstein and Stifel issued buy-rated calls, with new price targets implying upside of 22% and 63%, while the stock is still down for 2026 and trades below $175.
+
+ROTATION (follow the money)
+Strongest stocks you don't own: MRNA (98), TGT (92), PANW (90), MSI (86), DRI (82)
+Status: 8-fund plan: GOOGL held (switch not armed yet), -12.1% vs 200-day
+
+AUTOPILOT (practice account): off (add ALPACA_AUTO_KEY / ALPACA_AUTO_SECRET to turn on the practice autopilot)
+
+WINS & LOSSES
+Locked-in (realized) -118.85 from 16 win(s) / 27 loss(es), win rate 37%; fees 38.40
+Open (not locked in) +32.77 · total -86.08
+
+SWAP SCORECARD (bought stock vs sold stock since the idea; + means the swap helped)
+- 2026-11-05 ASML -> MRK [yes]: -0.3 pts after 26 day(s)
+- 2026-11-05 DIS -> MRNA [yes]: -8.7 pts after 26 day(s)
+- 2026-11-05 LRCX -> TXN [yes]: -4.7 pts after 26 day(s)
+- 2026-11-05 QQQ -> CNC [yes]: -12.0 pts after 26 day(s)
+- 2026-11-10 MRNA -> TGT [yes]: +8.5 pts after 21 day(s)
+- 2026-11-12 CNC -> BEN [yes]: +2.0 pts after 19 day(s)
+- 2026-11-12 MRK -> VTRS [yes]: +1.8 pts after 19 day(s)
+- 2026-11-16 TGT -> HUM [partly]: -17.1 pts after 15 day(s)
+- 2026-11-18 VTRS -> CPAY [partly]: -0.9 pts after 13 day(s)
+
+YOU vs S&P 500 (same buys and sells made in SPY, since 2026-03-27): your stocks 1,016.27 vs 1,090.98 -> -74.71
+3 of 9 swap ideas are ahead; average edge -3.5 pts
+
+ALERTS (2)
+- [info] GOOGL is 87% of the book (cap 40%). -> YOUR PLAN: REVIEW
+- [info] Communication Services is 87% of the book (cap 60%). -> YOUR PLAN: REVIEW
+Notifier: sent
