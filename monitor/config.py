@@ -104,7 +104,9 @@ STRATEGY = "themes"
 # The 8-fund plan (Nov 23-27) was: {"SPYM": "S&P 500", "SMH": "Chips (semiconductors)", "CIBR": "Cybersecurity",
 #   "AIQ": "AI", "PAVE": "Power & infrastructure", "PPA": "Defense", "XLV": "Health care", "NLR": "Nuclear"}
 THEME_FUNDS = {"GOOGL": "Alphabet (Google)"}  # Dec 1: Anthropic (ANT) added, then put on hold: wait for a lower price
-HOLD_ONLY = {"ANT"}  # kept as is: never sold or bought by the bot (1 ANT bought Dec 1 at $109.97, before the hold)
+HOLD_ONLY = {"ANT"}  # never sold by the bot (1 ANT bought Dec 1 at $109.97)
+# Buy-below orders: while the price is under this level, new money buys this stock instead of the usual holding.
+BUY_BELOW = {"ANT": 100.0}  # Dec 1: Anthropic only below $100
 # New money (and SGOV, when cash + SGOV covers a share) buys more of whichever holding is smaller in value.
 FUND_SWITCH = False  # True = each holding gets its own 200-day switch (monitor/funds.py); False = just hold
 PARK_SPARE_CASH = False  # True = spare cash goes into SGOV; False = it stays as cash (all-in Google, Nov 27)

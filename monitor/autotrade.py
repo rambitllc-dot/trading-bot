@@ -410,14 +410,23 @@ def themes_round(client, p, state, today):
         lines.append(f"🟢 BUY {t} ({config.THEME_FUNDS[t]}) with ~${dollars:,.2f}" + (f" at {fill:,.2f}" if fill else ""))
     now_held = {x["symbol"]: x for x in client.positions()}
     if not config.FUND_SWITCH and in_funds and all(t in now_held for t in in_funds):
-        # every holding bought: new money (and SGOV) buys more of whichever holding is smallest in value
+        # every holding bought: new money (and SGOV) buys more of whichever holding is smallest in value,
+        # unless a buy-below stock (BUY_BELOW) is under its price: then it buys that instead
         t = min(in_funds, key=lambda k: float(now_held[k]["market_value"]))
-        cash = float(client.account()["cash"])
         px = price(t) if callable(price) else None
+        for b, limit in getattr(config, "BUY_BELOW", {}).items():
+            bpx = price(b) if callable(price) else None
+            if bpx and bpx < limit:
+                if state.get("buy_below_note", {}).get(b) != today:
+                    state.setdefault("buy_below_note", {})[b] = today
+                    lines.append(f"🎯 {b} is ${bpx:,.2f}, below your ${limit:,.0f} level: new money buys {b} now")
+                t, px = b, bpx
+                break
+        cash = float(client.account()["cash"])
         sg = now_held.get(safe)
         sg_ok = sg is not None and state["bought"].get(safe) != today and float(sg["qty"]) >= 1
         sg_val = float(sg["market_value"]) if sg_ok else 0.0
-        if (t in now_held and px and cash - 1 < px * 1.01 <= cash - 1 + sg_val
+        if ((t in now_held or t in getattr(config, "BUY_BELOW", {})) and px and cash - 1 < px * 1.01 <= cash - 1 + sg_val
                 and skip.get("more-" + t) != today):  # cash alone is short, cash + SGOV is enough: sell just enough SGOV
             sg_px = float(sg["current_price"]) or 100.0
             qty = min(int(float(sg["qty"])), math.ceil((px * 1.01 - (cash - 1)) / sg_px))
@@ -429,7 +438,8 @@ def themes_round(client, p, state, today):
             except AlpacaError as e:
                 skip["more-" + t] = today
                 lines.append(f"⚠️ Couldn't sell {safe} to buy more {t}: {str(e)[:120]}")
-        if t in now_held and px and cash - 1 >= px and skip.get("more-" + t) != today:
+        if ((t in now_held or t in getattr(config, "BUY_BELOW", {})) and px and cash - 1 >= px
+                and skip.get("more-" + t) != today):
             try:
                 o = wait_filled(client, client.buy(t, round(cash - 1, 2)))
                 state["bought"][t] = today

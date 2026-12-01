@@ -586,3 +586,19 @@ class GoogleAnthropicTest(unittest.TestCase):
         config.THEME_FUNDS = {"GOOGL": "Alphabet (Google)"}
         self.assertEqual(autotrade.execute(client=self.client(ib)), "8-fund plan: nothing to do")
         self.assertEqual(ib.pos["ANT"][0], 1)
+
+
+    def test_buy_below_level(self):
+        self.addCleanup(setattr, config, "HOLD_ONLY", getattr(config, "HOLD_ONLY", set()))
+        self.addCleanup(setattr, config, "BUY_BELOW", getattr(config, "BUY_BELOW", {}))
+        config.HOLD_ONLY, config.BUY_BELOW = {"ANT"}, {"ANT": 100.0}
+        config.THEME_FUNDS = {"GOOGL": "Alphabet (Google)"}
+        autotrade.save_json(autotrade.PLAN_FILE, plan())
+        ib = FakeIB({"GOOGL": 290.0, "ANT": 105.0}, cash=300.0, holdings={"GOOGL": [3, 284.0], "ANT": [1, 109.97]})
+        autotrade.execute(client=self.client(ib))
+        self.assertEqual((ib.pos["GOOGL"][0], ib.pos["ANT"][0]), (4, 1))      # ANT at $105: money buys Google
+        ib2 = FakeIB({"GOOGL": 290.0, "ANT": 98.0}, cash=300.0, holdings={"GOOGL": [3, 284.0], "ANT": [1, 109.97]})
+        autotrade.save_json(autotrade.STATE_FILE, {})
+        msg = autotrade.execute(client=self.client(ib2))
+        self.assertEqual((ib2.pos["GOOGL"][0], ib2.pos["ANT"][0]), (3, 4))    # ANT at $98: money buys Anthropic
+        self.assertIn("below your $100", msg)
