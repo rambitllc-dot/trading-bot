@@ -23,21 +23,24 @@
       "trades": 1
     },
     "spy_trend": {
-      "cash": 93.95,
+      "cash": 0.48,
       "pos": {
-        "SPY": 0.0
+        "SPY": 0.127021444
       },
-      "trades": 2
+      "trades": 3,
+      "bought_on": {
+        "SPY": "2026-12-01"
+      }
     },
     "mix": {
-      "cash": 10.62,
+      "cash": 11.88,
       "pos": {
-        "SPY": 0.078751065,
+        "SPY": 0.077041419,
         "GLD": 0.054830186,
         "BTC/USD": 0.0001271702775
       },
-      "trades": 3,
-      "last_rebalance": "2026-11"
+      "trades": 4,
+      "last_rebalance": "2026-12"
     },
     "momentum": {
       "cash": 0.51,
@@ -45,7 +48,7 @@
         "SPY": 0.131257107
       },
       "trades": 1,
-      "last_rebalance": "2026-11"
+      "last_rebalance": "2026-12"
     },
     "rsi_dip": {
       "cash": 97.59,
@@ -63,7 +66,7 @@
         "XLE": 1.470049351
       },
       "trades": 1,
-      "last_rebalance": "2026-11"
+      "last_rebalance": "2026-12"
     },
     "aapl_hold": {
       "cash": 0.51,
@@ -145,21 +148,31 @@
       }
     },
     "sp500_momentum": {
-      "cash": 0.7,
+      "cash": 0.26,
       "pos": {
         "MRNA": 0.042723642,
         "SNDK": 0.008869872,
-        "LITE": 0.014733025,
+        "LITE": 0.0,
         "MU": 0.011623388,
         "DELL": 0.024357936,
         "STX": 0.016320962,
         "WDC": 0.028550727,
-        "VLO": 0.025488988,
-        "APA": 0.2063248,
-        "MPC": 0.023229374
+        "VLO": 0.0,
+        "APA": 0.0,
+        "MPC": 0.0,
+        "OKTA": 0.042994769,
+        "PANW": 0.02318667,
+        "HPE": 0.19978142,
+        "AMD": 0.020971383
       },
-      "trades": 10,
-      "last_rebalance": "2026-11"
+      "trades": 18,
+      "last_rebalance": "2026-12",
+      "bought_on": {
+        "OKTA": "2026-12-01",
+        "PANW": "2026-12-01",
+        "HPE": "2026-12-01",
+        "AMD": "2026-12-01"
+      }
     },
     "rsp_hold": {
       "cash": 0.51,
@@ -220,7 +233,7 @@
       "last_buy": "2026-11-27"
     }
   },
-  "last_check_utc": "2026-12-01 14:01",
+  "last_check_utc": "2026-12-01 14:31",
   "bets": {
     "live_from": "2026-11-02T18:40:20Z",
     "signals": {
@@ -297,7 +310,7 @@
         "live_mdd": -0.9904760977888508
       }
     },
-    "last_t": "2026-12-01T13:45:00Z"
+    "last_t": "2026-12-01T14:15:00Z"
   },
   "spacex_watch": {
     "spy_at_ipo": 737.01,
