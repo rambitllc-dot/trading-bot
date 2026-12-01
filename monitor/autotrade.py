@@ -408,11 +408,12 @@ def themes_round(client, p, state, today):
         fill = _price(o)
         log("BUY", t, dollars, fill, f"8-fund plan: {config.THEME_FUNDS[t]}")
         lines.append(f"🟢 BUY {t} ({config.THEME_FUNDS[t]}) with ~${dollars:,.2f}" + (f" at {fill:,.2f}" if fill else ""))
-    if len(config.THEME_FUNDS) == 1 and in_funds:  # single holding: new money (and SGOV) buys more of it
-        t = in_funds[0]
+    now_held = {x["symbol"]: x for x in client.positions()}
+    if not config.FUND_SWITCH and in_funds and all(t in now_held for t in in_funds):
+        # every holding bought: new money (and SGOV) buys more of whichever holding is smallest in value
+        t = min(in_funds, key=lambda k: float(now_held[k]["market_value"]))
         cash = float(client.account()["cash"])
         px = price(t) if callable(price) else None
-        now_held = {x["symbol"]: x for x in client.positions()}
         sg = now_held.get(safe)
         sg_ok = sg is not None and state["bought"].get(safe) != today and float(sg["qty"]) >= 1
         sg_val = float(sg["market_value"]) if sg_ok else 0.0

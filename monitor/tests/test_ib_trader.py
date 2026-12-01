@@ -547,3 +547,32 @@ class SingleStockPlanTest(unittest.TestCase):
         autotrade.save_json(autotrade.PLAN_FILE, plan())
         self.assertEqual(autotrade.execute(client=self.client(ib)), "8-fund plan: nothing to do")
         self.assertEqual(ib.pos["SGOV"][0], 1)
+
+
+class GoogleAnthropicTest(unittest.TestCase):
+    """Google + Anthropic: ANT bought with SGOV + cash; new money buys whichever is smaller."""
+    def setUp(self):
+        IBTraderTest.setUp(self)
+        config.STRATEGY = "themes"
+        self.addCleanup(setattr, config, "STRATEGY", "stocks")
+        self.addCleanup(setattr, config, "THEME_FUNDS", config.THEME_FUNDS)
+        config.THEME_FUNDS = {"GOOGL": "Alphabet (Google)", "ANT": "Anthropic"}
+
+    tearDown = IBTraderTest.tearDown
+    client = IBTraderTest.client
+
+    def test_ant_bought_from_sgov_and_cash(self):
+        ib = FakeIB({"GOOGL": 290.0, "ANT": 109.0, "SGOV": 100.6}, cash=30.0,
+                    holdings={"GOOGL": [3, 284.0], "SGOV": [1, 101.7]})
+        autotrade.save_json(autotrade.PLAN_FILE, plan())
+        autotrade.execute(client=self.client(ib))
+        self.assertEqual(ib.pos["ANT"][0], 1)
+        self.assertEqual(ib.pos["GOOGL"][0], 3)
+        self.assertNotIn("SGOV", ib.pos)
+
+    def test_deposit_buys_the_smaller_holding(self):
+        ib = FakeIB({"GOOGL": 290.0, "ANT": 109.0}, cash=250.0, holdings={"GOOGL": [3, 284.0], "ANT": [1, 109.0]})
+        autotrade.save_json(autotrade.PLAN_FILE, plan())
+        autotrade.execute(client=self.client(ib))
+        self.assertEqual(ib.pos["ANT"][0], 3)                     # ANT ($109) is smaller than GOOGL ($870)
+        self.assertEqual(ib.pos["GOOGL"][0], 3)
