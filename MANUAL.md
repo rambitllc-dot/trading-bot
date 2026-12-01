@@ -12,7 +12,7 @@ Every rule below serves these three goals, in this order.
 
 ## Current strategy: Google; Anthropic on hold (since Dec 1, 2026)
 
-- Holdings: Alphabet (GOOGL), whole shares, no protection (no stops, no switch). Anthropic (ANT) is on hold: you'll wait for a lower price. To add it, put it back in `THEME_FUNDS`.
+- Holdings: Alphabet (GOOGL), whole shares, no protection (no stops, no switch). Anthropic (ANT): 1 share bought Dec 1 at $109.97, now on hold (`HOLD_ONLY`): the bot never sells it or buys more until you decide. To buy more again, put it back in `THEME_FUNDS`.
 - New money buys more of **whichever holding is smaller in value**; if cash alone is short but cash + SGOV covers a share, just enough SGOV is sold.
 - Settings: `THEME_FUNDS` in `monitor/config.py`.
 

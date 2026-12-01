@@ -576,3 +576,13 @@ class GoogleAnthropicTest(unittest.TestCase):
         autotrade.execute(client=self.client(ib))
         self.assertEqual(ib.pos["ANT"][0], 3)                     # ANT ($109) is smaller than GOOGL ($870)
         self.assertEqual(ib.pos["GOOGL"][0], 3)
+
+
+    def test_hold_only_is_never_sold(self):
+        ib = FakeIB({"GOOGL": 290.0, "ANT": 109.0}, cash=20.0, holdings={"GOOGL": [3, 284.0], "ANT": [1, 109.97]})
+        autotrade.save_json(autotrade.PLAN_FILE, plan())
+        self.addCleanup(setattr, config, "HOLD_ONLY", getattr(config, "HOLD_ONLY", set()))
+        config.HOLD_ONLY = {"ANT"}
+        config.THEME_FUNDS = {"GOOGL": "Alphabet (Google)"}
+        self.assertEqual(autotrade.execute(client=self.client(ib)), "8-fund plan: nothing to do")
+        self.assertEqual(ib.pos["ANT"][0], 1)

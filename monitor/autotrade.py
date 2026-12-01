@@ -328,7 +328,7 @@ def themes_round(client, p, state, today):
     safe = config.SAFE_FUND
     fs = p.get("funds") or {}
     in_funds = [t for t in config.THEME_FUNDS if (fs.get(t) or {}).get("in", True)]
-    keep = set(in_funds) | {safe}
+    keep = set(in_funds) | {safe} | set(getattr(config, "HOLD_ONLY", ()))
     lines, skip = [], state.setdefault("themes_skip", {})
     positions = client.positions()
     for x in positions:  # 1) sell what the plan doesn't hold (funds switched out, old stocks)
