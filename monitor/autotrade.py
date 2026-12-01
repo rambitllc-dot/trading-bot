@@ -408,11 +408,27 @@ def themes_round(client, p, state, today):
         fill = _price(o)
         log("BUY", t, dollars, fill, f"8-fund plan: {config.THEME_FUNDS[t]}")
         lines.append(f"🟢 BUY {t} ({config.THEME_FUNDS[t]}) with ~${dollars:,.2f}" + (f" at {fill:,.2f}" if fill else ""))
-    if len(config.THEME_FUNDS) == 1 and in_funds:  # single holding: new money buys more of it (whole shares)
+    if len(config.THEME_FUNDS) == 1 and in_funds:  # single holding: new money (and SGOV) buys more of it
         t = in_funds[0]
         cash = float(client.account()["cash"])
         px = price(t) if callable(price) else None
-        if t in {x["symbol"] for x in client.positions()} and px and cash - 1 >= px and skip.get("more-" + t) != today:
+        now_held = {x["symbol"]: x for x in client.positions()}
+        sg = now_held.get(safe)
+        sg_ok = sg is not None and state["bought"].get(safe) != today and float(sg["qty"]) >= 1
+        sg_val = float(sg["market_value"]) if sg_ok else 0.0
+        if (t in now_held and px and cash - 1 < px * 1.01 <= cash - 1 + sg_val
+                and skip.get("more-" + t) != today):  # cash alone is short, cash + SGOV is enough: sell just enough SGOV
+            sg_px = float(sg["current_price"]) or 100.0
+            qty = min(int(float(sg["qty"])), math.ceil((px * 1.01 - (cash - 1)) / sg_px))
+            try:
+                o = wait_filled(client, client.sell(safe, qty))
+                log("SELL", safe, qty * sg_px, _price(o), f"with the cash, enough for 1 more {t}")
+                lines.append(f"🔴 SELL {qty} {safe} (~${qty * sg_px:,.2f}): together with the cash it buys 1 more {t}")
+                cash = float(client.account()["cash"])
+            except AlpacaError as e:
+                skip["more-" + t] = today
+                lines.append(f"⚠️ Couldn't sell {safe} to buy more {t}: {str(e)[:120]}")
+        if t in now_held and px and cash - 1 >= px and skip.get("more-" + t) != today:
             try:
                 o = wait_filled(client, client.buy(t, round(cash - 1, 2)))
                 state["bought"][t] = today

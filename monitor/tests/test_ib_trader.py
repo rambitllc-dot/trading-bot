@@ -526,3 +526,24 @@ class SingleStockPlanTest(unittest.TestCase):
         autotrade.execute(client=self.client(ib))
         self.assertEqual(ib.pos["GOOGL"][0], 4)
         self.assertEqual(autotrade.execute(client=self.client(ib)), "8-fund plan: nothing to do")
+
+
+    def test_sgov_plus_cash_buys_another_googl(self):
+        ib = FakeIB({"GOOGL": 290.0, "SGOV": 100.6}, cash=100.0, holdings={"GOOGL": [3, 284.0], "SGOV": [2, 100.6]})
+        st = autotrade.load_state()
+        st["bought"]["SGOV"] = "2026-11-30"
+        autotrade.save_json(autotrade.STATE_FILE, st)
+        autotrade.save_json(autotrade.PLAN_FILE, plan())
+        msg = autotrade.execute(client=self.client(ib))
+        self.assertEqual(ib.pos["GOOGL"][0], 4)
+        self.assertNotIn("SGOV", ib.pos)                       # both SGOV needed: $100 + $201 >= $293
+        self.assertIn("SELL 2 SGOV", msg)
+
+    def test_sgov_plus_cash_not_enough_leaves_sgov(self):
+        ib = FakeIB({"GOOGL": 290.0, "SGOV": 100.6}, cash=30.0, holdings={"GOOGL": [3, 284.0], "SGOV": [1, 100.6]})
+        st = autotrade.load_state()
+        st["bought"]["SGOV"] = "2026-11-30"
+        autotrade.save_json(autotrade.STATE_FILE, st)
+        autotrade.save_json(autotrade.PLAN_FILE, plan())
+        self.assertEqual(autotrade.execute(client=self.client(ib)), "8-fund plan: nothing to do")
+        self.assertEqual(ib.pos["SGOV"][0], 1)
