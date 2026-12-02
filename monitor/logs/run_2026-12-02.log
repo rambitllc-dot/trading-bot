@@ -1,0 +1,74 @@
+IB sync: 2 position(s) as of 2026-12-01 (ANT, GOOGL), cash 20.16; 2 new trade(s) saved
+Portfolio as of 2026-12-02
+Value $1,008.19 · cost $981.82 · P&L $26.37 (+2.7%) · net delta 4 shares · theta $0.00/day · 3/3 positions priced
+
+- ANT shares x1: mark $108.67, value $108.67, P&L -$1.30 (-1.2%). No target or stop set. YOUR PLAN: HOLD (no target or stop set).
+- GOOGL shares x3: mark $293.12, value $879.36, P&L $27.67 (+3.2%). No target or stop set. YOUR PLAN: HOLD (no target or stop set).
+- CASH shares x20.16: mark $1.00, value $20.16, P&L $0.00 (+0.0%). Cash. YOUR PLAN: HOLD (cash).
+
+ANALYTICS
+Net delta 4 shares-equivalent · daily theta $0.00 (what the book loses per day if nothing moves) · net vega $0.00 per IV point
+
+By ticker: GOOGL 87% (over cap), ANT 11%, CASH 2%
+By sector: Communication Services 87% (over cap), Technology 11%, Cash 2%
+
+Flags:
+- [info] GOOGL is 87% of the book (cap 40%).
+- [info] Communication Services is 87% of the book (cap 60%).
+
+MARKET ENVIRONMENT (macro gate)
+66/100 · Calm (vix level 76, vix percentile 31, term structure 63, breadth 73, credit 74)
+
+NEWS (Claude summaries, facts only)
+- ANT [neutral]: None of the headlines name the ticker ANT directly. Several reference Anthropic, which one headline says went public less than two weeks ago, and report that Amazon released a free open-weight AI model aimed at Anthropic's coding and agent market. The headlines do not confirm that ANT is Anthropic's listing, and they report no company-specific earnings, guidance, or scheduled events for ANT.
+  Drivers: Anthropic recent IPO; Amazon free AI model release competing with Claude; AI sector IPO wave and competition; Broader market correction in Nasdaq
+- GOOGL [neutral]: Headlines describe Alphabet's AI position as recovering: Google shipped four Gemini 4 models, and on Nov. 29 developers on OpenRouter spent more on Google's models than on Anthropic's. A Motley Fool piece reports that AI spending pushed Alphabet's free cash flow into the red, and a Broadcom-related report referenced a claim that Google cut its 2027 orders, which an analyst disputed.
+  Drivers: Gemini 4 model releases; Developer spending on Google models via OpenRouter; AI spending pushing free cash flow negative; Reported cut to Google's 2027 orders, disputed by an analyst
+Claude cost this run: $0.0009
+
+OPPORTUNITIES (candidates to research, not recommendations)
+Scanned 530 of 531 stocks.
+- Watchlist SPCX 138.15: 25.6% above your buy level -> YOUR PLAN: WAIT
+- Watchlist ANT -: no price data (not trading yet?)
+- Watchlist PLTR 182.76: watching (no buy level set) -> YOUR PLAN: WAIT
+Momentum leaders: MRNA (+814% over 12 months), SNDK (+412% over 12 months), MU (+247% over 12 months), DELL (+200% over 12 months), HPE (+138% over 12 months)
+Pullbacks in uptrends: DG (+6% above its 200-day average, RSI-2 4 after a sharp drop), CAH (+16% above its 200-day average, RSI-2 5 after a sharp drop), MSFT (+6% above its 200-day average, RSI-2 5 after a sharp drop), AIZ (+20% above its 200-day average, RSI-2 9 after a sharp drop), HCA (+4% above its 200-day average, RSI-2 9 after a sharp drop)
+New 52-week highs: NDSN (new 52-week high at 336.19), AMGN (new 52-week high at 485.18), DGX (new 52-week high at 268.96), EXPD (new 52-week high at 206.74), IEX (new 52-week high at 240.08)
+Unusual volume: none today
+  MRNA [positive]: Moderna stock closed near $239 on December 1, up from about $26 on November 28, 2025, a gain of more than 800% versus about 9% for the S&P 500, according to Trefis. The shares rose 6.6% on November 30 with no company earnings report or SEC filing around the move, while other biotech stocks barely moved. Headlines also cover its push toward a diversified oncology business beyond intismeran and a Goldman Sachs note on the rally.
+  SNDK [negative]: Sandisk shares fell about 5% to 8% on December 2 as a federal probe into chip smuggling and lawmakers' accusations against Nvidia CEO Jensen Huang spread to AI-related stocks. Headlines also say the stock is down about 35% over one month and about two-thirds below its June 25 closing high, after gaining about 260% in the year to December 1.
+  MU [positive]: Micron shares have roughly tripled over the past year, returning about 205% in the year to December 1 versus about 10% for the S&P 500, after the company reported results it called records for its quarter ended in November. Its CEO and Wall Street analysts expressed confidence in memory-chip demand, though Micron fell less than Sandisk on December 2 when lawmakers accused Nvidia's CEO of willful blindness over chips diverted to China.
+  DELL [neutral]: Dell's shares were reported down 46%, even though the company raised its outlook on record AI demand. Dell also won a supply role for Texas Tech University's Texas Prediction System weather infrastructure, and Michael Dell said many eligible Trump Accounts remain unclaimed. A Michael Burry commentary said rental prices for some Nvidia chips fell 30% to 40% in a couple of weeks, which he linked to possible future Dell order effects.
+  HPE [positive]: Hewlett Packard Enterprise announced expanded sovereign cloud and cyber resilience offerings at HPE Discover Barcelona 2026, plus an expanded AI infrastructure partnership with AMD and new AI agent management tools with Nvidia. Coverage also reported surging implied volatility in HPE stock options and Zacks momentum-stock mentions.
+  SPCX [neutral]: Recent headlines report a Nvidia partnership with SpaceX on orbital AI and data center equipment, with concerns raised about the cost of Musk's satellite plans. MT Newswires and The Information reported delays at Terafab, the Tesla-SpaceX chipmaking venture, and Tesla has reportedly discussed having Intel make its AI chips if Terafab falls behind. A reported 4.3GW SpaceX fuel cell deal lifted Bloom Energy shares sharply, though the companies have not confirmed it.
+  PLTR [neutral]: Palantir (PLTR) closed at $180.55 on Tuesday, which Trefis describes as the most expensive of five large tech peers at about 118 times past-year profit. The company announced a multi-year AI partnership with pharmaceutical supplier FIS focused on manufacturing operations, its first engagement with FIS. Billionaire Stanley Druckenmiller disclosed a $15 million stake, while Cathie Wood's ARK funds sold about $8 million of PLTR shares on the same day.
+
+ROTATION (follow the money)
+Strongest stocks you don't own: MRNA (99), OKTA (93), PANW (92), TGT (92), CRL (90)
+Status: 8-fund plan: GOOGL held (switch not armed yet), -12.7% vs 200-day
+
+AUTOPILOT (practice account): off (add ALPACA_AUTO_KEY / ALPACA_AUTO_SECRET to turn on the practice autopilot)
+
+WINS & LOSSES
+Locked-in (realized) -120.52 from 16 win(s) / 28 loss(es), win rate 36%; fees 39.10
+Open (not locked in) +26.37 · total -94.15
+
+SWAP SCORECARD (bought stock vs sold stock since the idea; + means the swap helped)
+- 2026-11-05 ASML -> MRK [yes]: +1.5 pts after 27 day(s)
+- 2026-11-05 DIS -> MRNA [yes]: -6.5 pts after 27 day(s)
+- 2026-11-05 LRCX -> TXN [yes]: -4.9 pts after 27 day(s)
+- 2026-11-05 QQQ -> CNC [yes]: -16.3 pts after 27 day(s)
+- 2026-11-10 MRNA -> TGT [yes]: +5.9 pts after 22 day(s)
+- 2026-11-12 CNC -> BEN [yes]: +6.0 pts after 20 day(s)
+- 2026-11-12 MRK -> VTRS [yes]: -0.7 pts after 20 day(s)
+- 2026-11-16 TGT -> HUM [partly]: -15.0 pts after 16 day(s)
+- 2026-11-18 VTRS -> CPAY [partly]: +1.7 pts after 14 day(s)
+
+YOU vs S&P 500 (same buys and sells made in SPY, since 2026-03-27): your stocks 1,007.81 vs 1,099.97 -> -92.16
+4 of 9 swap ideas are ahead; average edge -3.2 pts
+
+ALERTS (3)
+- [warn] NEW Market environment moved from Mixed (54) to Calm (66). -> YOUR PLAN: REVIEW
+- [info] GOOGL is 87% of the book (cap 40%). -> YOUR PLAN: REVIEW
+- [info] Communication Services is 87% of the book (cap 60%). -> YOUR PLAN: REVIEW
+Notifier: sent
