@@ -1,7 +1,7 @@
 # Paper trading scoreboard
 
 Each strategy started with **$100** of paper money on 2026-11-02.
-Last update: Dec 02, 2026 14:01 UTC · Bitcoin $59,793.67 · US stock market closed
+Last update: Dec 02, 2026 14:31 UTC · Bitcoin $59,364.50 · US stock market open
 
 ## SpaceX watch (SPCX)
 
@@ -9,7 +9,7 @@ Last update: Dec 02, 2026 14:01 UTC · Bitcoin $59,793.67 · US stock market clo
 
 | | |
 |---|---|
-| Since the IPO at $135 (Jun 12) | +0.9% (S&P 500 in the same time: +0.5%) |
+| Since the IPO at $135 (Jun 12) | +0.9% (S&P 500 in the same time: +0.2%) |
 | Highest / lowest since IPO | $225.56 / $104.91 · now -39.6% from the high |
 | 50-day average | $145.59 · price is **below** it (downtrend) |
 | Typical daily move (last 20 days) | ±3.6% (the S&P 500 is usually under ±1%) |
@@ -26,7 +26,7 @@ You'll get a GitHub notification for: a move of 5% or more in a day, crossing th
 
 ## Anthropic watch (ANT)
 
-**$107.71** · +2.1% since the bot first saw it trading on 2026-11-19 ($105.52) · 8 days of price history
+**$108.08** · +2.4% since the bot first saw it trading on 2026-11-19 ($105.52) · 8 days of price history
 
 
 ## All strategies
@@ -35,77 +35,77 @@ You'll get a GitHub notification for: a move of 5% or more in a day, crossing th
 
 | Rank | Strategy | Type | Market | Worth now | Profit | Trades |
 |---|---|---|---|---:|---:|---:|
-| 1 | Anthropic gradual buy ($25 a week for 4 weeks) | Gradual buy | Stock | $106.92 | +$6.92 (+6.9%) | 2 |
-| 2 | Amazon buy & hold | Hold | Stock | $106.26 | +$6.26 (+6.3%) | 1 |
-| 3 | Apple buy & hold | Hold | Stock | $104.97 | +$4.97 (+5.0%) | 1 |
-| 4 | Apple trend (200 day) | Static rule | Stock | $104.97 | +$4.97 (+5.0%) | 1 |
-| 5 | Amazon trend (200 day) | Static rule | Stock | $103.60 | +$3.60 (+3.6%) | 3 |
-| 6 | Tesla buy & hold | Hold | Stock | $103.38 | +$3.38 (+3.4%) | 1 |
-| 7 | Anthropic buy & hold | Hold | Stock | $102.31 | +$2.31 (+2.3%) | 1 |
+| 1 | Anthropic gradual buy ($25 a week for 4 weeks) | Gradual buy | Stock | $107.12 | +$7.12 (+7.1%) | 2 |
+| 2 | Amazon buy & hold | Hold | Stock | $106.65 | +$6.65 (+6.6%) | 1 |
+| 3 | Apple buy & hold | Hold | Stock | $104.07 | +$4.07 (+4.1%) | 1 |
+| 4 | Apple trend (200 day) | Static rule | Stock | $104.07 | +$4.07 (+4.1%) | 1 |
+| 5 | Amazon trend (200 day) | Static rule | Stock | $103.98 | +$3.98 (+4.0%) | 3 |
+| 6 | Tesla buy & hold | Hold | Stock | $103.25 | +$3.25 (+3.3%) | 1 |
+| 7 | Anthropic buy & hold | Hold | Stock | $102.66 | +$2.66 (+2.7%) | 1 |
 | 8 | Bitcoin trend bot (5/20 day) | Static rule | Bitcoin | $100.00 | +$0.00 (+0.0%) | 0 |
 | 9 | SpaceX trend (50 day) | Static rule | Stock | $100.00 | +$0.00 (+0.0%) | 0 |
 | 10 | Anthropic trend (50 day) | Static rule | Stock | $100.00 | +$0.00 (+0.0%) | 0 |
-| 11 | S&P 500 equal weight (RSP) buy & hold | Hold | ETF | $99.50 | -$0.50 (-0.5%) | 1 |
+| 11 | S&P 500 equal weight (RSP) buy & hold | Hold | ETF | $99.67 | -$0.33 (-0.3%) | 1 |
 | 12 | SpaceX gradual buy ($25 a week for 4 weeks) | Gradual buy | Stock | $98.91 | -$1.09 (-1.1%) | 4 |
-| 13 | Momentum rotation (SPY/QQQ/GLD/BND) | Monthly pick | ETF | $97.72 | -$2.28 (-2.3%) | 1 |
-| 14 | S&P 500 buy & hold | Hold | ETF | $97.71 | -$2.29 (-2.3%) | 1 |
-| 15 | RSI dip-buying (S&P 500) | Static rule | ETF | $97.59 | -$2.41 (-2.4%) | 4 |
+| 13 | RSI dip-buying (S&P 500) | Static rule | ETF | $97.59 | -$2.41 (-2.4%) | 4 |
+| 14 | Momentum rotation (SPY/QQQ/GLD/BND) | Monthly pick | ETF | $97.45 | -$2.55 (-2.6%) | 1 |
+| 15 | S&P 500 buy & hold | Hold | ETF | $97.44 | -$2.56 (-2.6%) | 1 |
 | 16 | SpaceX buy & hold | Hold | Stock | $96.08 | -$3.92 (-3.9%) | 1 |
 | 17 | Nvidia trend (200 day) | Static rule | Stock | $95.80 | -$4.20 (-4.2%) | 4 |
-| 18 | Mix 60% stocks / 20% gold / 10% BTC / 10% cash | Static rule (rebalance) | Mixed | $95.01 | -$4.99 (-5.0%) | 4 |
-| 19 | S&P 500 trend (200 day) | Static rule | ETF | $94.55 | -$5.45 (-5.5%) | 3 |
-| 20 | Wide momentum (10 ETFs) | Monthly pick | ETF | $93.30 | -$6.70 (-6.7%) | 1 |
-| 21 | Microsoft buy & hold | Hold | Stock | $92.04 | -$7.96 (-8.0%) | 1 |
-| 22 | Microsoft trend (200 day) | Static rule | Stock | $92.04 | -$7.96 (-8.0%) | 1 |
-| 23 | Stock momentum (top 10 of the S&P 500) | Monthly pick | Stock | $84.08 | -$15.92 (-15.9%) | 18 |
-| 24 | Tesla trend (200 day) | Static rule | Stock | $81.43 | -$18.57 (-18.6%) | 9 |
-| 25 | Bitcoin buy & hold | Hold | Bitcoin | $76.65 | -$23.35 (-23.4%) | 1 |
-| 26 | Nvidia buy & hold | Hold | Stock | $75.45 | -$24.55 (-24.5%) | 1 |
+| 18 | Mix 60% stocks / 20% gold / 10% BTC / 10% cash | Static rule (rebalance) | Mixed | $94.64 | -$5.36 (-5.4%) | 4 |
+| 19 | S&P 500 trend (200 day) | Static rule | ETF | $94.29 | -$5.71 (-5.7%) | 3 |
+| 20 | Wide momentum (10 ETFs) | Monthly pick | ETF | $93.96 | -$6.04 (-6.0%) | 1 |
+| 21 | Microsoft buy & hold | Hold | Stock | $91.62 | -$8.38 (-8.4%) | 1 |
+| 22 | Microsoft trend (200 day) | Static rule | Stock | $91.62 | -$8.38 (-8.4%) | 1 |
+| 23 | Stock momentum (top 10 of the S&P 500) | Monthly pick | Stock | $83.93 | -$16.07 (-16.1%) | 18 |
+| 24 | Tesla trend (200 day) | Static rule | Stock | $81.33 | -$18.67 (-18.7%) | 9 |
+| 25 | Bitcoin buy & hold | Hold | Bitcoin | $76.12 | -$23.88 (-23.9%) | 1 |
+| 26 | Nvidia buy & hold | Hold | Stock | $74.33 | -$25.67 (-25.7%) | 1 |
 
 ## Holding vs trading, same asset
 
 | Asset | Buy & hold | With trading rule | Better so far |
 |---|---:|---:|---|
-| Bitcoin | $76.65 | $100.00 | trading |
-| S&P 500 | $97.71 | $94.55 | holding |
-| Apple | $104.97 | $104.97 | about even |
-| Microsoft | $92.04 | $92.04 | about even |
-| Nvidia | $75.45 | $95.80 | trading |
-| Amazon | $106.26 | $103.60 | holding |
-| Tesla | $103.38 | $81.43 | holding |
+| Bitcoin | $76.12 | $100.00 | trading |
+| S&P 500 | $97.44 | $94.29 | holding |
+| Apple | $104.07 | $104.07 | about even |
+| Microsoft | $91.62 | $91.62 | about even |
+| Nvidia | $74.33 | $95.80 | trading |
+| Amazon | $106.65 | $103.98 | holding |
+| Tesla | $103.25 | $81.33 | holding |
 | SpaceX | $96.08 | $100.00 | trading |
-| Anthropic | $102.31 | $100.00 | holding |
+| Anthropic | $102.66 | $100.00 | holding |
 
-**All together:** $2,500.27 from $2,600 (-99.73)
+**All together:** $2,496.57 from $2,600 (-103.43)
 
 ## What each one is doing
 
-- **Anthropic gradual buy ($25 a week for 4 weeks):** ANT $56.90, cash $50.02. Bought 2 of 4 times; next buy on or after 2026-12-04.
-- **Amazon buy & hold:** AMZN $105.75, cash $0.51. Holding.
-- **Apple buy & hold:** AAPL $104.46, cash $0.51. Holding.
-- **Apple trend (200 day):** AAPL $104.46, cash $0.51. Signal: in the market (price $351.17 vs 200d avg $305.31).
-- **Amazon trend (200 day):** AMZN $103.08, cash $0.52. Signal: in the market (price $262.59 vs 200d avg $246.64).
-- **Tesla buy & hold:** TSLA $102.87, cash $0.51. Holding.
-- **Anthropic buy & hold:** ANT $101.80, cash $0.51. Holding.
+- **Anthropic gradual buy ($25 a week for 4 weeks):** ANT $57.10, cash $50.02. Bought 2 of 4 times; next buy on or after 2026-12-04.
+- **Amazon buy & hold:** AMZN $106.14, cash $0.51. Holding.
+- **Apple buy & hold:** AAPL $103.56, cash $0.51. Holding.
+- **Apple trend (200 day):** AAPL $103.56, cash $0.51. Signal: in the market (price $351.17 vs 200d avg $305.31).
+- **Amazon trend (200 day):** AMZN $103.46, cash $0.52. Signal: in the market (price $262.59 vs 200d avg $246.64).
+- **Tesla buy & hold:** TSLA $102.74, cash $0.51. Holding.
+- **Anthropic buy & hold:** ANT $102.15, cash $0.51. Holding.
 - **Bitcoin trend bot (5/20 day):** cash $100.00. Signal: in cash (5d avg $59,660.38 vs 20d avg $62,192.40).
 - **SpaceX trend (50 day):** cash $100.00. Signal: in cash (price $137.49 vs 50d avg $145.59).
 - **Anthropic trend (50 day):** cash $100.00. Not enough price history (8/50 days).
-- **S&P 500 equal weight (RSP) buy & hold:** RSP $98.99, cash $0.51. Holding.
+- **S&P 500 equal weight (RSP) buy & hold:** RSP $99.16, cash $0.51. Holding.
 - **SpaceX gradual buy ($25 a week for 4 weeks):** SPCX $98.77, cash $0.14. Finished buying (4 buys), now holding.
-- **Momentum rotation (SPY/QQQ/GLD/BND):** SPY $97.21, cash $0.51. Holding SPY until next month's check.
-- **S&P 500 buy & hold:** SPY $97.20, cash $0.51. Holding.
 - **RSI dip-buying (S&P 500):** cash $97.59. In cash, waiting for a dip (RSI-2 92, buys below 10).
+- **Momentum rotation (SPY/QQQ/GLD/BND):** SPY $96.94, cash $0.51. Holding SPY until next month's check.
+- **S&P 500 buy & hold:** SPY $96.93, cash $0.51. Holding.
 - **SpaceX buy & hold:** SPCX $95.57, cash $0.51. Holding.
 - **Nvidia trend (200 day):** cash $95.80. Signal: in cash (price $156.50 vs 200d avg $201.80).
-- **Mix 60% stocks / 20% gold / 10% BTC / 10% cash:** SPY $57.05, GLD $18.47, BTC/USD $7.60, cash $11.88. Rebalanced 2026-12, next rebalance next month.
-- **S&P 500 trend (200 day):** SPY $94.07, cash $0.48. Signal: in the market (price $739.16 vs 200d avg $731.56).
-- **Wide momentum (10 ETFs):** XLE $92.79, cash $0.51. Holding XLE until next month's check.
-- **Microsoft buy & hold:** MSFT $91.53, cash $0.51. Holding.
-- **Microsoft trend (200 day):** MSFT $91.53, cash $0.51. Signal: in the market (price $475.29 vs 200d avg $444.51).
-- **Stock momentum (top 10 of the S&P 500):** MRNA $10.25, SNDK $0.79, MU $8.31, DELL $8.60, STX $9.69, WDC $9.63, OKTA $8.57, PANW $9.22, HPE $9.25, AMD $9.51, cash $0.26. Holding AMD, DELL, HPE, MRNA, MU, OKTA, PANW, SNDK, STX, WDC until next month's scan.
-- **Tesla trend (200 day):** TSLA $81.01, cash $0.42. Signal: in the market (price $424.86 vs 200d avg $381.01).
-- **Bitcoin buy & hold:** BTC/USD $74.26, cash $2.39. Holding.
-- **Nvidia buy & hold:** NVDA $74.94, cash $0.51. Holding.
+- **Mix 60% stocks / 20% gold / 10% BTC / 10% cash:** SPY $56.90, GLD $18.32, BTC/USD $7.55, cash $11.88. Rebalanced 2026-12, next rebalance next month.
+- **S&P 500 trend (200 day):** SPY $93.81, cash $0.48. Signal: in the market (price $739.16 vs 200d avg $731.56).
+- **Wide momentum (10 ETFs):** XLE $93.45, cash $0.51. Holding XLE until next month's check.
+- **Microsoft buy & hold:** MSFT $91.11, cash $0.51. Holding.
+- **Microsoft trend (200 day):** MSFT $91.11, cash $0.51. Signal: in the market (price $475.29 vs 200d avg $444.51).
+- **Stock momentum (top 10 of the S&P 500):** MRNA $10.36, SNDK $0.79, MU $8.45, DELL $8.34, STX $9.59, WDC $9.59, OKTA $8.67, PANW $9.12, HPE $9.20, AMD $9.57, cash $0.26. Holding AMD, DELL, HPE, MRNA, MU, OKTA, PANW, SNDK, STX, WDC until next month's scan.
+- **Tesla trend (200 day):** TSLA $80.91, cash $0.42. Signal: in the market (price $424.86 vs 200d avg $381.01).
+- **Bitcoin buy & hold:** BTC/USD $73.73, cash $2.39. Holding.
+- **Nvidia buy & hold:** NVDA $73.82, cash $0.51. Holding.
 
 ## 15-minute Bitcoin betting test (paper)
 
@@ -117,7 +117,7 @@ Guessing if each 15-minute candle closes up or down. A win pays 0.8x the bet, so
 
 | Method | Type | Bets | Win rate | $100 is now | Worst drop |
 |---|---|---:|---:|---:|---:|
-| Reversal: bet against unusually big moves | Static (one fixed method) | 389 | 54.5% | $46.57 | -73% |
+| Reversal: bet against unusually big moves | Static (one fixed method) | 390 | 54.6% | $48.44 | -73% |
 | Coin flip (luck benchmark) | Luck benchmark | 531 | 47.1% | $1.00 (ran out) | -99% |
 | Session momentum: follow the busiest hour's direction | Static (one fixed method) | 757 | 49.9% | $0.99 (ran out) | -99% |
 | Trend: bet with the 1-hour trend when the last candle agrees | Static (one fixed method) | 496 | 46.4% | $0.98 (ran out) | -99% |
