@@ -1,0 +1,73 @@
+IB sync: 2 position(s) as of 2026-12-02 (ANT, GOOGL), cash 20.16; 0 new trade(s) saved
+Portfolio as of 2026-12-03
+Value $1,016.33 · cost $981.82 · P&L $34.51 (+3.5%) · net delta 4 shares · theta $0.00/day · 3/3 positions priced
+
+- ANT shares x1: mark $121.04, value $121.04, P&L $11.07 (+10.1%). No target or stop set. YOUR PLAN: HOLD (no target or stop set).
+- GOOGL shares x3: mark $291.71, value $875.13, P&L $23.44 (+2.8%). No target or stop set. YOUR PLAN: HOLD (no target or stop set).
+- CASH shares x20.16: mark $1.00, value $20.16, P&L $0.00 (+0.0%). Cash. YOUR PLAN: HOLD (cash).
+
+ANALYTICS
+Net delta 4 shares-equivalent · daily theta $0.00 (what the book loses per day if nothing moves) · net vega $0.00 per IV point
+
+By ticker: GOOGL 86% (over cap), ANT 12%, CASH 2%
+By sector: Communication Services 86% (over cap), Technology 12%, Cash 2%
+
+Flags:
+- [info] GOOGL is 86% of the book (cap 40%).
+- [info] Communication Services is 86% of the book (cap 60%).
+
+MARKET ENVIRONMENT (macro gate)
+66/100 · Calm (vix level 76, vix percentile 35, term structure 64, breadth 73, credit 74)
+
+NEWS (Claude summaries, facts only)
+- ANT [positive]: Anthropic (ANT) stock rose above a $500 billion valuation to a record high, and most shareholders are now back in the money two weeks after a rocky debut. Yahoo Finance described the ANT rally as continuing and the stock as eyeing an all-time high. The headlines give no company-specific news or scheduled events behind the move.
+  Drivers: Record-high share price and $500B+ valuation; Most shareholders back in the money after a rocky debut; Broader AI model competition, including Amazon's free Ergo release; Crypto and encryption fears weighing on broader markets
+- GOOGL [positive]: Alphabet plans a $17 billion investment in a new Google data center campus in Georgia, a project that comes as Georgia officials debate a temporary pause on new data centers. Bloomberg reported that Alphabet's Waymo is discussing a $500 million employee share sale that would value the company at about $140 billion. Meta is reportedly close to multibillion-dollar AI chip leasing deals with Crux AI and Google Cloud.
+  Drivers: $17B Georgia data center investment; Waymo employee share sale at ~$140B valuation; Meta AI chip leasing deals with Google Cloud; Georgia debate on data center pause
+Claude cost this run: $0.0008
+
+OPPORTUNITIES (candidates to research, not recommendations)
+Scanned 529 of 531 stocks.
+- Watchlist SPCX 138.74: 26.1% above your buy level -> YOUR PLAN: WAIT
+- Watchlist ANT -: no price data (not trading yet?)
+- Watchlist PLTR 181.77: watching (no buy level set) -> YOUR PLAN: WAIT
+Momentum leaders: MRNA (+849% over 12 months), SNDK (+413% over 12 months), MU (+257% over 12 months), DELL (+204% over 12 months), HPE (+147% over 12 months)
+Pullbacks in uptrends: CTAS (+13% above its 200-day average, RSI-2 3 after a sharp drop), EBAY (+0% above its 200-day average, RSI-2 4 after a sharp drop), AIZ (+19% above its 200-day average, RSI-2 4 after a sharp drop), GILD (+21% above its 200-day average, RSI-2 5 after a sharp drop), FISV (+1% above its 200-day average, RSI-2 6 after a sharp drop)
+New 52-week highs: OKTA (new 52-week high at 232.17), PANW (new 52-week high at 461.91), NDSN (new 52-week high at 338.59), EXPD (new 52-week high at 208.02), BIIB (new 52-week high at 308.25)
+Unusual volume: BIIB (volume 5.3x normal, +19% on the day), DXCM (volume 4.5x normal, -16% on the day), HRL (volume 3.8x normal, -12% on the day), FFIV (volume 3.5x normal, +18% on the day), CRM (volume 3.1x normal, -5% on the day)
+  MRNA [neutral]: Deutsche Bank downgraded Moderna to a more negative rating from Hold, with a $175 price target, citing a valuation that has outpaced the commercial upside of its upcoming cancer vaccine, and the stock fell about 6% on December 3, 2026. Moderna also said it is preparing a regulatory filing with Merck for the experimental cancer therapy intismeran in melanoma and is expanding its respiratory vaccine business. Trefis reports the stock rose roughly 950% from about $24 in December 2025 to about $253 on December 2, 2026.
+  SNDK [positive]: SanDisk (SNDK) shares rose about 9% to 11% on December 3, 2026, after Goldman Sachs upgraded Micron to Buy and said it saw a better opportunity in SanDisk. Headlines also reported that Bridgewater Associates raised its SanDisk stake from 317 shares to 66,756 by September, and that Jim Cramer favored Micron over SK Hynix while SanDisk surged.
+  MU [positive]: Micron shares rose about 5% on December 3 after Goldman Sachs upgraded the stock to Buy and cut its price target to $1,100 from $1,250. Goldman cited tight DRAM supply through 2027 and resilient server demand, and a broader chip-sector rally that day also lifted peers. Micron is scheduled to report quarterly results on December 17.
+  DELL [positive]: Dell shares rose on a GuruFocus report of a new AI upgrade to its Nvidia partnership, and a Simply Wall St. piece says long-term holders are up 182.4% year to date. Peers and suppliers also moved: Micron rose 5% and SK hynix 8% on memory-shortage commentary, while Super Micro fell and Dell and HPE lost about 9% and 10% over the past month.
+  HPE [positive]: HPE announced networking portfolio enhancements at HPE Discover Barcelona 2026, including an agentic AI framework, a new access switch with embedded AI, and expanded network security and deployment options. On December 2, HPE and AMD also announced an expanded AI infrastructure partnership featuring the AMD Helios AI Rack and an enlarged HPE server portfolio powered by 6th Gen AMD EPYC processors. A Trefis article noted HPE shares fell about 10% over the past month.
+  SPCX [neutral]: Reports say Tesla and SpaceX could announce a merger by Christmas, which would combine their businesses under one corporate structure through an all-stock deal. SpaceX shares are reported to have fallen about 38% from their peak and are back near their IPO price. Tesla's shareholder meeting is scheduled for Thursday at 4:00 p.m., with the merger expected to be a focus.
+  PLTR [neutral]: Palantir reported third-quarter revenue up 96% to $2.31 billion, but bookings grew only 6%, which TIKR says the February report must address. Several articles discuss the stock being about 13% below its high, and Ondas unveiled a battlefield AI planning platform built on Palantir's platforms.
+
+ROTATION (follow the money)
+Strongest stocks you don't own: OKTA (93), MRNA (93), PANW (92), CRWD (90), TGT (90)
+Status: 8-fund plan: GOOGL held (switch not armed yet), -13.1% vs 200-day
+
+AUTOPILOT (practice account): off (add ALPACA_AUTO_KEY / ALPACA_AUTO_SECRET to turn on the practice autopilot)
+
+WINS & LOSSES
+Locked-in (realized) -120.52 from 16 win(s) / 28 loss(es), win rate 36%; fees 39.10
+Open (not locked in) +34.51 · total -86.01
+
+SWAP SCORECARD (bought stock vs sold stock since the idea; + means the swap helped)
+- 2026-11-05 ASML -> MRK [yes]: -3.7 pts after 28 day(s)
+- 2026-11-05 DIS -> MRNA [yes]: -9.0 pts after 28 day(s)
+- 2026-11-05 LRCX -> TXN [yes]: -8.2 pts after 28 day(s)
+- 2026-11-05 QQQ -> CNC [yes]: -16.4 pts after 28 day(s)
+- 2026-11-10 MRNA -> TGT [yes]: +10.7 pts after 23 day(s)
+- 2026-11-12 CNC -> BEN [yes]: +4.4 pts after 21 day(s)
+- 2026-11-12 MRK -> VTRS [yes]: -0.4 pts after 21 day(s)
+- 2026-11-16 TGT -> HUM [partly]: -16.2 pts after 17 day(s)
+- 2026-11-18 VTRS -> CPAY [partly]: +3.2 pts after 15 day(s)
+
+YOU vs S&P 500 (same buys and sells made in SPY, since 2026-03-27): your stocks 1,016.33 vs 1,100.43 -> -84.10
+3 of 9 swap ideas are ahead; average edge -3.9 pts
+
+ALERTS (2)
+- [info] GOOGL is 86% of the book (cap 40%). -> YOUR PLAN: REVIEW
+- [info] Communication Services is 86% of the book (cap 60%). -> YOUR PLAN: REVIEW
+Notifier: sent
