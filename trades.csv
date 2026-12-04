@@ -64,3 +64,4 @@ time_utc,strategy,side,symbol,qty,price,strategy_cash_after
 2026-12-01 14:31,Stock momentum (top 10 of the S&P 500),BUY,PANW,0.02318667,394.19,18.54
 2026-12-01 14:31,Stock momentum (top 10 of the S&P 500),BUY,HPE,0.19978142,45.75,9.40
 2026-12-01 14:31,Stock momentum (top 10 of the S&P 500),BUY,AMD,0.02097138,435.83,0.26
+2026-12-04 14:31,Anthropic gradual buy ($25 a week for 4 weeks),BUY,ANT,0.20908285,119.52,25.03
