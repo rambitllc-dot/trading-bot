@@ -1,14 +1,14 @@
 {
- "id": "2026-12-03T21:09:36Z",
- "asof": "2026-12-03",
+ "id": "2026-12-04T10:47:41Z",
+ "asof": "2026-12-04",
  "strategy": "themes",
  "funds": {
   "GOOGL": {
    "armed": false,
    "in": true,
    "close": 291.7099914550781,
-   "ma200": 335.6880905151367,
-   "gap": -13.100881533381514
+   "ma200": 335.6880909729004,
+   "gap": -13.10088165188218
   }
  },
  "in_funds": [
@@ -35,7 +35,7 @@
  "deposit_candidates": [],
  "earnings_soon": {},
  "storm": true,
- "weather": "STORM: S&P 500 (SPY 739.27) is +1.0% vs its 200-day average (732.18). Money waits in SGOV until SPY closes 2%+ above the average (746.82) 2 days in a row.",
+ "weather": "STORM: S&P 500 (SPY 739.18) is +1.0% vs its 200-day average (732.18). Money waits in SGOV until SPY closes 2%+ above the average (746.82) 2 days in a row.",
  "holdings": [
   {
    "ticker": "ANT",
