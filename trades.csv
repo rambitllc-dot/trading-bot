@@ -66,3 +66,4 @@ time_utc,strategy,side,symbol,qty,price,strategy_cash_after
 2026-12-01 14:31,Stock momentum (top 10 of the S&P 500),BUY,AMD,0.02097138,435.83,0.26
 2026-12-04 14:31,Anthropic gradual buy ($25 a week for 4 weeks),BUY,ANT,0.20908285,119.52,25.03
 2026-12-07 14:31,S&P 500 trend (200 day),SELL,SPY,0.12702144,723.11,92.33
+2026-12-08 14:31,Tesla trend (200 day),SELL,TSLA,0.19218865,357.20,69.07
