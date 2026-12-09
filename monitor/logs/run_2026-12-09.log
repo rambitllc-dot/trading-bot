@@ -1,0 +1,64 @@
+IB sync: 2 position(s) as of 2026-12-08 (ANT, GOOGL), cash 20.48; 0 new trade(s) saved
+Portfolio as of 2026-12-09
+Value $990.93 · cost $982.14 · P&L $8.79 (+0.9%) · net delta 4 shares · theta $0.00/day · 3/3 positions priced
+
+- ANT shares x1: mark $116.80, value $116.80, P&L $6.83 (+6.2%). No target or stop set. YOUR PLAN: HOLD (no target or stop set).
+- GOOGL shares x3: mark $284.55, value $853.65, P&L $1.96 (+0.2%). No target or stop set. YOUR PLAN: HOLD (no target or stop set).
+- CASH shares x20.48: mark $1.00, value $20.48, P&L $0.00 (+0.0%). Cash. YOUR PLAN: HOLD (cash).
+
+ANALYTICS
+Net delta 4 shares-equivalent · daily theta $0.00 (what the book loses per day if nothing moves) · net vega $0.00 per IV point
+
+By ticker: GOOGL 86% (over cap), ANT 12%, CASH 2%
+By sector: Communication Services 86% (over cap), Technology 12%, Cash 2%
+
+Flags:
+- [info] GOOGL is 86% of the book (cap 40%).
+- [info] Communication Services is 86% of the book (cap 60%).
+
+MARKET ENVIRONMENT (macro gate)
+56/100 · Mixed (vix level 65, vix percentile 16, term structure 48, breadth 73, credit 68)
+
+NEWS (Claude summaries, facts only)
+- ANT: analysis failed: Claude API 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChqeVJMrbvRnK4WUpp9qW"}
+- GOOGL: analysis failed: Claude API 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChqeVK8FKRosehYC5YeNQ"}
+Claude cost this run: $0.0000
+
+OPPORTUNITIES (candidates to research, not recommendations)
+Scanned 528 of 531 stocks.
+- Watchlist SPCX 135.13: 22.8% above your buy level -> YOUR PLAN: WAIT
+- Watchlist ANT -: no price data (not trading yet?)
+- Watchlist PLTR 184.42: watching (no buy level set) -> YOUR PLAN: WAIT
+Momentum leaders: MRNA (+818% over 12 months), SNDK (+266% over 12 months), MU (+191% over 12 months), DELL (+139% over 12 months), AMD (+106% over 12 months)
+Pullbacks in uptrends: PRU (+9% above its 200-day average, RSI-2 2 after a sharp drop), XLY (+2% above its 200-day average, RSI-2 4 after a sharp drop), AEE (+4% above its 200-day average, RSI-2 5 after a sharp drop), BEN (+9% above its 200-day average, RSI-2 5 after a sharp drop), MPC (+15% above its 200-day average, RSI-2 5 after a sharp drop)
+New 52-week highs: PANW (new 52-week high at 471.11), MAR (new 52-week high at 432.09), DGX (new 52-week high at 271.62), CBOE (new 52-week high at 388.74), V (new 52-week high at 437.47)
+Unusual volume: VRSK (volume 4.4x normal, +4% on the day), JKHY (volume 3.4x normal, -6% on the day)
+
+ROTATION (follow the money)
+Strongest stocks you don't own: TRGP (91), OKTA (90), CRWD (90), PANW (89), NUE (88)
+Status: 8-fund plan: GOOGL held (switch not armed yet), -15.1% vs 200-day
+
+AUTOPILOT (practice account): off (add ALPACA_AUTO_KEY / ALPACA_AUTO_SECRET to turn on the practice autopilot)
+
+WINS & LOSSES
+Locked-in (realized) -120.52 from 16 win(s) / 28 loss(es), win rate 36%; fees 39.10
+Open (not locked in) +8.79 · total -111.73
+
+SWAP SCORECARD (bought stock vs sold stock since the idea; + means the swap helped)
+- 2026-11-05 ASML -> MRK [yes]: -0.1 pts after 34 day(s)
+- 2026-11-05 DIS -> MRNA [yes]: -7.2 pts after 34 day(s)
+- 2026-11-05 LRCX -> TXN [yes]: -2.9 pts after 34 day(s)
+- 2026-11-05 QQQ -> CNC [yes]: -17.5 pts after 34 day(s)
+- 2026-11-10 MRNA -> TGT [yes]: +5.0 pts after 29 day(s)
+- 2026-11-12 CNC -> BEN [yes]: +6.0 pts after 27 day(s)
+- 2026-11-12 MRK -> VTRS [yes]: +0.5 pts after 27 day(s)
+- 2026-11-16 TGT -> HUM [partly]: -17.0 pts after 23 day(s)
+- 2026-11-18 VTRS -> CPAY [partly]: +1.3 pts after 21 day(s)
+
+YOU vs S&P 500 (same buys and sells made in SPY, since 2026-03-27): your stocks 990.93 vs 1,078.24 -> -87.31
+4 of 9 swap ideas are ahead; average edge -3.6 pts
+
+ALERTS (2)
+- [info] GOOGL is 86% of the book (cap 40%). -> YOUR PLAN: REVIEW
+- [info] Communication Services is 86% of the book (cap 60%). -> YOUR PLAN: REVIEW
+Notifier: sent
