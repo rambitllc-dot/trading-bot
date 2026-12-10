@@ -25,7 +25,7 @@ You'll get a GitHub notification for: a move of 5% or more in a day, crossing th
 
 ## Anthropic watch (ANT)
 
-**$120.58** · +14.3% since the bot first saw it trading on 2026-11-19 ($105.52) · 14 days of price history
+**$120.46** · +14.2% since the bot first saw it trading on 2026-11-19 ($105.52) · 14 days of price history
 
 
 ## All strategies
@@ -34,8 +34,8 @@ You'll get a GitHub notification for: a move of 5% or more in a day, crossing th
 
 | Rank | Strategy | Type | Market | Worth now | Profit | Trades |
 |---|---|---|---|---:|---:|---:|
-| 1 | Anthropic buy & hold | Hold | Stock | $114.47 | +$14.47 (+14.5%) | 1 |
-| 2 | Anthropic gradual buy ($25 a week for 4 weeks) | Gradual buy | Stock | $113.94 | +$13.94 (+13.9%) | 3 |
+| 1 | Anthropic buy & hold | Hold | Stock | $114.36 | +$14.36 (+14.4%) | 1 |
+| 2 | Anthropic gradual buy ($25 a week for 4 weeks) | Gradual buy | Stock | $113.85 | +$13.85 (+13.9%) | 3 |
 | 3 | Apple buy & hold | Hold | Stock | $103.55 | +$3.55 (+3.5%) | 1 |
 | 4 | Apple trend (200 day) | Static rule | Stock | $103.55 | +$3.55 (+3.5%) | 1 |
 | 5 | Amazon buy & hold | Hold | Stock | $101.75 | +$1.75 (+1.7%) | 1 |
@@ -58,7 +58,7 @@ You'll get a GitHub notification for: a move of 5% or more in a day, crossing th
 | 22 | Tesla buy & hold | Hold | Stock | $86.12 | -$13.88 (-13.9%) | 1 |
 | 23 | Stock momentum (top 10 of the S&P 500) | Monthly pick | Stock | $84.42 | -$15.58 (-15.6%) | 18 |
 | 24 | Tesla trend (200 day) | Static rule | Stock | $69.07 | -$30.93 (-30.9%) | 10 |
-| 25 | Nvidia buy & hold | Hold | Stock | $64.10 | -$35.90 (-35.9%) | 1 |
+| 25 | Nvidia buy & hold | Hold | Stock | $64.19 | -$35.81 (-35.8%) | 1 |
 | 26 | Bitcoin buy & hold | Hold | Bitcoin | $62.16 | -$37.84 (-37.8%) | 1 |
 
 ## Holding vs trading, same asset
@@ -69,18 +69,18 @@ You'll get a GitHub notification for: a move of 5% or more in a day, crossing th
 | S&P 500 | $94.74 | $92.33 | holding |
 | Apple | $103.55 | $103.55 | about even |
 | Microsoft | $87.29 | $87.29 | about even |
-| Nvidia | $64.10 | $95.80 | trading |
+| Nvidia | $64.19 | $95.80 | trading |
 | Amazon | $101.75 | $99.20 | holding |
 | Tesla | $86.12 | $69.07 | holding |
 | SpaceX | $97.50 | $100.00 | trading |
-| Anthropic | $114.47 | $100.00 | holding |
+| Anthropic | $114.36 | $100.00 | holding |
 
-**All together:** $2,434.45 from $2,600 (-165.55)
+**All together:** $2,434.34 from $2,600 (-165.66)
 
 ## What each one is doing
 
-- **Anthropic buy & hold:** ANT $113.96, cash $0.51. Holding.
-- **Anthropic gradual buy ($25 a week for 4 weeks):** ANT $88.91, cash $25.03. Bought 3 of 4 times; next buy on or after 2026-12-11.
+- **Anthropic buy & hold:** ANT $113.85, cash $0.51. Holding.
+- **Anthropic gradual buy ($25 a week for 4 weeks):** ANT $88.82, cash $25.03. Bought 3 of 4 times; next buy on or after 2026-12-11.
 - **Apple buy & hold:** AAPL $103.04, cash $0.51. Holding.
 - **Apple trend (200 day):** AAPL $103.04, cash $0.51. Signal: in the market (price $352.37 vs 200d avg $307.87).
 - **Amazon buy & hold:** AMZN $101.24, cash $0.51. Holding.
@@ -103,7 +103,7 @@ You'll get a GitHub notification for: a move of 5% or more in a day, crossing th
 - **Tesla buy & hold:** TSLA $85.61, cash $0.51. Holding.
 - **Stock momentum (top 10 of the S&P 500):** MRNA $10.70, SNDK $0.80, MU $8.43, DELL $8.54, STX $8.78, WDC $9.00, OKTA $8.97, PANW $10.57, HPE $9.41, AMD $8.96, cash $0.26. Holding AMD, DELL, HPE, MRNA, MU, OKTA, PANW, SNDK, STX, WDC until next month's scan.
 - **Tesla trend (200 day):** cash $69.07. Signal: in cash (price $349.01 vs 200d avg $380.44).
-- **Nvidia buy & hold:** NVDA $63.59, cash $0.51. Holding.
+- **Nvidia buy & hold:** NVDA $63.68, cash $0.51. Holding.
 - **Bitcoin buy & hold:** BTC/USD $59.77, cash $2.39. Holding.
 
 ## 15-minute Bitcoin betting test (paper)
