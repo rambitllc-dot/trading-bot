@@ -90,11 +90,11 @@
       "trades": 1
     },
     "msft_trend": {
-      "cash": 0.51,
+      "cash": 84.54,
       "pos": {
-        "MSFT": 0.191624678
+        "MSFT": 0.0
       },
-      "trades": 1
+      "trades": 2
     },
     "nvda_hold": {
       "cash": 0.51,
@@ -221,19 +221,19 @@
       "trades": 0
     },
     "ant_gradual": {
-      "cash": 25.03,
+      "cash": 0.14,
       "pos": {
-        "ANT": 0.7373701429999999
+        "ANT": 0.9453066499999999
       },
-      "trades": 3,
+      "trades": 4,
       "bought_on": {
-        "ANT": "2026-12-04"
+        "ANT": "2026-12-11"
       },
-      "buys_done": 3,
-      "last_buy": "2026-12-04"
+      "buys_done": 4,
+      "last_buy": "2026-12-11"
     }
   },
-  "last_check_utc": "2026-12-11 14:01",
+  "last_check_utc": "2026-12-11 14:31",
   "bets": {
     "live_from": "2026-11-02T18:40:20Z",
     "signals": {
@@ -310,7 +310,7 @@
         "live_mdd": -0.9904760977888508
       }
     },
-    "last_t": "2026-12-11T13:45:00Z"
+    "last_t": "2026-12-11T14:15:00Z"
   },
   "spacex_watch": {
     "spy_at_ipo": 737.01,

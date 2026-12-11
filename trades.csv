@@ -67,3 +67,5 @@ time_utc,strategy,side,symbol,qty,price,strategy_cash_after
 2026-12-04 14:31,Anthropic gradual buy ($25 a week for 4 weeks),BUY,ANT,0.20908285,119.52,25.03
 2026-12-07 14:31,S&P 500 trend (200 day),SELL,SPY,0.12702144,723.11,92.33
 2026-12-08 14:31,Tesla trend (200 day),SELL,TSLA,0.19218865,357.20,69.07
+2026-12-11 14:31,Microsoft trend (200 day),SELL,MSFT,0.19162468,438.51,84.54
+2026-12-11 14:31,Anthropic gradual buy ($25 a week for 4 weeks),BUY,ANT,0.20793651,119.70,0.14
