@@ -1,7 +1,7 @@
 # Paper trading scoreboard
 
 Each strategy started with **$100** of paper money on 2026-11-02.
-Last update: Dec 11, 2026 05:01 UTC · Bitcoin $46,660.92 · US stock market closed
+Last update: Dec 11, 2026 05:31 UTC · Bitcoin $46,626.71 · US stock market closed
 
 ## SpaceX watch (SPCX)
 
@@ -59,13 +59,13 @@ You'll get a GitHub notification for: a move of 5% or more in a day, crossing th
 | 23 | Stock momentum (top 10 of the S&P 500) | Monthly pick | Stock | $79.76 | -$20.24 (-20.2%) | 18 |
 | 24 | Tesla trend (200 day) | Static rule | Stock | $69.07 | -$30.93 (-30.9%) | 10 |
 | 25 | Nvidia buy & hold | Hold | Stock | $61.03 | -$38.97 (-39.0%) | 1 |
-| 26 | Bitcoin buy & hold | Hold | Bitcoin | $60.34 | -$39.66 (-39.7%) | 1 |
+| 26 | Bitcoin buy & hold | Hold | Bitcoin | $60.30 | -$39.70 (-39.7%) | 1 |
 
 ## Holding vs trading, same asset
 
 | Asset | Buy & hold | With trading rule | Better so far |
 |---|---:|---:|---|
-| Bitcoin | $60.34 | $100.00 | trading |
+| Bitcoin | $60.30 | $100.00 | trading |
 | S&P 500 | $92.71 | $92.33 | about even |
 | Apple | $101.58 | $101.58 | about even |
 | Microsoft | $85.11 | $85.11 | about even |
@@ -75,7 +75,7 @@ You'll get a GitHub notification for: a move of 5% or more in a day, crossing th
 | SpaceX | $98.19 | $100.00 | trading |
 | Anthropic | $110.24 | $100.00 | holding |
 
-**All together:** $2,396.19 from $2,600 (-203.81)
+**All together:** $2,396.15 from $2,600 (-203.85)
 
 ## What each one is doing
 
@@ -104,7 +104,7 @@ You'll get a GitHub notification for: a move of 5% or more in a day, crossing th
 - **Stock momentum (top 10 of the S&P 500):** MRNA $10.20, SNDK $0.75, MU $8.23, DELL $7.76, STX $8.24, WDC $8.47, OKTA $8.44, PANW $10.16, HPE $8.73, AMD $8.53, cash $0.26. Holding AMD, DELL, HPE, MRNA, MU, OKTA, PANW, SNDK, STX, WDC until next month's scan.
 - **Tesla trend (200 day):** cash $69.07. Signal: in cash (price $347.77 vs 200d avg $380.09).
 - **Nvidia buy & hold:** NVDA $60.52, cash $0.51. Holding.
-- **Bitcoin buy & hold:** BTC/USD $57.95, cash $2.39. Holding.
+- **Bitcoin buy & hold:** BTC/USD $57.91, cash $2.39. Holding.
 
 ## 15-minute Bitcoin betting test (paper)
 
