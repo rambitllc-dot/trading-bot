@@ -1,7 +1,7 @@
 # Paper trading scoreboard
 
 Each strategy started with **$100** of paper money on 2026-11-02.
-Last update: Dec 12, 2026 10:31 UTC · Bitcoin $47,692.80 · US stock market closed
+Last update: Dec 12, 2026 11:01 UTC · Bitcoin $47,688.75 · US stock market closed
 
 ## SpaceX watch (SPCX)
 
@@ -75,7 +75,7 @@ You'll get a GitHub notification for: a move of 5% or more in a day, crossing th
 | SpaceX | $101.51 | $100.00 | holding |
 | Anthropic | $115.51 | $100.00 | holding |
 
-**All together:** $2,412.84 from $2,600 (-187.16)
+**All together:** $2,412.83 from $2,600 (-187.17)
 
 ## What each one is doing
 
@@ -96,7 +96,7 @@ You'll get a GitHub notification for: a move of 5% or more in a day, crossing th
 - **Momentum rotation (SPY/QQQ/GLD/BND):** SPY $92.65, cash $0.51. Holding SPY until next month's check.
 - **S&P 500 buy & hold:** SPY $92.64, cash $0.51. Holding.
 - **S&P 500 trend (200 day):** cash $92.33. Signal: in cash (price $705.35 vs 200d avg $733.22).
-- **Mix 60% stocks / 20% gold / 10% BTC / 10% cash:** SPY $54.38, GLD $18.73, BTC/USD $6.07, cash $11.88. Rebalanced 2026-12, next rebalance next month.
+- **Mix 60% stocks / 20% gold / 10% BTC / 10% cash:** SPY $54.38, GLD $18.73, BTC/USD $6.06, cash $11.88. Rebalanced 2026-12, next rebalance next month.
 - **Wide momentum (10 ETFs):** XLE $86.47, cash $0.51. Holding XLE until next month's check.
 - **Tesla buy & hold:** TSLA $85.20, cash $0.51. Holding.
 - **Microsoft buy & hold:** MSFT $84.22, cash $0.51. Holding.
