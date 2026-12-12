@@ -1,7 +1,7 @@
 # Paper trading scoreboard
 
 Each strategy started with **$100** of paper money on 2026-11-02.
-Last update: Dec 12, 2026 09:01 UTC · Bitcoin $47,489.91 · US stock market closed
+Last update: Dec 12, 2026 09:31 UTC · Bitcoin $47,590.96 · US stock market closed
 
 ## SpaceX watch (SPCX)
 
@@ -51,7 +51,7 @@ You'll get a GitHub notification for: a move of 5% or more in a day, crossing th
 | 15 | Momentum rotation (SPY/QQQ/GLD/BND) | Monthly pick | ETF | $93.16 | -$6.84 (-6.8%) | 1 |
 | 16 | S&P 500 buy & hold | Hold | ETF | $93.15 | -$6.85 (-6.8%) | 1 |
 | 17 | S&P 500 trend (200 day) | Static rule | ETF | $92.33 | -$7.67 (-7.7%) | 4 |
-| 18 | Mix 60% stocks / 20% gold / 10% BTC / 10% cash | Static rule (rebalance) | Mixed | $91.02 | -$8.98 (-9.0%) | 4 |
+| 18 | Mix 60% stocks / 20% gold / 10% BTC / 10% cash | Static rule (rebalance) | Mixed | $91.04 | -$8.96 (-9.0%) | 4 |
 | 19 | Wide momentum (10 ETFs) | Monthly pick | ETF | $86.98 | -$13.02 (-13.0%) | 1 |
 | 20 | Tesla buy & hold | Hold | Stock | $85.71 | -$14.29 (-14.3%) | 1 |
 | 21 | Microsoft buy & hold | Hold | Stock | $84.73 | -$15.27 (-15.3%) | 1 |
@@ -59,13 +59,13 @@ You'll get a GitHub notification for: a move of 5% or more in a day, crossing th
 | 23 | Stock momentum (top 10 of the S&P 500) | Monthly pick | Stock | $80.05 | -$19.95 (-19.9%) | 18 |
 | 24 | Tesla trend (200 day) | Static rule | Stock | $69.07 | -$30.93 (-30.9%) | 10 |
 | 25 | Nvidia buy & hold | Hold | Stock | $62.28 | -$37.72 (-37.7%) | 1 |
-| 26 | Bitcoin buy & hold | Hold | Bitcoin | $61.37 | -$38.63 (-38.6%) | 1 |
+| 26 | Bitcoin buy & hold | Hold | Bitcoin | $61.49 | -$38.51 (-38.5%) | 1 |
 
 ## Holding vs trading, same asset
 
 | Asset | Buy & hold | With trading rule | Better so far |
 |---|---:|---:|---|
-| Bitcoin | $61.37 | $100.00 | trading |
+| Bitcoin | $61.49 | $100.00 | trading |
 | S&P 500 | $93.15 | $92.33 | holding |
 | Apple | $100.86 | $100.86 | about even |
 | Microsoft | $84.73 | $84.54 | about even |
@@ -75,7 +75,7 @@ You'll get a GitHub notification for: a move of 5% or more in a day, crossing th
 | SpaceX | $101.51 | $100.00 | holding |
 | Anthropic | $115.51 | $100.00 | holding |
 
-**All together:** $2,412.56 from $2,600 (-187.44)
+**All together:** $2,412.70 from $2,600 (-187.30)
 
 ## What each one is doing
 
@@ -96,7 +96,7 @@ You'll get a GitHub notification for: a move of 5% or more in a day, crossing th
 - **Momentum rotation (SPY/QQQ/GLD/BND):** SPY $92.65, cash $0.51. Holding SPY until next month's check.
 - **S&P 500 buy & hold:** SPY $92.64, cash $0.51. Holding.
 - **S&P 500 trend (200 day):** cash $92.33. Signal: in cash (price $705.35 vs 200d avg $733.22).
-- **Mix 60% stocks / 20% gold / 10% BTC / 10% cash:** SPY $54.38, GLD $18.73, BTC/USD $6.04, cash $11.88. Rebalanced 2026-12, next rebalance next month.
+- **Mix 60% stocks / 20% gold / 10% BTC / 10% cash:** SPY $54.38, GLD $18.73, BTC/USD $6.05, cash $11.88. Rebalanced 2026-12, next rebalance next month.
 - **Wide momentum (10 ETFs):** XLE $86.47, cash $0.51. Holding XLE until next month's check.
 - **Tesla buy & hold:** TSLA $85.20, cash $0.51. Holding.
 - **Microsoft buy & hold:** MSFT $84.22, cash $0.51. Holding.
@@ -104,7 +104,7 @@ You'll get a GitHub notification for: a move of 5% or more in a day, crossing th
 - **Stock momentum (top 10 of the S&P 500):** MRNA $10.05, SNDK $0.76, MU $8.83, DELL $7.34, STX $8.31, WDC $8.68, OKTA $8.40, PANW $10.19, HPE $8.42, AMD $8.81, cash $0.26. Holding AMD, DELL, HPE, MRNA, MU, OKTA, PANW, SNDK, STX, WDC until next month's scan.
 - **Tesla trend (200 day):** cash $69.07. Signal: in cash (price $349.10 vs 200d avg $379.80).
 - **Nvidia buy & hold:** NVDA $61.77, cash $0.51. Holding.
-- **Bitcoin buy & hold:** BTC/USD $58.98, cash $2.39. Holding.
+- **Bitcoin buy & hold:** BTC/USD $59.10, cash $2.39. Holding.
 
 ## 15-minute Bitcoin betting test (paper)
 
@@ -116,7 +116,7 @@ Guessing if each 15-minute candle closes up or down. A win pays 0.8x the bet, so
 
 | Method | Type | Bets | Win rate | $100 is now | Worst drop |
 |---|---|---:|---:|---:|---:|
-| Reversal: bet against unusually big moves | Static (one fixed method) | 520 | 54.0% | $28.99 | -79% |
+| Reversal: bet against unusually big moves | Static (one fixed method) | 521 | 54.1% | $30.15 | -79% |
 | Coin flip (luck benchmark) | Luck benchmark | 531 | 47.1% | $1.00 (ran out) | -99% |
 | Session momentum: follow the busiest hour's direction | Static (one fixed method) | 757 | 49.9% | $0.99 (ran out) | -99% |
 | Trend: bet with the 1-hour trend when the last candle agrees | Static (one fixed method) | 496 | 46.4% | $0.98 (ran out) | -99% |
