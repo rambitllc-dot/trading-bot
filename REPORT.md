@@ -1,7 +1,7 @@
 # Paper trading scoreboard
 
 Each strategy started with **$100** of paper money on 2026-11-02.
-Last update: Dec 13, 2026 05:31 UTC · Bitcoin $48,428.50 · US stock market closed
+Last update: Dec 13, 2026 06:01 UTC · Bitcoin $48,408.00 · US stock market closed
 
 ## SpaceX watch (SPCX)
 
@@ -58,14 +58,14 @@ You'll get a GitHub notification for: a move of 5% or more in a day, crossing th
 | 22 | Microsoft trend (200 day) | Static rule | Stock | $84.54 | -$15.46 (-15.5%) | 2 |
 | 23 | Stock momentum (top 10 of the S&P 500) | Monthly pick | Stock | $80.05 | -$19.95 (-19.9%) | 18 |
 | 24 | Tesla trend (200 day) | Static rule | Stock | $69.07 | -$30.93 (-30.9%) | 10 |
-| 25 | Bitcoin buy & hold | Hold | Bitcoin | $62.53 | -$37.47 (-37.5%) | 1 |
+| 25 | Bitcoin buy & hold | Hold | Bitcoin | $62.51 | -$37.49 (-37.5%) | 1 |
 | 26 | Nvidia buy & hold | Hold | Stock | $62.28 | -$37.72 (-37.7%) | 1 |
 
 ## Holding vs trading, same asset
 
 | Asset | Buy & hold | With trading rule | Better so far |
 |---|---:|---:|---|
-| Bitcoin | $62.53 | $100.00 | trading |
+| Bitcoin | $62.51 | $100.00 | trading |
 | S&P 500 | $93.15 | $92.33 | holding |
 | Apple | $100.86 | $100.86 | about even |
 | Microsoft | $84.73 | $84.54 | about even |
@@ -75,7 +75,7 @@ You'll get a GitHub notification for: a move of 5% or more in a day, crossing th
 | SpaceX | $101.51 | $100.00 | holding |
 | Anthropic | $115.51 | $100.00 | holding |
 
-**All together:** $2,413.85 from $2,600 (-186.15)
+**All together:** $2,413.82 from $2,600 (-186.18)
 
 ## What each one is doing
 
@@ -103,7 +103,7 @@ You'll get a GitHub notification for: a move of 5% or more in a day, crossing th
 - **Microsoft trend (200 day):** cash $84.54. Signal: in cash (price $439.73 vs 200d avg $447.12).
 - **Stock momentum (top 10 of the S&P 500):** MRNA $10.05, SNDK $0.76, MU $8.83, DELL $7.34, STX $8.31, WDC $8.68, OKTA $8.40, PANW $10.19, HPE $8.42, AMD $8.81, cash $0.26. Holding AMD, DELL, HPE, MRNA, MU, OKTA, PANW, SNDK, STX, WDC until next month's scan.
 - **Tesla trend (200 day):** cash $69.07. Signal: in cash (price $349.10 vs 200d avg $379.80).
-- **Bitcoin buy & hold:** BTC/USD $60.14, cash $2.39. Holding.
+- **Bitcoin buy & hold:** BTC/USD $60.12, cash $2.39. Holding.
 - **Nvidia buy & hold:** NVDA $61.77, cash $0.51. Holding.
 
 ## 15-minute Bitcoin betting test (paper)
