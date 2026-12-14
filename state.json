@@ -189,9 +189,14 @@
       "trades": 1
     },
     "spcx_trend": {
-      "cash": 100.0,
-      "pos": {},
-      "trades": 0
+      "cash": 0.51,
+      "pos": {
+        "SPCX": 0.687009722
+      },
+      "trades": 1,
+      "bought_on": {
+        "SPCX": "2026-12-14"
+      }
     },
     "spcx_gradual": {
       "cash": 0.14,
@@ -233,7 +238,7 @@
       "last_buy": "2026-12-11"
     }
   },
-  "last_check_utc": "2026-12-14 14:01",
+  "last_check_utc": "2026-12-14 14:31",
   "bets": {
     "live_from": "2026-11-02T18:40:20Z",
     "signals": {
@@ -310,7 +315,7 @@
         "live_mdd": -0.9904760977888508
       }
     },
-    "last_t": "2026-12-14T13:45:00Z"
+    "last_t": "2026-12-14T14:15:00Z"
   },
   "spacex_watch": {
     "spy_at_ipo": 737.01,

@@ -69,3 +69,4 @@ time_utc,strategy,side,symbol,qty,price,strategy_cash_after
 2026-12-08 14:31,Tesla trend (200 day),SELL,TSLA,0.19218865,357.20,69.07
 2026-12-11 14:31,Microsoft trend (200 day),SELL,MSFT,0.19162468,438.51,84.54
 2026-12-11 14:31,Anthropic gradual buy ($25 a week for 4 weeks),BUY,ANT,0.20793651,119.70,0.14
+2026-12-14 14:31,SpaceX trend (50 day),BUY,SPCX,0.68700972,144.82,0.51
