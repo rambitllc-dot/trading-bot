@@ -1,14 +1,14 @@
 {
- "id": "2026-12-14T21:32:24Z",
- "asof": "2026-12-14",
+ "id": "2026-12-15T15:39:46Z",
+ "asof": "2026-12-15",
  "strategy": "themes",
  "funds": {
   "GOOGL": {
    "armed": false,
    "in": true,
-   "close": 266.5899963378906,
-   "ma200": 334.33461517333984,
-   "gap": -20.262520170197217
+   "close": 266.30999755859375,
+   "ma200": 334.1377198791504,
+   "gap": -20.29933116952145
   }
  },
  "in_funds": [
@@ -16,8 +16,8 @@
  ],
  "out_funds": [],
  "fallback": "SGOV",
- "equity": 943.4599880981445,
- "cash": 20.48,
+ "equity": 948.6150213623047,
+ "cash": 21.14,
  "sells": [
   {
    "ticker": "ANT",
@@ -35,24 +35,24 @@
  "deposit_candidates": [],
  "earnings_soon": {},
  "storm": true,
- "weather": "STORM: S&P 500 (SPY 697.43) is -4.9% vs its 200-day average (733.32). Money waits in SGOV until SPY closes 2%+ above the average (747.99) 2 days in a row.",
+ "weather": "STORM: S&P 500 (SPY 694.77) is -5.3% vs its 200-day average (733.39). Money waits in SGOV until SPY closes 2%+ above the average (748.06) 2 days in a row.",
  "holdings": [
   {
    "ticker": "ANT",
-   "value": 123.20999908447266,
-   "pnl": 13.239499084472655,
-   "pnl_pct": 12.039136936244406,
+   "value": 128.4250030517578,
+   "pnl": 18.45450305175781,
+   "pnl_pct": 16.781321401428393,
    "entry_price": 109.9705,
-   "mark": 123.20999908447266,
+   "mark": 128.4250030517578,
    "entry_date": "2026-12-01"
   },
   {
    "ticker": "GOOGL",
-   "value": 799.7699890136719,
-   "pnl": -51.921010986328156,
-   "pnl_pct": -6.096226329305835,
+   "value": 799.0500183105469,
+   "pnl": -52.640981689453156,
+   "pnl_pct": -6.180760591511845,
    "entry_price": 283.897,
-   "mark": 266.5899963378906,
+   "mark": 266.3500061035156,
    "entry_date": "2026-11-30"
   }
  ],
