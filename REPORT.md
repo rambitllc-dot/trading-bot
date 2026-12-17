@@ -1,7 +1,7 @@
 # Paper trading scoreboard
 
 Each strategy started with **$100** of paper money on 2026-11-02.
-Last update: Dec 17, 2026 09:01 UTC · Bitcoin $44,902.98 · US stock market closed
+Last update: Dec 17, 2026 09:31 UTC · Bitcoin $44,922.32 · US stock market closed
 
 ## SpaceX watch (SPCX)
 
@@ -59,13 +59,13 @@ You'll get a GitHub notification for: a move of 5% or more in a day, crossing th
 | 23 | Microsoft buy & hold | Hold | Stock | $81.31 | -$18.69 (-18.7%) | 1 |
 | 24 | Tesla trend (200 day) | Static rule | Stock | $69.07 | -$30.93 (-30.9%) | 10 |
 | 25 | Nvidia buy & hold | Hold | Stock | $60.01 | -$39.99 (-40.0%) | 1 |
-| 26 | Bitcoin buy & hold | Hold | Bitcoin | $58.16 | -$41.84 (-41.8%) | 1 |
+| 26 | Bitcoin buy & hold | Hold | Bitcoin | $58.18 | -$41.82 (-41.8%) | 1 |
 
 ## Holding vs trading, same asset
 
 | Asset | Buy & hold | With trading rule | Better so far |
 |---|---:|---:|---|
-| Bitcoin | $58.16 | $100.00 | trading |
+| Bitcoin | $58.18 | $100.00 | trading |
 | S&P 500 | $91.89 | $92.33 | about even |
 | Apple | $97.09 | $97.09 | about even |
 | Microsoft | $81.31 | $84.54 | trading |
@@ -75,7 +75,7 @@ You'll get a GitHub notification for: a move of 5% or more in a day, crossing th
 | SpaceX | $103.74 | $101.59 | holding |
 | Anthropic | $124.77 | $100.00 | holding |
 
-**All together:** $2,419.90 from $2,600 (-180.10)
+**All together:** $2,419.92 from $2,600 (-180.08)
 
 ## What each one is doing
 
@@ -104,7 +104,7 @@ You'll get a GitHub notification for: a move of 5% or more in a day, crossing th
 - **Microsoft buy & hold:** MSFT $80.80, cash $0.51. Holding.
 - **Tesla trend (200 day):** cash $69.07. Signal: in cash (price $363.50 vs 200d avg $379.27).
 - **Nvidia buy & hold:** NVDA $59.50, cash $0.51. Holding.
-- **Bitcoin buy & hold:** BTC/USD $55.77, cash $2.39. Holding.
+- **Bitcoin buy & hold:** BTC/USD $55.79, cash $2.39. Holding.
 
 ## 15-minute Bitcoin betting test (paper)
 
@@ -116,7 +116,7 @@ Guessing if each 15-minute candle closes up or down. A win pays 0.8x the bet, so
 
 | Method | Type | Bets | Win rate | $100 is now | Worst drop |
 |---|---|---:|---:|---:|---:|
-| Reversal: bet against unusually big moves | Static (one fixed method) | 585 | 52.5% | $10.87 | -92% |
+| Reversal: bet against unusually big moves | Static (one fixed method) | 586 | 52.4% | $10.33 | -92% |
 | Coin flip (luck benchmark) | Luck benchmark | 531 | 47.1% | $1.00 (ran out) | -99% |
 | Session momentum: follow the busiest hour's direction | Static (one fixed method) | 757 | 49.9% | $0.99 (ran out) | -99% |
 | Trend: bet with the 1-hour trend when the last candle agrees | Static (one fixed method) | 496 | 46.4% | $0.98 (ran out) | -99% |
