@@ -1,0 +1,69 @@
+IB sync failed, kept positions.json as it was: IB refused the request: Token has expired.
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
+  warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
+  warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
+Portfolio as of 2026-12-18
+Value $1,023.68 · cost $982.80 · P&L $40.88 (+4.2%) · net delta 4 shares · theta $0.00/day · 3/3 positions priced
+
+- ANT shares x1: mark $155.07, value $155.07, P&L $45.10 (+41.0%). No target or stop set. YOUR PLAN: HOLD (no target or stop set).
+- GOOGL shares x3: mark $282.49, value $847.47, P&L -$4.22 (-0.5%). No target or stop set. YOUR PLAN: HOLD (no target or stop set).
+- CASH shares x21.14: mark $1.00, value $21.14, P&L $0.00 (+0.0%). Cash. YOUR PLAN: HOLD (cash).
+
+ANALYTICS
+Net delta 4 shares-equivalent · daily theta $0.00 (what the book loses per day if nothing moves) · net vega $0.00 per IV point
+
+By ticker: GOOGL 83% (over cap), ANT 15%, CASH 2%
+By sector: Communication Services 83% (over cap), Technology 15%, Cash 2%
+
+Flags:
+- [info] GOOGL is 83% of the book (cap 40%).
+- [info] Communication Services is 83% of the book (cap 60%).
+
+MARKET ENVIRONMENT (macro gate)
+70/100 · Calm (vix level 81, vix percentile 52, term structure 81, breadth 64, credit 67)
+
+NEWS (Claude summaries, facts only)
+- ANT: analysis failed: Claude API 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Ci9uUXBLQYUKET1LtGR9k"}
+- GOOGL: analysis failed: Claude API 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Ci9uUY7PMn6EdTiEKWu7a"}
+Claude cost this run: $0.0000
+
+OPPORTUNITIES (candidates to research, not recommendations)
+Scanned 528 of 531 stocks.
+- Watchlist SPCX 154.00: 40.0% above your buy level -> YOUR PLAN: WAIT
+- Watchlist ANT -: no price data (not trading yet?)
+- Watchlist PLTR 204.26: watching (no buy level set) -> YOUR PLAN: WAIT
+Momentum leaders: MRNA (+545% over 12 months), SNDK (+275% over 12 months), MU (+213% over 12 months), AMD (+168% over 12 months), DELL (+147% over 12 months)
+Pullbacks in uptrends: LLY (+14% above its 200-day average, RSI-2 1 after a sharp drop), FOXA (+9% above its 200-day average, RSI-2 2 after a sharp drop), SGOV (+1% above its 200-day average, RSI-2 2 after a sharp drop), ZBH (+11% above its 200-day average, RSI-2 8 after a sharp drop)
+New 52-week highs: PANW (new 52-week high at 487.45), ANET (new 52-week high at 226.20), CPAY (new 52-week high at 471.49), DGX (new 52-week high at 271.81), CIBR (new 52-week high at 116.36)
+Unusual volume: MOS (volume 11.5x normal, +4% on the day), CCL (volume 4.6x normal, +7% on the day), ACN (volume 4.2x normal, +4% on the day), LDOS (volume 3.8x normal, +3% on the day), SYY (volume 3.5x normal, +4% on the day)
+
+ROTATION (follow the money)
+Strongest stocks you don't own: PANW (90), FTNT (89), ILMN (88), KEYS (86), P (86)
+Status: 8-fund plan: GOOGL held (switch not armed yet), -15.4% vs 200-day
+
+AUTOPILOT (practice account): off (add ALPACA_AUTO_KEY / ALPACA_AUTO_SECRET to turn on the practice autopilot)
+
+WINS & LOSSES
+Locked-in (realized) -120.52 from 16 win(s) / 28 loss(es), win rate 36%; fees 39.10
+Open (not locked in) +40.88 · total -79.64
+
+SWAP SCORECARD (bought stock vs sold stock since the idea; + means the swap helped)
+- 2026-11-05 ASML -> MRK [yes]: -12.6 pts after 43 day(s)
+- 2026-11-05 DIS -> MRNA [yes]: -11.3 pts after 43 day(s)
+- 2026-11-05 LRCX -> TXN [yes]: +1.2 pts after 43 day(s)
+- 2026-11-05 QQQ -> CNC [yes]: -20.7 pts after 43 day(s)
+- 2026-11-10 MRNA -> TGT [yes]: +7.1 pts after 38 day(s)
+- 2026-11-12 CNC -> BEN [yes]: -1.9 pts after 36 day(s)
+- 2026-11-12 MRK -> VTRS [yes]: +2.9 pts after 36 day(s)
+- 2026-11-16 TGT -> HUM [partly]: -10.5 pts after 32 day(s)
+- 2026-11-18 VTRS -> CPAY [partly]: +5.6 pts after 30 day(s)
+
+YOU vs S&P 500 (same buys and sells made in SPY, since 2026-03-27): your stocks 1,023.68 vs 1,082.75 -> -59.07
+4 of 9 swap ideas are ahead; average edge -4.5 pts
+
+ALERTS (3)
+- [warn] Market environment moved from Mixed (57) to Calm (70). -> YOUR PLAN: REVIEW
+- [info] GOOGL is 83% of the book (cap 40%). -> YOUR PLAN: REVIEW
+- [info] Communication Services is 83% of the book (cap 60%). -> YOUR PLAN: REVIEW
+Notifier: sent
