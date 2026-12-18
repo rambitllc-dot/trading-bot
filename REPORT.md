@@ -1,7 +1,7 @@
 # Paper trading scoreboard
 
 Each strategy started with **$100** of paper money on 2026-11-02.
-Last update: Dec 18, 2026 10:01 UTC · Bitcoin $44,255.74 · US stock market closed
+Last update: Dec 18, 2026 10:31 UTC · Bitcoin $44,252.54 · US stock market closed
 
 ## SpaceX watch (SPCX)
 
@@ -59,7 +59,7 @@ You'll get a GitHub notification for: a move of 5% or more in a day, crossing th
 | 23 | Microsoft trend (200 day) | Static rule | Stock | $84.54 | -$15.46 (-15.5%) | 2 |
 | 24 | Tesla trend (200 day) | Static rule | Stock | $69.07 | -$30.93 (-30.9%) | 10 |
 | 25 | Nvidia buy & hold | Hold | Stock | $67.09 | -$32.91 (-32.9%) | 1 |
-| 26 | Bitcoin buy & hold | Hold | Bitcoin | $57.35 | -$42.65 (-42.6%) | 1 |
+| 26 | Bitcoin buy & hold | Hold | Bitcoin | $57.35 | -$42.65 (-42.7%) | 1 |
 
 ## Holding vs trading, same asset
 
@@ -75,7 +75,7 @@ You'll get a GitHub notification for: a move of 5% or more in a day, crossing th
 | SpaceX | $107.44 | $105.21 | holding |
 | Anthropic | $130.65 | $100.00 | holding |
 
-**All together:** $2,479.60 from $2,600 (-120.40)
+**All together:** $2,479.59 from $2,600 (-120.41)
 
 ## What each one is doing
 
@@ -116,7 +116,7 @@ Guessing if each 15-minute candle closes up or down. A win pays 0.8x the bet, so
 
 | Method | Type | Bets | Win rate | $100 is now | Worst drop |
 |---|---|---:|---:|---:|---:|
-| Reversal: bet against unusually big moves | Static (one fixed method) | 599 | 52.1% | $8.34 | -94% |
+| Reversal: bet against unusually big moves | Static (one fixed method) | 600 | 52.0% | $7.92 | -94% |
 | Coin flip (luck benchmark) | Luck benchmark | 531 | 47.1% | $1.00 (ran out) | -99% |
 | Session momentum: follow the busiest hour's direction | Static (one fixed method) | 757 | 49.9% | $0.99 (ran out) | -99% |
 | Trend: bet with the 1-hour trend when the last candle agrees | Static (one fixed method) | 496 | 46.4% | $0.98 (ran out) | -99% |
