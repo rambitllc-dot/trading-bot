@@ -1,14 +1,14 @@
 {
- "asof": "2026-12-21",
+ "asof": "2026-12-22",
  "totals": {
-  "value": 1040.1200109863282,
+  "value": 1028.7500463867189,
   "cost": 982.8015,
   "positions": 3,
   "priced": 3,
   "net_delta": 4.0,
   "daily_theta": 0,
-  "pnl": 57.31851098632819,
-  "pnl_pct": 5.832155423687102
+  "pnl": 45.94854638671882,
+  "pnl_pct": 4.675262134491941
  },
  "positions": [
   {
@@ -23,13 +23,13 @@
    "target_price": null,
    "stop_price": null,
    "add_below": null,
-   "spot": 148.5,
+   "spot": 137.85000610351562,
    "status": "ok",
-   "mark": 148.5,
+   "mark": 137.85000610351562,
    "cost": 109.9705,
-   "value": 148.5,
-   "pnl": 38.5295,
-   "pnl_pct": 35.03621425745995,
+   "value": 137.85000610351562,
+   "pnl": 27.879506103515624,
+   "pnl_pct": 25.35180444165992,
    "delta": 1.0,
    "pos_delta": 1.0,
    "progress_target": null,
@@ -51,13 +51,13 @@
    "target_price": null,
    "stop_price": null,
    "add_below": null,
-   "spot": 290.1600036621094,
+   "spot": 289.9200134277344,
    "status": "ok",
-   "mark": 290.1600036621094,
+   "mark": 289.9200134277344,
    "cost": 851.691,
-   "value": 870.4800109863281,
-   "pnl": 18.789010986328094,
-   "pnl_pct": 2.2060830731248884,
+   "value": 869.7600402832031,
+   "pnl": 18.069040283203094,
+   "pnl_pct": 2.121548810918877,
    "delta": 1.0,
    "pos_delta": 3.0,
    "progress_target": null,
@@ -95,11 +95,11 @@
   }
  ],
  "analytics": {
-  "asof": "2026-12-21",
-  "total_value": 1040.1200109863282,
+  "asof": "2026-12-22",
+  "total_value": 1028.7500463867189,
   "total_cost": 982.8015,
-  "pnl": 57.31851098632819,
-  "pnl_pct": 5.832155423687102,
+  "pnl": 45.94854638671882,
+  "pnl_pct": 4.675262134491941,
   "net_delta": 4.0,
   "daily_theta": 0,
   "net_vega": 0,
@@ -109,16 +109,16 @@
     {
      "kind": "ticker",
      "name": "GOOGL",
-     "value": 870.4800109863281,
-     "pct": 83.69034359418454,
+     "value": 869.7600402832031,
+     "pct": 84.54532209627239,
      "cap_pct": 40,
      "over_cap": true
     },
     {
      "kind": "ticker",
      "name": "ANT",
-     "value": 148.5,
-     "pct": 14.27719863395186,
+     "value": 137.85000610351562,
+     "pct": 13.399756975728605,
      "cap_pct": 40,
      "over_cap": false
     },
@@ -126,7 +126,7 @@
      "kind": "ticker",
      "name": "CASH",
      "value": 21.14,
-     "pct": 2.032457771863585,
+     "pct": 2.0549209279989897,
      "cap_pct": 40,
      "over_cap": false
     }
@@ -135,16 +135,16 @@
     {
      "kind": "sector",
      "name": "Communication Services",
-     "value": 870.4800109863281,
-     "pct": 83.69034359418454,
+     "value": 869.7600402832031,
+     "pct": 84.54532209627239,
      "cap_pct": 60,
      "over_cap": true
     },
     {
      "kind": "sector",
      "name": "Technology",
-     "value": 148.5,
-     "pct": 14.27719863395186,
+     "value": 137.85000610351562,
+     "pct": 13.399756975728605,
      "cap_pct": 60,
      "over_cap": false
     },
@@ -152,7 +152,7 @@
      "kind": "sector",
      "name": "Cash",
      "value": 21.14,
-     "pct": 2.032457771863585,
+     "pct": 2.0549209279989897,
      "cap_pct": 60,
      "over_cap": false
     }
@@ -164,38 +164,38 @@
     "kind": "concentration",
     "severity": "info",
     "position_id": null,
-    "message": "GOOGL is 84% of the book (cap 40%)."
+    "message": "GOOGL is 85% of the book (cap 40%)."
    },
    {
     "kind": "concentration",
     "severity": "info",
     "position_id": null,
-    "message": "Communication Services is 84% of the book (cap 60%)."
+    "message": "Communication Services is 85% of the book (cap 60%)."
    }
   ]
  },
  "macro": {
-  "score": 72.9,
+  "score": 71.5,
   "label": "Calm",
   "inputs": {
-   "vix": 17.0,
-   "vix_1y_percentile": 41.66666666666667,
-   "vix_vix3m_ratio": 0.8547008809285077,
+   "vix": 17.350000381469727,
+   "vix_1y_percentile": 46.42857142857143,
+   "vix_vix3m_ratio": 0.8618977200597655,
    "sectors_above_200d": "7 of 11",
-   "hyg_tlt_ratio": 0.9522380653352016
+   "hyg_tlt_ratio": 0.9529294612403726
   },
   "missing": [],
   "components": {
    "vix_level": {
-    "score": 82.1,
+    "score": 80.9,
     "weight": 0.25
    },
    "vix_percentile": {
-    "score": 58.3,
+    "score": 53.6,
     "weight": 0.15
    },
    "term_structure": {
-    "score": 81.8,
+    "score": 79.4,
     "weight": 0.2
    },
    "breadth": {
@@ -203,7 +203,7 @@
     "weight": 0.2
    },
    "credit": {
-    "score": 72.6,
+    "score": 73.0,
     "weight": 0.2
    }
   },
@@ -214,162 +214,162 @@
    "ticker": "ANT",
    "headlines": [
     {
-     "title": "Trump thanks Musk, Dells, Anthropic co-founder for Account contributions",
-     "summary": "President Trump touted Trump Accounts for children and thanked donors, including Dell (DELL) founder Michael Dell, SpaceX (SPCX) CEO Elon Musk, and Anthropic (ANT) co-founder Tom Brown.",
-     "publisher": "Yahoo Finance Video",
-     "published": "2026-12-21 20:21 UTC",
-     "link": "https://finance.yahoo.com/video/trump-thanks-musk-dells-anthropic-co-founder-for-account-contributions-202149116.html"
+     "title": "Anthropic's internal controls weren't enough to catch rogue AI agents, report says",
+     "summary": "Researchers at METR say Anthropic's internal controls weren't enough to catch rogue AI agents.",
+     "publisher": "Yahoo Finance",
+     "published": "2026-12-22 20:39 UTC",
+     "link": "https://finance.yahoo.com/technology/article/anthropics-internal-controls-werent-enough-to-catch-rogue-ai-agents-report-says-203937560.html"
     },
     {
-     "title": "Wall Street's word of the year: Compute. Do Anthropic's numbers justify its valuation hype?",
-     "summary": "Today's Market Hang panel examines Anthropic's (ANT)  rapid stock gains, lofty valuation, and revenue projections, warning that soaring share prices are raising the bar for the AI giant to deliver on Wall Street's expectations. Plus, the word \"compute\": the team debates over compute futures and AI chip prices. \n\nToday's panel  includes Yahoo Finance's Julie Hyman, Axios Markets Reporter Emily Peck, ETF.com President Dave Nadig,  and Tema ETFs Chief Investment Strategist Paisley Nardini.\n\n",
+     "title": "Are Trump Accounts good for the kids but bad for the company?",
+     "summary": "Host Pras Subramanian and his panel of experts weigh in on Trump Accounts, praising the financial-literacy upside while countering that companies like SpaceX (SPCX) and Anthropic (ANT) shouldn't give away shareholder capital.\n\nToday's panel includes Mark Malek, Siebert Financial chief investment officer; Seana Smith, Global X ETFs Senior Investment Strategist; and Ryan Payne, Payne Capital Management president and \"Payne Points of Wealth\" podcast host.",
      "publisher": "Yahoo Finance Video",
-     "published": "2026-12-21 18:38 UTC",
-     "link": "https://finance.yahoo.com/video/wall-streets-word-of-the-year-compute-do-anthropics-numbers-justify-its-valuation-hype-183801617.html"
+     "published": "2026-12-22 19:01 UTC",
+     "link": "https://finance.yahoo.com/video/are-trump-accounts-good-for-the-kids-but-bad-for-the-company-190103923.html"
     },
     {
-     "title": "Can Anthropic's numbers justify its valuation hype?",
-     "summary": "Tema ETFs Chief Investment Strategist Paisley Nardini joins Market Hang to examine Anthropic's (ANT) rapid stock gains, lofty valuation, and revenue projections, warning that soaring share prices are raising the bar for the AI giant to deliver on Wall Street's expectations.\n\nToday's Market Hang panels include Yahoo Finance's Julie Hyman, Axios Markets Reporter Emily Peck, ETF.com President Dave Nadig,  and Tema ETFs Chief Investment Strategist Paisley Nardini.\n\n",
+     "title": "Anthropic's new public limits with its models come with a twist",
+     "summary": "\"In the Loop\" host Ejaaz Ahamadeen discusses Anthropic's (ANT) announcement that it is restricting its public models from helping with AI research on LLM pre-training data, tokenization, model architectures, optimizers, and scaling, citing the risk of dangerous capabilities spreading, despite the company not applying the same limits to itself.",
      "publisher": "Yahoo Finance Video",
-     "published": "2026-12-21 18:05 UTC",
-     "link": "https://finance.yahoo.com/video/can-anthropics-numbers-justify-its-valuation-hype-180516238.html"
+     "published": "2026-12-22 15:49 UTC",
+     "link": "https://finance.yahoo.com/video/anthropics-new-public-limits-with-its-models-come-with-a-twist-154916483.html"
     },
     {
-     "title": "Anthropic stock sinks 10% on its first day in the Nasdaq-100",
+     "title": "Chip stocks slide as surprising winners emerge",
+     "summary": "\u201cThe 8:30\" hosts Jake Conley, Julie Hyman, and Pras Subramanian take a look at the premarket sell-off in semiconductor stocks and highlight some of the surprising names, including Xerox (XRX) and MP Materials (MP), bucking the trend ahead of the opening bell.",
+     "publisher": "Yahoo Finance Video",
+     "published": "2026-12-22 14:57 UTC",
+     "link": "https://finance.yahoo.com/video/chip-stocks-slide-as-surprising-winners-emerge-145708988.html"
+    },
+    {
+     "title": "Anthropic stock extends losses after Nasdaq-100 debut despite flurry of product announcements",
+     "summary": "Anthropic stock fell on Tuesday, extending losses from its first day in the Nasdaq-100 despite a flurry of new product announcements from the AI company.",
+     "publisher": "Yahoo Finance",
+     "published": "2026-12-22 14:00 UTC",
+     "link": "https://finance.yahoo.com/technology/article/anthropic-stock-extends-losses-after-nasdaq-100-debut-despite-flurry-of-product-announcements-140033635.html"
+    },
+    {
+     "title": "Anthropic stock slides further after joining the Nasdaq 100",
+     "summary": "Anthropic stock (ANT) continues to slide in Tuesday's pre-market trading after the AI company's inclusion in the Nasdaq 100 (^NDX) on Monday.\n\nThe 8:30 Hosts Jake Conley, Julie Hyman, and Pras Subramanian report more on Anthropic's latest stock moves.",
+     "publisher": "Yahoo Finance Video",
+     "published": "2026-12-22 13:46 UTC",
+     "link": "https://finance.yahoo.com/video/anthropic-stock-slides-further-after-joining-the-nasdaq-100-134641155.html"
+    },
+    {
+     "title": "Anthropic blocks AI research on Claude, but not for itself",
+     "summary": "Anthropic now blocks people from using its public Claude models for AI research, but its own models stay unrestricted. Host Ejaaz Ahamadeen breaks down what is blocked, why Anthropic wants to slow the spread of new discoveries, the Declaude backlash and how OpenAI's new Voyager program is open to only a few vetted users.",
+     "publisher": "Yahoo Finance Video",
+     "published": "2026-12-22 12:00 UTC",
+     "link": "https://finance.yahoo.com/video/anthropic-blocks-ai-research-claude-120000396.html"
+    },
+    {
+     "title": "Stock market today: Dow, S&P 500, Nasdaq slip as Nvidia leads chip stocks lower",
+     "summary": "Stocks churned as investors eyed the direction markets will take going into the Santa Claus rally period.",
+     "publisher": "Yahoo Finance",
+     "published": "2026-12-22 09:04 UTC",
+     "link": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html"
+    },
+    {
+     "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 on the same day OpenAI debuts new model",
+     "summary": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 models.",
+     "publisher": "Yahoo Finance",
+     "published": "2026-12-21 21:48 UTC",
+     "link": "https://finance.yahoo.com/technology/article/anthropic-launches-claude-opus-56-and-sonnet-56-on-the-same-day-openai-debuts-new-model-214847850.html"
+    },
+    {
+     "title": "Anthropic stock sinks 4% on its first day in the Nasdaq-100",
      "summary": "Anthropic stock fell on Monday, putting shares on track for their worst day since going public last month.",
      "publisher": "Yahoo Finance",
      "published": "2026-12-21 15:53 UTC",
-     "link": "https://finance.yahoo.com/technology/article/anthropic-stock-sinks-10-on-its-first-day-in-the-nasdaq-100-155354200.html"
-    },
-    {
-     "title": "As AI gets cheaper, OpenAI and Anthropic look to cash in on exclusivity",
-     "summary": "OpenAI and Anthropic have spent much of this year racing to make artificial intelligence cheaper to use. They're also reportedly exploring ways to charge some customers $100 million or more for access to technology the rest of us can't get.",
-     "publisher": "Yahoo Finance",
-     "published": "2026-12-21 15:47 UTC",
-     "link": "https://finance.yahoo.com/technology/article/as-ai-gets-cheaper-openai-and-anthropic-look-to-cash-in-on-exclusivity-154720844.html"
-    },
-    {
-     "title": "Claude AI discovered a possible 23rd amino acid",
-     "summary": "In the Loop Host Ejaaz Ahamadeen discusses how AI agents, like Anthropic's (ANT) Claude, continue to lead the way in biological breakthroughs by digesting large quantities of scientific research data.",
-     "publisher": "Yahoo Finance Video",
-     "published": "2026-12-21 15:28 UTC",
-     "link": "https://finance.yahoo.com/video/claude-ai-discovered-a-possible-23rd-amino-acid-152844294.html"
-    },
-    {
-     "title": "Anthropic to block Claude from use in AI pre-training research",
-     "summary": "\u201cThe 8:30\" hosts Jake Conley, Julie Hyman, and Pras Subramanian discuss Anthropic's (ANT) responsible scaling officer, saying the company would block Claude from being used for pre-training research.",
-     "publisher": "Yahoo Finance Video",
-     "published": "2026-12-21 14:21 UTC",
-     "link": "https://finance.yahoo.com/video/anthropic-block-claude-ai-pre-142106347.html"
-    },
-    {
-     "title": "RBC warns AI infrastructure spending could be a bubble that pops in 2027",
-     "summary": "Cracks in the armor of the AI trade remain.",
-     "publisher": "Yahoo Finance",
-     "published": "2026-12-21 12:55 UTC",
-     "link": "https://finance.yahoo.com/markets/article/rbc-warns-ai-infrastructure-spending-could-be-a-bubble-that-pops-in-2027-125523250.html"
-    },
-    {
-     "title": "AI is exposing errors in human scientific papers",
-     "summary": "AI is catching faked images, made-up data and errors in thousands of published science papers, often for under $100. Host Ejaaz Ahamadeen breaks down the biggest finds, why the mistakes went unnoticed for so long, and Anthropic's Claude Conjectures: more than 200 new biology claims plus a $100 million fund to test them.",
-     "publisher": "Yahoo Finance Video",
-     "published": "2026-12-21 12:00 UTC",
-     "link": "https://finance.yahoo.com/video/ai-exposing-errors-human-scientific-120000491.html"
-    },
-    {
-     "title": "Anthropic entering the Nasdaq-100 proves profits can wait in the AI era",
-     "summary": "Anthropic has a big week on tap.",
-     "publisher": "Yahoo Finance",
-     "published": "2026-12-21 10:16 UTC",
-     "link": "https://finance.yahoo.com/markets/article/anthropic-entering-the-nasdaq-100-proves-profits-can-wait-in-the-ai-era-101606846.html"
+     "link": "https://finance.yahoo.com/technology/article/anthropic-stock-sinks-4-on-its-first-day-in-the-nasdaq-100-214358443.html"
     }
    ],
    "model": "claude-haiku-5-5",
-   "status": "analysis failed: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFatxQrc543sWR1GB5FN\"}"
+   "status": "analysis failed: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiHUi69hF8QbZPCPYEjFJ\"}"
   },
   {
    "ticker": "GOOGL",
    "headlines": [
     {
-     "title": "Wall St closes higher for fourth straight day as Alphabet, Meta climb",
-     "summary": "By Saeed Azhar, Purvi Agarwal and Anjana Jayakrishnan Nair NEW YORK, Dec 21 (Reuters) - The S&P 500 and the Nasdaq posted a fourth straight session of gains on Monday at the start of a holiday-",
-     "publisher": "Reuters",
-     "published": "2026-12-21 21:24 UTC",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-100-futures-hit-five-125245389.html"
-    },
-    {
-     "title": "Stocks close higher to start the holiday week",
-     "summary": "Stocks close higher Monday, kicking off the holiday-shortened trading week on a positive note as Wall Street's Santa Claus rally gains momentum.\n\nYahoo Finance Senior Business Reporter Brooke DiPalma and Senior Autos Reporter Pras Subramanian break down the day's biggest market movers and the key catalysts fueling the continued rally.",
-     "publisher": "Yahoo Finance Video",
-     "published": "2026-12-21 21:09 UTC",
-     "link": "https://finance.yahoo.com/video/stocks-close-higher-to-start-the-holiday-week-210943117.html"
-    },
-    {
-     "title": "Oracle's Off-Book Promises Equal 6.9 Years Of Cash",
-     "summary": "Oracle has signed $322 billion of data-center rent and purchases that do not show up as debt, 6.9 years of the $47 billion of cash its business brought in over the last year and the most of the five biggest AI builders. Meta follows at 6.1 years, Google at 5.9, Microsoft at 3.0 and Amazon at 2.5, against 0.4 to 1.4 years in 2023. Oracle\u2019s $288 billion of rent starts by May 2029 and runs 15 to 19 years.",
-     "publisher": "Trefis",
-     "published": "2026-12-21 20:40 UTC",
-     "link": "https://www.trefis.com/stock/orcl/articles/636904/oracle-s-322-billion-promise-7-years-of-cash-off-the-books/2026-12-21"
-    },
-    {
-     "title": "Sundar Pichai's Alphabet Just Got Hit With a $1 Billion FTC Penalty. Should Shareholders Be Worried?",
-     "summary": "The dollar amount is grabbing attention, but new limits on a key competitive advantage could matter more.",
+     "title": "My 3 Top Magnificent Seven Stocks to Buy Ahead of 2027",
+     "summary": "Most Magnificent Seven stocks have lagged this year, but Amazon, Alphabet, and Meta look like buys heading into 2027.",
      "publisher": "Motley Fool",
-     "published": "2026-12-21 20:35 UTC",
-     "link": "https://www.fool.com/investing/2026/12/21/sundar-pichai-alphabet-hit-with-usd1-billion-ftc-penalty-shareholders-worried/"
+     "published": "2026-12-22 21:20 UTC",
+     "link": "https://www.fool.com/investing/2026/12/22/my-3-top-magnificent-seven-stocks-to-buy-ahead-of-2027/"
     },
     {
-     "title": "Can Fed Hikes Stop Amazon's AI Build-Out?",
-     "summary": "The Fed raised its rate on December 9 and markets expect another hike in January, but in five build-outs since 1994, rate hikes alone never ended one. Over the last four quarters Amazon, Alphabet, Microsoft and Meta spent $615 billion on building, about $0.91 for every $1 of cash their businesses brought in, and Amazon is already at $1.28. The 2000 build-out ended when builders ran short of their own cash, even as the Fed cut, so the builders' cash matters more than the Fed.",
-     "publisher": "Trefis",
-     "published": "2026-12-21 20:30 UTC",
-     "link": "https://www.trefis.com/stock/amzn/articles/636900/can-fed-hikes-stop-the-ai-build-out-none-of-the-last-5-ended-that-way/2026-12-21"
+     "title": "Gemini Passes OpenAI and Anthropic in Daily Developer Spending on OpenRouter. Alphabet\u2019s Price Cuts Are Working",
+     "summary": "Key TakeawaysAlphabet (GOOG) surpassed OpenAI and Anthropic (ANT) in daily developer spending on OpenRouter on Nov. 29.",
+     "publisher": "TIKR",
+     "published": "2026-12-22 21:10 UTC",
+     "link": "https://www.tikr.com/blog/gemini-passes-openai-and-anthropic-in-daily-developer-spending-on-openrouter-alphabets-price-cuts-are-working?ref=yahoofinance&tlnk=yf-261222-xvf94233"
     },
     {
-     "title": "Anthropic shares plunge 11% after stock joins Nasdaq 100 index",
-     "summary": "The share drop comes as details emerge about a construction fiasco in which high winds toppled steel beams, crushing a data center project site \u2013 further delaying a key source of computing power for Anthropic.",
-     "publisher": "NY Post",
-     "published": "2026-12-21 20:00 UTC",
-     "link": "https://nypost.com/2026/12/21/business/anthropic-shares-plunge-11-after-stock-joins-nasdaq-100-index/"
+     "title": "Sector Update: Consumer Stocks Rise Late Afternoon",
+     "summary": "Consumer stocks were higher late Tuesday afternoon, with the State Street Consumer Staples Select Se",
+     "publisher": "MT Newswires",
+     "published": "2026-12-22 20:53 UTC",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-rise-afternoon-205347248.html"
     },
     {
-     "title": "Broadcom (AVGO) Is Growing Faster than Ever, and I Think the Stock Has Room to Run",
-     "summary": "Broadcom (AVGO) is growing faster than at any point in its history, and I think the stock still has plenty of room to run. The chipmaker designs custom artificial intelligence (AI) chips for some of the biggest names in tech and builds the networking gear that links thousands of those chips together, according to the company website. Yet its shares have spent most of the second half of 2026 heading the wrong way since hitting their June peak, according to TipRanks market data. That\u2019s what makes",
+     "title": "Anthropic's internal controls weren't enough to catch rogue AI agents, report says",
+     "summary": "Researchers at METR say Anthropic's internal controls weren't enough to catch rogue AI agents.",
+     "publisher": "Yahoo Finance",
+     "published": "2026-12-22 20:39 UTC",
+     "link": "https://finance.yahoo.com/technology/article/anthropics-internal-controls-werent-enough-to-catch-rogue-ai-agents-report-says-203937560.html"
+    },
+    {
+     "title": "JPMorgan Cuts S&P 500 Target, but Says These 2 Stocks Are Top Picks for 2027",
+     "summary": "Hindsight is 20/20, and it\u2019s clear now that the runaway bull market of recent years is slowing down. The S&P 500 index is down from its peak, and the Fed is turning hawkish; the FOMC this month initiated another 0.25% bump in interest rates. With the central bank putting a priority on fighting inflation rather than goosing short-term growth, investors are starting to worry that the good days are behind us. Slower growth, however, does not mean no growth. The analysts at JPMorgan, led by Dubravko",
      "publisher": "TipRanks",
-     "published": "2026-12-21 19:57 UTC",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-growing-faster-ever-195700430.html"
+     "published": "2026-12-22 19:04 UTC",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-cuts-p-500-target-190446557.html"
     },
     {
-     "title": "S&P 500 Rallies Ahead of Christmas, But Could Still Face Historic Year-End Losing Streak",
-     "summary": "A rebound in stocks heading into Christmas could offer investors some relief following weeks of uncertainty over the cost of artificial intelligence investments and rising interest rates. The S&P 500 rose 0.3 percent as of 12:30 p.m. ET on Monday, December 21, putting the benchmark index on track for its strongest four-day performance since April [\u2026]",
-     "publisher": "First for Money",
-     "published": "2026-12-21 19:09 UTC",
-     "link": "https://firstformoney.com/sp-500-rallies-ahead-of-christmas-but-could-still-face-historic-year-end-losing-streak/"
-    },
-    {
-     "title": "Equal Weight Beat The S&P 500. Switch Now?",
-     "summary": "The average S&P 500 stock beat the index by 5.8 points so far in 2026, counting dividends, the widest lead in a rising year since 2010. Rebuilt from its holdings, the index got just 0.3 points of its gain from its ten largest companies, about 41% of it on New Year\u2019s Eve, and 8.3 points from the other 492. A lead this big has come five times since 2004, and it said nothing reliable about the next year.",
+     "title": "Should Google's $200 Billion AI Bill Make You Sell?",
+     "summary": "If you own Alphabet or are thinking of buying it, the worry is probably the size of its AI spending. The stock closed at about $290 on Monday, Dec 21, roughly 28% below its May high, and the company plans to spend about $200 billion on servers and data centers in 2026. Alphabet's own history gives a steadier answer than that number suggests. It has spent ahead of its sales before, and owners were not punished for the spending itself. Whether sales keep growing is what to watch now.",
      "publisher": "Trefis",
-     "published": "2026-12-21 19:00 UTC",
-     "link": "https://www.trefis.com/stock/rsp/articles/637018/equal-weight-beat-the-s-p-500-switch-now/2026-12-21"
+     "published": "2026-12-22 19:00 UTC",
+     "link": "https://www.trefis.com/stock/googl/articles/637548/should-google-s-200-billion-ai-bill-make-you-sell/2026-12-22"
     },
     {
-     "title": "Google fixes a major weakness in its $899 laptop bet",
-     "summary": "The tech giant is expanding its laptops\u2019 capabilities as rising computer prices and intensifying competition from Apple put its strategy to the test.",
-     "publisher": "TheStreet",
-     "published": "2026-12-21 18:47 UTC",
-     "link": "https://www.thestreet.com/investing/google-fixes-a-major-weakness-in-its-899-laptop-bet"
+     "title": "2 AI Stocks That Crushed the Mag 7 in 2026 - More Upside Ahead",
+     "summary": "The Mag 7 lost momentum in 2026, but AMD and Micron soared. Discover what's driving their rallies and the catalysts for further gains.",
+     "publisher": "Zacks",
+     "published": "2026-12-22 19:00 UTC",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/2-ai-stocks-crushed-mag-190000853.html"
+    },
+    {
+     "title": "Chastened by the US midterms, data center industry tries to win over wary Americans",
+     "summary": "NEW YORK, Dec 22 (Reuters) - The US midterm elections signaled political trouble for the data center industry, with voters backing dozens of local ballot measures to crack down on the sprawling server warehouses. Now, with record investments at stake and the global AI race under way, the industry is trying to win over a hostile American public.",
+     "publisher": "Reuters",
+     "published": "2026-12-22 18:40 UTC",
+     "link": "https://finance.yahoo.com/technology/articles/analysis-chastened-us-midterms-data-111358694.html"
+    },
+    {
+     "title": "Could AI spending peak earlier than investors expect by 2028?",
+     "summary": "Yahoo Finance's Pras Subramanian and his panel of experts weigh in on recent forecasts projecting that AI capex spending could peak earlier than expected in the next couple of years.\n\nToday's Market Hang panel consists of Siebert Financial CIO Mark Malek, Payne Capital Management president Ryan Payne, and Global X ETFs senior investment strategist Seana Smith",
+     "publisher": "Yahoo Finance Video",
+     "published": "2026-12-22 18:16 UTC",
+     "link": "https://finance.yahoo.com/video/could-ai-spending-peak-earlier-than-investors-expect-by-2028-181627965.html"
+    },
+    {
+     "title": "In 2026, Elon Musk Made More Than Anyone In The World",
+     "summary": "Tesla is slumping and SpaceX shares are slipping, yet one billionaire still outpaced every rival on the Forbes list this year. The real story is the string of reckless bets behind it, and what he is wagering on next.",
+     "publisher": "24/7 Wall St.",
+     "published": "2026-12-22 18:13 UTC",
+     "link": "https://247wallst.com/investing/2026/12/22/in-2026-elon-musk-made-more-than-anyone-in-the-world/"
     }
    ],
    "model": "claude-haiku-5-5",
-   "status": "analysis failed: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFatxwMZRyCxzC4ZNuJg\"}"
+   "status": "analysis failed: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiHUi6jRbASxEjcH8FVsw\"}"
   }
  ],
  "alerts": [
   {
    "kind": "concentration",
    "severity": "info",
-   "message": "GOOGL is 84% of the book (cap 40%).",
+   "message": "GOOGL is 85% of the book (cap 40%).",
    "action": "REVIEW",
    "ticker": null,
    "position_id": null,
@@ -379,7 +379,7 @@
   {
    "kind": "concentration",
    "severity": "info",
-   "message": "Communication Services is 84% of the book (cap 60%).",
+   "message": "Communication Services is 85% of the book (cap 60%).",
    "action": "REVIEW",
    "ticker": null,
    "position_id": null,
@@ -393,332 +393,254 @@
    "momentum_leaders": [
     {
      "ticker": "MRNA",
-     "price": 245.66000366210938,
-     "chg_1d": 0.020352256467319085,
-     "rsi2": 86.73633501700614,
-     "ret_12m": 5.440387622534051,
-     "vs_200d": 1.0575862185649254,
+     "price": 249.30999755859375,
+     "chg_1d": 0.014857908662676333,
+     "rsi2": 91.72852845250475,
+     "ret_12m": 4.769230899454848,
+     "vs_200d": 1.0713661844870628,
      "high_52w": 282.5,
-     "from_high": -0.13040706668279867,
+     "from_high": -0.11748673430586287,
      "new_high": false,
-     "vol_ratio": 0.7709744517068016,
-     "reason": "+544% over 12 months"
+     "vol_ratio": 0.8914564916229542,
+     "reason": "+477% over 12 months"
     },
     {
      "ticker": "SNDK",
-     "price": 91.8499984741211,
-     "chg_1d": -0.005091001107634052,
-     "rsi2": 45.16220844090837,
-     "ret_12m": 2.4409912970116316,
-     "vs_200d": -0.4332926717261222,
+     "price": 86.33999633789062,
+     "chg_1d": -0.059989136938123355,
+     "rsi2": 14.674166551261692,
+     "ret_12m": 1.6679011038331661,
+     "vs_200d": -0.4674983848982954,
      "high_52w": 294.2987365722656,
-     "from_high": -0.6879021651811708,
+     "from_high": -0.7066246449322093,
      "new_high": false,
-     "vol_ratio": 0.8136846557727387,
-     "reason": "+244% over 12 months"
+     "vol_ratio": 0.7140968168525497,
+     "reason": "+167% over 12 months"
     },
     {
      "ticker": "MU",
-     "price": 800.0,
-     "chg_1d": -0.00789959343199742,
-     "rsi2": 40.478165728387204,
-     "ret_12m": 1.781026562561653,
-     "vs_200d": -0.0054893328609205705,
+     "price": 773.9149780273438,
+     "chg_1d": -0.032606277465820344,
+     "rsi2": 21.139795731509636,
+     "ret_12m": 1.2382113890260578,
+     "vs_200d": -0.04021271508451574,
      "high_52w": 1254.6095437059498,
-     "from_high": -0.3623514152164774,
+     "from_high": -0.38314276189761654,
      "new_high": false,
-     "vol_ratio": 0.6576011566718064,
-     "reason": "+178% over 12 months"
+     "vol_ratio": 0.6917908909355645,
+     "reason": "+124% over 12 months"
     },
     {
      "ticker": "DELL",
-     "price": 355.67999267578125,
-     "chg_1d": 0.004036676572424236,
-     "rsi2": 94.67578471853803,
-     "ret_12m": 1.569024056996938,
-     "vs_200d": -0.033312469331415184,
+     "price": 348.7200012207031,
+     "chg_1d": -0.019568127525864232,
+     "rsi2": 48.01215074723079,
+     "ret_12m": 1.2223680735930076,
+     "vs_200d": -0.05483742692396043,
      "high_52w": 594.6862090656501,
-     "from_high": -0.4019030755150468,
+     "from_high": -0.4136067124061955,
      "new_high": false,
-     "vol_ratio": 0.4241995620637483,
-     "reason": "+157% over 12 months"
-    },
-    {
-     "ticker": "AMD",
-     "price": 504.94000244140625,
-     "chg_1d": -0.015404461431184124,
-     "rsi2": 71.58829166225036,
-     "ret_12m": 1.4330548511960686,
-     "vs_200d": 0.11242353944376715,
-     "high_52w": 658.52001953125,
-     "from_high": -0.23321996679640145,
-     "new_high": false,
-     "vol_ratio": 0.6071813428695615,
-     "reason": "+143% over 12 months"
-    },
-    {
-     "ticker": "OKTA",
-     "price": 224.22999572753906,
-     "chg_1d": 0.0015632965744740712,
-     "rsi2": 97.64172156776362,
-     "ret_12m": 1.29247476901064,
-     "vs_200d": 0.5483451880938526,
-     "high_52w": 244.99000549316406,
-     "from_high": -0.08473819053897802,
-     "new_high": false,
-     "vol_ratio": 0.5736361908382437,
-     "reason": "+129% over 12 months"
-    },
-    {
-     "ticker": "MPC",
-     "price": 362.5,
-     "chg_1d": 0.0074761748135365735,
-     "rsi2": 91.54838294091887,
-     "ret_12m": 1.2202084077042583,
-     "vs_200d": 0.1297799725564257,
-     "high_52w": 492.60648590204005,
-     "from_high": -0.26411849950329946,
-     "new_high": false,
-     "vol_ratio": 0.5181110949905695,
+     "vol_ratio": 0.46226016418610943,
      "reason": "+122% over 12 months"
     },
     {
-     "ticker": "VLO",
-     "price": 360.9800109863281,
-     "chg_1d": 0.010129913205599417,
-     "rsi2": 96.13126061254171,
-     "ret_12m": 1.1209718895150678,
-     "vs_200d": 0.16207189017104962,
-     "high_52w": 459.83869303431436,
-     "from_high": -0.21498556677702008,
+     "ticker": "MPC",
+     "price": 367.239990234375,
+     "chg_1d": 0.01307583512931032,
+     "rsi2": 95.49855389467284,
+     "ret_12m": 1.212978815268015,
+     "vs_200d": 0.1418207760304111,
+     "high_52w": 492.60648590204005,
+     "from_high": -0.2544962343280951,
      "new_high": false,
-     "vol_ratio": 0.9308755479239447,
+     "vol_ratio": 0.6453381474984021,
+     "reason": "+121% over 12 months"
+    },
+    {
+     "ticker": "OKTA",
+     "price": 225.9499969482422,
+     "chg_1d": 0.007670700858386059,
+     "rsi2": 98.35243040288813,
+     "ret_12m": 1.122381206706188,
+     "vs_200d": 0.5523840058342686,
+     "high_52w": 244.99000549316406,
+     "from_high": -0.07771749099149738,
+     "new_high": false,
+     "vol_ratio": 0.5810282965322559,
      "reason": "+112% over 12 months"
     },
     {
-     "ticker": "BE",
-     "price": 210.72000122070312,
-     "chg_1d": -0.010100032629308697,
-     "rsi2": 75.43580349212766,
-     "ret_12m": 1.0958733640341718,
-     "vs_200d": -0.0743341859061647,
-     "high_52w": 351.2799987792969,
-     "from_high": -0.400136637574134,
+     "ticker": "VLO",
+     "price": 365.69000244140625,
+     "chg_1d": 0.013047790214778754,
+     "rsi2": 97.73058461741755,
+     "ret_12m": 1.0842407835227097,
+     "vs_200d": 0.17435421560546294,
+     "high_52w": 459.83869303431436,
+     "from_high": -0.20474286313675327,
      "new_high": false,
-     "vol_ratio": 0.5020401779367918,
-     "reason": "+110% over 12 months"
+     "vol_ratio": 0.8614746097280569,
+     "reason": "+108% over 12 months"
+    },
+    {
+     "ticker": "AMD",
+     "price": 475.6400146484375,
+     "chg_1d": -0.05802667178536469,
+     "rsi2": 24.32108090424559,
+     "ret_12m": 0.9884272558314844,
+     "vs_200d": 0.044732040426680664,
+     "high_52w": 658.52001953125,
+     "from_high": -0.2777136601146777,
+     "new_high": false,
+     "vol_ratio": 0.8208842351563223,
+     "reason": "+99% over 12 months"
+    },
+    {
+     "ticker": "APA",
+     "price": 41.36000061035156,
+     "chg_1d": 0.013228831934455343,
+     "rsi2": 93.29107569307396,
+     "ret_12m": 0.9203101038001154,
+     "vs_200d": 0.02444971469713142,
+     "high_52w": 52.959999084472656,
+     "from_high": -0.2190332076029453,
+     "new_high": false,
+     "vol_ratio": 0.8752182467568776,
+     "reason": "+92% over 12 months"
     },
     {
      "ticker": "CRWD",
-     "price": 256.1199951171875,
-     "chg_1d": 0.0038410117185994075,
-     "rsi2": 96.83022522398886,
-     "ret_12m": 1.0404810940135265,
-     "vs_200d": 0.3480007735094339,
+     "price": 253.4600067138672,
+     "chg_1d": -0.010385711596250902,
+     "rsi2": 64.38605914536475,
+     "ret_12m": 0.906914918744602,
+     "vs_200d": 0.3289324321246183,
      "high_52w": 286.989990234375,
-     "from_high": -0.10756471015583857,
+     "from_high": -0.11683328569447671,
      "new_high": false,
-     "vol_ratio": 0.6932362050066025,
-     "reason": "+104% over 12 months"
+     "vol_ratio": 0.48369816713466784,
+     "reason": "+91% over 12 months"
     }
    ],
    "pullback_in_uptrend": [
     {
-     "ticker": "LLY",
-     "price": 1314.469970703125,
-     "chg_1d": -0.0004030641040874139,
-     "rsi2": 0.9254446191961279,
-     "ret_12m": 0.2861393433869892,
-     "vs_200d": 0.14232483715592004,
-     "high_52w": 1475.25,
-     "from_high": -0.10898493766946282,
+     "ticker": "KMB",
+     "price": 101.19999694824219,
+     "chg_1d": -0.013549073391818212,
+     "rsi2": 7.963665410405397,
+     "ret_12m": 0.09769714009241004,
+     "vs_200d": 0.0004673366655674194,
+     "high_52w": 114.08618879538916,
+     "from_high": -0.1129513745985331,
      "new_high": false,
-     "vol_ratio": 0.9620060641550353,
-     "reason": "+14% above its 200-day average, RSI-2 1 after a sharp drop"
-    },
-    {
-     "ticker": "ZBH",
-     "price": 102.87999725341797,
-     "chg_1d": -0.007907422555021748,
-     "rsi2": 2.7149977541850916,
-     "ret_12m": 0.13447510929873951,
-     "vs_200d": 0.09893836597698757,
-     "high_52w": 112.55000305175781,
-     "from_high": -0.08591741924603014,
-     "new_high": false,
-     "vol_ratio": 1.193841097590792,
-     "reason": "+10% above its 200-day average, RSI-2 3 after a sharp drop"
-    },
-    {
-     "ticker": "HAS",
-     "price": 105.06999969482422,
-     "chg_1d": -0.06496398392212244,
-     "rsi2": 2.7187702626054175,
-     "ret_12m": 0.4387249995502569,
-     "vs_200d": 0.10623871758831638,
-     "high_52w": 123.8829104832524,
-     "from_high": -0.15186041977090525,
-     "new_high": false,
-     "vol_ratio": 1.727861078632111,
-     "reason": "+11% above its 200-day average, RSI-2 3 after a sharp drop"
-    },
-    {
-     "ticker": "CLX",
-     "price": 104.44999694824219,
-     "chg_1d": -0.043235332965735895,
-     "rsi2": 4.372136772086407,
-     "ret_12m": 0.10907326587479726,
-     "vs_200d": 0.08860892266969644,
-     "high_52w": 124.02506492874703,
-     "from_high": -0.15783154793549847,
-     "new_high": false,
-     "vol_ratio": 1.098548627006334,
-     "reason": "+9% above its 200-day average, RSI-2 4 after a sharp drop"
-    },
-    {
-     "ticker": "AWK",
-     "price": 151.5,
-     "chg_1d": -0.015338623430323772,
-     "rsi2": 9.951881332301042,
-     "ret_12m": 0.14466916103972105,
-     "vs_200d": 0.12389162975627732,
-     "high_52w": 160.49000549316406,
-     "from_high": -0.056015983459773655,
-     "new_high": false,
-     "vol_ratio": 0.7180941959026975,
-     "reason": "+12% above its 200-day average, RSI-2 10 after a sharp drop"
+     "vol_ratio": 0.8343107413350778,
+     "reason": "+0% above its 200-day average, RSI-2 8 after a sharp drop"
     }
    ],
    "new_52w_high": [
     {
-     "ticker": "PANW",
-     "price": 493.260009765625,
-     "chg_1d": 0.011919165890031946,
-     "rsi2": 97.73965957535151,
-     "ret_12m": 0.9460404641929063,
-     "vs_200d": 0.5975986125335002,
-     "high_52w": 503.5,
-     "from_high": -0.020337617148709075,
-     "new_high": true,
-     "vol_ratio": 0.8215235657199943,
-     "reason": "new 52-week high at 493.26"
-    },
-    {
      "ticker": "FTNT",
-     "price": 195.1300048828125,
-     "chg_1d": 0.027973856041023648,
-     "rsi2": 98.20714561765422,
-     "ret_12m": 0.6484013381049176,
-     "vs_200d": 0.3931434107377454,
-     "high_52w": 197.1300048828125,
-     "from_high": -0.010145588953791917,
+     "price": 196.72999572753906,
+     "chg_1d": 0.008199614639929242,
+     "rsi2": 98.56952145083302,
+     "ret_12m": 0.5523429819884862,
+     "vs_200d": 0.3989275748882528,
+     "high_52w": 197.39999389648438,
+     "from_high": -0.0033941144359743713,
      "new_high": true,
-     "vol_ratio": 0.7706621648898104,
-     "reason": "new 52-week high at 195.13"
+     "vol_ratio": 0.659141042706518,
+     "reason": "new 52-week high at 196.73"
     },
     {
-     "ticker": "ANET",
-     "price": 230.6699981689453,
-     "chg_1d": 0.019761278872722166,
-     "rsi2": 99.46888767407853,
-     "ret_12m": 0.5213448255447943,
-     "vs_200d": 0.3223946770771029,
-     "high_52w": 231.8300018310547,
-     "from_high": -0.005003682236756957,
+     "ticker": "MSI",
+     "price": 566.3499755859375,
+     "chg_1d": 0.010996221135123774,
+     "rsi2": 96.26449567831433,
+     "ret_12m": 0.41768396944248387,
+     "vs_200d": 0.24279285233019654,
+     "high_52w": 573.1318427384138,
+     "from_high": -0.011832996610470325,
      "new_high": true,
-     "vol_ratio": 0.8988770439848404,
-     "reason": "new 52-week high at 230.67"
-    },
-    {
-     "ticker": "CIBR",
-     "price": 118.0,
-     "chg_1d": 0.014094185124149394,
-     "rsi2": 98.53789929006074,
-     "ret_12m": 0.33517633215908305,
-     "vs_200d": 0.325105490063355,
-     "high_52w": 118.41000366210938,
-     "from_high": -0.003462576213402957,
-     "new_high": true,
-     "vol_ratio": 1.320229775338356,
-     "reason": "new 52-week high at 118.00"
+     "vol_ratio": 0.5693147078804348,
+     "reason": "new 52-week high at 566.35"
     },
     {
      "ticker": "WELL",
-     "price": 255.55999755859375,
-     "chg_1d": 0.00824553725421251,
-     "rsi2": 80.40584998281768,
-     "ret_12m": 0.31558017822988327,
-     "vs_200d": 0.13110393178217628,
-     "high_52w": 258.2900085449219,
-     "from_high": -0.010569557071555602,
+     "price": 258.6499938964844,
+     "chg_1d": 0.012091079853693287,
+     "rsi2": 93.05869432442651,
+     "ret_12m": 0.31050743288785077,
+     "vs_200d": 0.14343494309426963,
+     "high_52w": 259.135009765625,
+     "from_high": -0.00187167249064224,
      "new_high": true,
-     "vol_ratio": 0.8803317553493657,
-     "reason": "new 52-week high at 255.56"
+     "vol_ratio": 0.89150463149784,
+     "reason": "new 52-week high at 258.65"
     },
     {
-     "ticker": "A",
-     "price": 186.86000061035156,
-     "chg_1d": 0.012352360801164863,
-     "rsi2": 90.11114071252334,
-     "ret_12m": 0.2904004704745655,
-     "vs_200d": 0.29326570455380185,
-     "high_52w": 188.99000549316406,
-     "from_high": -0.011270463098058126,
+     "ticker": "VRSN",
+     "price": 337.9200134277344,
+     "chg_1d": 0.015720373164051615,
+     "rsi2": 92.86848053119027,
+     "ret_12m": 0.27260196919828483,
+     "vs_200d": 0.1824491660729901,
+     "high_52w": 343.8800048828125,
+     "from_high": -0.017331602217201203,
      "new_high": true,
-     "vol_ratio": 0.7289167520331152,
-     "reason": "new 52-week high at 186.86"
-    },
-    {
-     "ticker": "CSCO",
-     "price": 131.5,
-     "chg_1d": 0.004046718900183599,
-     "rsi2": 98.60042265240945,
-     "ret_12m": 0.25345291063209285,
-     "vs_200d": 0.24815086488052307,
-     "high_52w": 132.36000061035156,
-     "from_high": -0.006497435829448839,
-     "new_high": true,
-     "vol_ratio": 1.0709279208507982,
-     "reason": "new 52-week high at 131.50"
-    },
-    {
-     "ticker": "TMO",
-     "price": 721.5700073242188,
-     "chg_1d": 0.012886189428569672,
-     "rsi2": 95.22865950180343,
-     "ret_12m": 0.22806399275833122,
-     "vs_200d": 0.2547254058989079,
-     "high_52w": 727.0514649067775,
-     "from_high": -0.0075392978999933025,
-     "new_high": true,
-     "vol_ratio": 0.7779631289306157,
-     "reason": "new 52-week high at 721.57"
-    },
-    {
-     "ticker": "WAT",
-     "price": 487.0,
-     "chg_1d": 0.007676532494946597,
-     "rsi2": 90.52982854031549,
-     "ret_12m": 0.2130424754799436,
-     "vs_200d": 0.24941585482890294,
-     "high_52w": 492.1700134277344,
-     "from_high": -0.01050452747360131,
-     "new_high": true,
-     "vol_ratio": 0.45566975972022006,
-     "reason": "new 52-week high at 487.00"
+     "vol_ratio": 0.7187445769155173,
+     "reason": "new 52-week high at 337.92"
     },
     {
      "ticker": "AMT",
-     "price": 199.07000732421875,
-     "chg_1d": 0.004085608997406176,
-     "rsi2": 99.07691826897197,
-     "ret_12m": 0.08164641256271343,
-     "vs_200d": 0.12916528768670799,
+     "price": 200.66000366210938,
+     "chg_1d": 0.007987121511986661,
+     "rsi2": 99.57497351117858,
+     "ret_12m": 0.11191152297430107,
+     "vs_200d": 0.13755264256172217,
      "high_52w": 202.5,
-     "from_high": -0.01693823543595674,
+     "from_high": -0.009086401668595645,
      "new_high": true,
-     "vol_ratio": 1.173889956971528,
-     "reason": "new 52-week high at 199.07"
+     "vol_ratio": 1.0480691017133097,
+     "reason": "new 52-week high at 200.66"
+    },
+    {
+     "ticker": "DIS",
+     "price": 132.14999389648438,
+     "chg_1d": 0.01086206850266258,
+     "rsi2": 92.42512870187386,
+     "ret_12m": 0.06871645083393041,
+     "vs_200d": 0.2524372607044587,
+     "high_52w": 133.35399878738974,
+     "from_high": -0.009028637325116495,
+     "new_high": true,
+     "vol_ratio": 0.5614221824919378,
+     "reason": "new 52-week high at 132.15"
+    },
+    {
+     "ticker": "IDXX",
+     "price": 724.9500122070312,
+     "chg_1d": 0.00788285880215378,
+     "rsi2": 96.89759332028777,
+     "ret_12m": -0.03445469908546617,
+     "vs_200d": 0.24712348015720842,
+     "high_52w": 734.1300048828125,
+     "from_high": -0.012504587218508556,
+     "new_high": true,
+     "vol_ratio": 0.6427551569506726,
+     "reason": "new 52-week high at 724.95"
+    },
+    {
+     "ticker": "TKO",
+     "price": 224.1300048828125,
+     "chg_1d": 0.016923825270521498,
+     "rsi2": 85.90858636181083,
+     "ret_12m": -0.15602533172015198,
+     "vs_200d": 0.17650566159484793,
+     "high_52w": 224.1300048828125,
+     "from_high": 0.0,
+     "new_high": true,
+     "vol_ratio": 0.9063686136563501,
+     "reason": "new 52-week high at 224.13"
     }
    ],
    "unusual_volume": []
@@ -728,14 +650,14 @@
     "ticker": "SPCX",
     "buy_below": 110.0,
     "note": "EXAMPLE - SpaceX, buy if it drops to $110 (replace with your own level)",
-    "price": 151.77000427246094,
-    "to_buy_pct": 37.97273115678268,
-    "status": "38.0% above your buy level",
+    "price": 150.35000610351562,
+    "to_buy_pct": 36.68182373046876,
+    "status": "36.7% above your buy level",
     "action": "WAIT",
-    "chg_1d": -0.01448049173726662,
+    "chg_1d": -0.009356250437972613,
     "ret_12m": null,
     "vs_200d": null,
-    "rsi2": 49.35274815337116
+    "rsi2": 31.292971934904813
    },
    {
     "ticker": "ANT",
@@ -750,14 +672,14 @@
     "ticker": "PLTR",
     "buy_below": null,
     "note": "EXAMPLE - watch only, no buy level yet",
-    "price": 207.0399932861328,
+    "price": 205.75,
     "to_buy_pct": null,
     "status": "watching (no buy level set)",
     "action": "WAIT",
-    "chg_1d": 0.01361009915822664,
-    "ret_12m": -0.17238413131975494,
-    "vs_200d": 0.3095051173158665,
-    "rsi2": 98.24416340666667
+    "chg_1d": -0.006230647835995695,
+    "ret_12m": -0.25798944115179634,
+    "vs_200d": 0.2993194800742365,
+    "rsi2": 80.18546120107979
    }
   ],
   "alerts": [],
@@ -766,519 +688,526 @@
     "ticker": "MRNA",
     "headlines": [
      {
+      "title": "Sector Update: Healthcare Stocks Advance Late Afternoon",
+      "summary": "Healthcare stocks were higher late Tuesday afternoon, with the NYSE Healthcare Index rising 0.5% and",
+      "publisher": "MT Newswires",
+      "published": "2026-12-22 20:53 UTC",
+      "link": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-advance-afternoon-205321190.html"
+     },
+     {
+      "title": "Sector Update: Healthcare Stocks Higher Tuesday Afternoon",
+      "summary": "Healthcare stocks advanced Tuesday afternoon with the NYSE Healthcare Index rising 0.7% and the Stat",
+      "publisher": "MT Newswires",
+      "published": "2026-12-22 18:58 UTC",
+      "link": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-higher-tuesday-185825106.html"
+     },
+     {
+      "title": "The Best Stock in the S&P 500 This Year Is Up 733%, and It Isn\u2019t an AI Stock",
+      "summary": "While AI hardware names grabbed the headlines, a money-losing vaccine maker quietly outran them all on the strength of one cancer trial. Wall Street analysts still refuse to believe it, and the numbers show why.",
+      "publisher": "24/7 Wall St.",
+      "published": "2026-12-22 18:02 UTC",
+      "link": "https://247wallst.com/investing/2026/12/22/the-best-stock-in-the-sp-500-this-year-is-up-733-and-it-isnt-an-ai-stock/"
+     },
+     {
+      "title": "Moderna\u2019s cancer vaccine could accelerate path to cash breakeven, says Jefferies",
+      "summary": "Moderna Inc (NASDAQ:MRNA, XETRA:0QF) could launch its personalised cancer vaccine in the second half of 2027 after American regulators granted the treatment priority review, strengthening its prospects of reaching cash breakeven by 2028. Jefferies believes the biotechnology company is well...",
+      "publisher": "Proactive",
+      "published": "2026-12-22 17:58 UTC",
+      "link": "https://www.proactiveinvestors.com/companies/news/1103996/moderna-s-cancer-vaccine-could-accelerate-path-to-cash-breakeven-says-jefferies-1103996.html"
+     },
+     {
+      "title": "Jim Cramer Names These 2 Healthcare Stocks He\u2019d Own",
+      "summary": "Jim Cramer wants both a drugmaker facing a patent cliff and an insurer battered by audits. One has surged this year, the other has lagged, and the risks behind each could decide which call actually pays off.",
+      "publisher": "24/7 Wall St.",
+      "published": "2026-12-22 17:28 UTC",
+      "link": "https://247wallst.com/investing/2026/12/22/jim-cramer-names-these-2-healthcare-stocks-hed-own/"
+     },
+     {
+      "title": "Sector Update: Healthcare Stocks Advance Premarket Tuesday",
+      "summary": "Healthcare stocks were advancing premarket Tuesday, with the State Street Health Care Select Sector",
+      "publisher": "MT Newswires",
+      "published": "2026-12-22 14:22 UTC",
+      "link": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-advance-premarket-142237340.html"
+     },
+     {
+      "title": "Same Vaccine, Moderna Up 284% And Merck 2%",
+      "summary": "Moderna and Merck split the profits of the same cancer vaccine, yet from August 18, the day before its big result, to the December 17 close Moderna rose 284% and Merck 2%. When a small and a big company share a drug, the small one moves far more both ways: after its March 2020 COVID vaccine deal with Pfizer, BioNTech rose 1,018% to its high and then fell 78%. In eight past pairs since 2016, small partners fell a median 58% from their highs and big partners 33%, and the small partner ended ahead",
+      "publisher": "Trefis",
+      "published": "2026-12-22 12:20 UTC",
+      "link": "https://www.trefis.com/stock/mrna/articles/636675/moderna-stock-up-284-merck-2-which-to-own/2026-12-21"
+     },
+     {
+      "title": "Trial Success Might Change The Case For Investing In Moderna Stock (MRNA)",
+      "summary": "Merck and Moderna reported that the Phase 2 INTerpath-005 trial of individualized mRNA therapy intismeran plus KEYTRUDA in high-risk muscle-invasive urothelial cancer met a pre-specified disease-free-survival efficacy threshold, allowing the study to continue to final analysis with safety consistent with prior data. The decision to expand this program, alongside a nine-trial INTerpath portfolio across several tumor types, highlights Moderna\u2019s growing operational focus on individualized...",
+      "publisher": "Simply Wall St.",
+      "published": "2026-12-22 12:10 UTC",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/trial-success-might-change-case-121006045.html"
+     },
+     {
+      "title": "Merck and Moderna\u2019s Cancer Vaccine Could Be Approved in 2027, per Scott Gottlieb. That\u2019s a Year Before Keytruda\u2019s Cliff",
+      "summary": "Key TakeawaysFormer FDA Commissioner Scott Gottlieb said Merck and Moderna could have their personalized cancer vaccine approved in melanoma in 2027. That would give Merck a new cancer franchise about a year or more before Keytruda, nearly half its 2025 sales, loses its U.",
+      "publisher": "TIKR",
+      "published": "2026-12-22 11:20 UTC",
+      "link": "https://www.tikr.com/blog/merck-and-modernas-cancer-vaccine-could-be-approved-in-2027-per-scott-gottlieb-thats-a-year-before-keytrudas-cliff?ref=yahoofinance&tlnk=yf-261222-cwjw243w"
+     },
+     {
       "title": "Beyond Moderna and Merck: 3 Stocks Poised to Benefit From Cancer Vaccines",
       "summary": "Moderna and Merck's mRNA cancer vaccine cleared a bladder cancer trial checkpoint, renewing interest in personalized medicine plays Evaxion, Tempus AI, and Illumina.",
       "publisher": "MarketBeat",
       "published": "2026-12-21 19:25 UTC",
       "link": "https://www.marketbeat.com/articles/beyond-moderna-and-merck-3-stocks-poised-to-benefit-from-cancer-vaccines/?utm_source=yahoofinance&utm_medium=yahoofinance"
-     },
-     {
-      "title": "Meet the 3 Healthcare Stocks Crushing the \"Magnificent Seven\" in 2026",
-      "summary": "Moderna, Revolution Medicines, and Gilead have each beaten the tech giants this year. Here's how their growth drivers and risks stack up.",
-      "publisher": "Motley Fool",
-      "published": "2026-12-21 18:43 UTC",
-      "link": "https://www.fool.com/investing/2026/12/21/meet-the-3-healthcare-stocks-crushing-the-magnificent-seven-in-2026/"
-     },
-     {
-      "title": "Moderna vs. Sanofi: Which Stock Offers More Upside Potential?",
-      "summary": "MRNA's promising oncology pipeline and expanding vaccine portfolio compete with SNY's Dupixent-led growth and broader business.",
-      "publisher": "Zacks",
-      "published": "2026-12-21 15:44 UTC",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/moderna-vs-sanofi-stock-offers-154400850.html"
-     },
-     {
-      "title": "The Best-Performing S&P 500 Stock Just Gained 10% in a Day. What's Going On?",
-      "summary": "Moderna announced more good news about its candidate cancer vaccines in development.",
-      "publisher": "Motley Fool",
-      "published": "2026-12-21 14:20 UTC",
-      "link": "https://www.fool.com/investing/2026/12/21/best-performing-sp-500-stock-gained-10-in-day-what-going-on/"
-     },
-     {
-      "title": "Healthcare Will Be \u201cCompletely Upended by AI,\u201d Says Tempus AI\u2019s CEO. It\u2019s Up 15% in 2026: Time to Buy?",
-      "summary": "Key TakeawaysTempus AI is up 15% in 2026. It fell to a July low around its Personalis deal, then more than doubled by September after Merck and Moderna\u2019s cancer-therapy trial win.",
-      "publisher": "TIKR",
-      "published": "2026-12-21 10:42 UTC",
-      "link": "https://www.tikr.com/blog/healthcare-will-be-completely-upended-by-ai-says-tempus-ais-ceo-its-up-11-in-2026-time-to-buy?ref=yahoofinance&tlnk=yf-261221-9prfcggm"
-     },
-     {
-      "title": "Forget Merck: Moderna Has More Riding on a 2027 Cancer Vaccine Approval",
-      "summary": "Key TakeawaysFormer FDA Commissioner Scott Gottlieb said Merck and Moderna\u2019s personalized cancer vaccine, intismeran, could be approved in melanoma in 2027. The two companies split the vaccine\u2019s profits equally, but Merck\u2019s 2025 sales were about 33x Moderna\u2019s, so an approval matters far more to Moderna.",
-      "publisher": "TIKR",
-      "published": "2026-12-21 08:45 UTC",
-      "link": "https://www.tikr.com/blog/forget-merck-moderna-has-more-riding-on-a-2027-cancer-vaccine-approval?ref=yahoofinance&tlnk=yf-261221-mwx5479x"
-     },
-     {
-      "title": "Micron CEO drops a bombshell after Micron\u2019s huge earnings beat",
-      "summary": "The CEO\u2019s latest comments offer another signal about what\u2019s driving Micron\u2019s momentum after its strong quarterly results.",
-      "publisher": "TheStreet",
-      "published": "2026-12-20 21:40 UTC",
-      "link": "https://www.thestreet.com/investing/stocks/mu-micron-ceo-sanjay-mehrotra-says-data-center-demand-is-stronger-than-the-company-projected"
      }
     ],
     "model": "claude-haiku-5-5",
-    "status": "analysis failed: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFawqM35XzLzceaxtbnJ\"}"
+    "status": "analysis failed: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiHUknZcYA8NvCDAXMAy6\"}"
    },
    {
     "ticker": "SNDK",
     "headlines": [
      {
-      "title": "Wall Street Analysts Say This AI Stock Could Double by the End of 2027",
-      "summary": "Sandisk stock is priced cheaply for how strong its business is.",
-      "publisher": "Motley Fool",
-      "published": "2026-12-21 19:42 UTC",
-      "link": "https://www.fool.com/investing/2026/12/21/wall-street-analysts-say-this-ai-stock-could-double-by-the-end-of-2027/"
+      "title": "SanDisk Stock (SNDK) Looks Too Cheap Despite NAND Fears",
+      "summary": "I think SanDisk (SNDK) stock looks too cheap, trading near 3.25x forward earnings, in the midst of fears of a downturn in NAND memory prices. As distributors rushed to clear inventory, some of the flash storage maker\u2019s biggest customers asked for more storage than they\u2019d already secured, according to SanDisk\u2019s management note at the Barclays (BCS) 24th Annual Global Technology Conference. For data center operators, getting drives on time can matter more than getting the lowest price. That has he",
+      "publisher": "TipRanks",
+      "published": "2026-12-22 20:53 UTC",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/sandisk-stock-sndk-looks-too-205300560.html"
      },
      {
-      "title": "Wells Fargo's $100 Target Keeps Weighing on Sandisk Stock as NAND Prices Slide",
-      "summary": "Sandisk shares fell 4.11%. The company just earned an 85% gross margin, but half of its fiscal 2027 output isn't covered by long-term contracts.",
+      "title": "Sandisk's $88.9 Billion Backlog Is 91% of Its Entire Market Value",
+      "summary": "Shares fell 6.78% with other chip names; only a fifth of those contracts turn into revenue within 12 months.",
       "publisher": "GuruFocus.com",
-      "published": "2026-12-21 19:26 UTC",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/wells-fargos-100-target-keeps-192649685.html"
+      "published": "2026-12-22 19:28 UTC",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/sandisks-88-9-billion-backlog-192803053.html"
      },
      {
-      "title": "Applied Materials Sinks 5%, Sandisk Down 1% as House Readies Vote on China Chip-Equipment Curbs",
-      "summary": "Key TakeawaysApplied Materials fell 5% as the House prepared to vote on a Senate bill tightening chip-equipment exports to China, and ASML and Sandisk fell with it. The bill could require a license to service some machines already in China, putting service revenue at risk too.",
-      "publisher": "TIKR",
-      "published": "2026-12-21 17:58 UTC",
-      "link": "https://www.tikr.com/blog/applied-materials-sinks-5-sandisk-down-1-as-house-readies-vote-on-china-chip-equipment-curbs?ref=yahoofinance&tlnk=yf-261221-rpm4v5vx"
-     },
-     {
-      "title": "Micron Stock Fell 34% As Sales Doubled. Peak In?",
-      "summary": "Micron (MU) closed at $806.37 on Friday, December 18, 34% below its record close of $1,213.56 on June 25, even as it sold a record $63.6 billion of memory chips in the quarter to early December. In six of the seven memory cycles since 1995, the stock topped by the month its best sales quarter ended; in 2010 it peaked five months after. After past peaks it fell 50% to 93% from its high, and investors now pay 5.0 times its past year of sales, down from 17.9 on May 27.",
-      "publisher": "Trefis",
-      "published": "2026-12-21 17:40 UTC",
-      "link": "https://www.trefis.com/stock/mu/articles/636965/micron-stock-fell-34-as-sales-doubled-peak-in/2026-12-21"
-     },
-     {
-      "title": "Micron\u2019s Phone and PC Memory Now Earns a 90% Gross Margin, Matching Data Center. Consumers Are Paying AI\u2019s Prices",
-      "summary": "Key TakeawaysMicron\u2019s Mobile and Client unit earned a 90% gross margin last quarter, matching its Core Data Center unit and up from 54% a year earlier. All four of Micron\u2019s units now earn gross margins of 83% or more, even as Micron expects phone and PC unit sales to keep falling.",
-      "publisher": "TIKR",
-      "published": "2026-12-21 16:51 UTC",
-      "link": "https://www.tikr.com/blog/microns-phone-and-pc-memory-now-earns-a-90-gross-margin-matching-data-center-consumers-are-paying-ais-prices?ref=yahoofinance&tlnk=yf-261221-4275w4w6"
-     },
-     {
-      "title": "\u2018Guilty Until Proven Innocent,\u2019 Says Dan Ives of Memory Stocks. SanDisk Is Sliding 4% Today, Denting Its 199% Rally This Year",
-      "summary": "A prominent Wall Street bull just put memory stocks on trial, and one pure-play flash supplier faces the harshest verdict. What would it take for investors to clear SanDisk's name before January's hyperscaler earnings?",
+      "title": "The Best Stock in the S&P 500 This Year Is Up 733%, and It Isn\u2019t an AI Stock",
+      "summary": "While AI hardware names grabbed the headlines, a money-losing vaccine maker quietly outran them all on the strength of one cancer trial. Wall Street analysts still refuse to believe it, and the numbers show why.",
       "publisher": "24/7 Wall St.",
-      "published": "2026-12-21 16:08 UTC",
-      "link": "https://247wallst.com/investing/2026/12/21/guilty-until-proven-innocent-says-dan-ives-of-memory-stocks-sandisk-is-sliding-4-today-denting-its-199-rally-this-year/"
+      "published": "2026-12-22 18:02 UTC",
+      "link": "https://247wallst.com/investing/2026/12/22/the-best-stock-in-the-sp-500-this-year-is-up-733-and-it-isnt-an-ai-stock/"
+     },
+     {
+      "title": "Sandisk Sinks 7% on Chip Export Bill: Mast Calls It \u201cThe Most Comprehensive Package\u201d",
+      "summary": "Key TakeawaysSandisk shares fell 7% after the House passed a sweeping chip export-control bill 331-0 and sent it to President Trump. The bill targets AI chips, rented computing power and chipmaking tools, so it reaches Sandisk mostly through Chinese demand.",
+      "publisher": "TIKR",
+      "published": "2026-12-22 17:55 UTC",
+      "link": "https://www.tikr.com/blog/sandisk-sinks-7-on-chip-export-bill-mast-calls-it-the-most-comprehensive-package?ref=yahoofinance&tlnk=yf-261222-3p2gvhpc"
+     },
+     {
+      "title": "Ray Dalio\u2019s Old Fund Added 24% More Western Digital. The Stock Has Doubled This Year and the Bull Case Says $625",
+      "summary": "Western Digital has already doubled this year, and the stock has traded far above today's price before. What would it take for the hard drive maker to climb again in 2027, and what could derail it?",
+      "publisher": "24/7 Wall St.",
+      "published": "2026-12-22 17:33 UTC",
+      "link": "https://247wallst.com/investing/2026/12/22/ray-dalios-old-fund-added-24-more-western-digital-the-stock-has-doubled-this-year-and-the-bull-case-says-625/"
+     },
+     {
+      "title": "Will Sandisk's QLC Ramp Strengthen Its Data Center Portfolio?",
+      "summary": "SNDK's QLC products are ramping up as AI storage demand rises. Can wider adoption strengthen its data center portfolio?",
+      "publisher": "Zacks",
+      "published": "2026-12-22 15:40 UTC",
+      "link": "https://finance.yahoo.com/technology/articles/sandisks-qlc-ramp-strengthen-data-154000087.html"
      },
      {
       "title": "BC-Most Active Stocks",
-      "summary": "NEW YORK (AP) \u2014 prices for the Nasdaq composite, NYSE and NYSE American listed most active stocks. Nasdaq most active stocks:Stock Name Volume High Low Last Change  Alpha Modus Holdings Inc.",
+      "summary": "NEW YORK (AP) \u2014 prices for the Nasdaq composite, NYSE and NYSE American listed most active stocks. Nasdaq most active stocks:Stock Name Volume High Low Last Change  Hain Celestial Group Inc.",
       "publisher": "Associated Press",
-      "published": "2026-12-21 15:30 UTC",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153017986.html"
+      "published": "2026-12-22 15:30 UTC",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153018546.html"
      },
      {
-      "title": "Should Investors Buy Sandisk Stock in 2027?",
-      "summary": "Volatility is an ongoing fear for memory stock investors, but the stock has lost more than 70% of its value in recent months.",
-      "publisher": "Motley Fool",
-      "published": "2026-12-21 15:12 UTC",
-      "link": "https://www.fool.com/investing/2026/12/21/should-investors-buy-sandisk-stock-in-2027/"
-     },
-     {
-      "title": "DRAM Has \u201ca Much Healthier Supply-Demand Balance\u201d Than NAND. That Favors Micron Over Sandisk",
-      "summary": "Key TakeawaysMicron\u2019s CEO said DRAM supply and demand will be tighter in 2027 and 2028 than in 2026, while NAND will only be as tight as in 2026. SemiAnalysis President Doug O\u2019Laughlin drew the same line and said DRAM has a much healthier supply-demand balance than NAND.",
+      "title": "Micron Says Near-Term NAND Demand Took a Bigger Hit Than DRAM. That\u2019s Bad News for Sandisk",
+      "summary": "Key TakeawaysMicron said on its Dec. 17 call that export controls and weak consumer demand in China hit near-term NAND demand harder than DRAM.",
       "publisher": "TIKR",
-      "published": "2026-12-21 14:50 UTC",
-      "link": "https://www.tikr.com/blog/dram-has-a-much-healthier-supply-demand-balance-than-nand-that-favors-micron-over-sandisk?ref=yahoofinance&tlnk=yf-261221-xxf979q5"
+      "published": "2026-12-22 15:06 UTC",
+      "link": "https://www.tikr.com/blog/micron-says-near-term-nand-demand-took-a-bigger-hit-than-dram-thats-bad-news-for-sandisk?ref=yahoofinance&tlnk=yf-261222-qjx3w6f9"
      },
      {
-      "title": "Micron\u2019s Revenue More Than Quadrupled. Here\u2019s Where The Stock is Headed",
-      "summary": "Micron crushed estimates for the ninth straight quarter, yet investors rushed for the exits after one line from the CFO about pricing and costs. Is the sell-off a warning sign or an opening for those watching contracted demand?",
-      "publisher": "24/7 Wall St.",
-      "published": "2026-12-21 14:17 UTC",
-      "link": "https://247wallst.com/investing/2026/12/21/microns-revenue-more-than-quadrupled-heres-where-the-stock-is-headed/"
+      "title": "Chip stocks slide as surprising winners emerge",
+      "summary": "\u201cThe 8:30\" hosts Jake Conley, Julie Hyman, and Pras Subramanian take a look at the premarket sell-off in semiconductor stocks and highlight some of the surprising names, including Xerox (XRX) and MP Materials (MP), bucking the trend ahead of the opening bell.",
+      "publisher": "Yahoo Finance Video",
+      "published": "2026-12-22 14:57 UTC",
+      "link": "https://finance.yahoo.com/video/chip-stocks-slide-as-surprising-winners-emerge-145708988.html"
+     },
+     {
+      "title": "Nvidia stock sinks 4% as S&P cuts chip giant's credit rating",
+      "summary": "Nvidia stock led the chip sector lower on Tuesday as AI trade headwinds mounted.",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-22 13:55 UTC",
+      "link": "https://finance.yahoo.com/markets/article/nvidia-stock-extends-losses-as-sp-cuts-chip-giants-credit-rating-175130150.html"
      }
     ],
     "model": "claude-haiku-5-5",
-    "status": "analysis failed: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFawqr45oWLaXLDAeDoa\"}"
+    "status": "analysis failed: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiHUko3doH2wpvCPR6Q4T\"}"
    },
    {
     "ticker": "MU",
     "headlines": [
      {
-      "title": "OpenAI Grew 1% in November, Bloomberg\u2019s Singh Says: \u201cPressure Even on the Frontier Labs.\u201d Micron and Nvidia Should Worry",
-      "summary": "Key TakeawaysBloomberg Intelligence\u2019s Mandeep Singh said OpenAI grew just 1% in November from October, which he reads as pressure on what AI labs can charge. Cheaper tokens leave the labs less revenue to pay for compute, and Micron\u2019s and Nvidia\u2019s estimates assume that spending keeps climbing.",
-      "publisher": "TIKR",
-      "published": "2026-12-21 20:50 UTC",
-      "link": "https://www.tikr.com/blog/openai-grew-1-in-november-bloombergs-singh-says-pressure-even-on-the-frontier-labs-micron-and-nvidia-should-worry?ref=yahoofinance&tlnk=yf-261221-2mrp3686"
+      "title": "Wall Street weighs the fallout from new AI chip restrictions",
+      "summary": "Yahoo Finance's Julie Hyman and Brooke DiPalma take investors through the closing bell, breaking down the market fallout from the House's passage of the Export Controls Modernization Act and what tighter restrictions on US technology exports to China could mean for the tech sector.",
+      "publisher": "Yahoo Finance Video",
+      "published": "2026-12-22 21:19 UTC",
+      "link": "https://finance.yahoo.com/video/wall-street-weighs-the-fallout-from-new-ai-chip-restrictions-211934313.html"
      },
      {
-      "title": "Here\u2019s Why Micron's Profits Could Be Near Their Peak",
-      "summary": "Rosy forecasts paired with industry participants who believe those forecasts is how booms turn to bust in the memory chip industry.",
-      "publisher": "Motley Fool",
-      "published": "2026-12-21 20:50 UTC",
-      "link": "https://www.fool.com/investing/2026/12/21/here-s-why-micron-s-profits-could-be-near-their-peak/"
+      "title": "SanDisk Stock (SNDK) Looks Too Cheap Despite NAND Fears",
+      "summary": "I think SanDisk (SNDK) stock looks too cheap, trading near 3.25x forward earnings, in the midst of fears of a downturn in NAND memory prices. As distributors rushed to clear inventory, some of the flash storage maker\u2019s biggest customers asked for more storage than they\u2019d already secured, according to SanDisk\u2019s management note at the Barclays (BCS) 24th Annual Global Technology Conference. For data center operators, getting drives on time can matter more than getting the lowest price. That has he",
+      "publisher": "TipRanks",
+      "published": "2026-12-22 20:53 UTC",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/sandisk-stock-sndk-looks-too-205300560.html"
      },
      {
-      "title": "Apple CEO John Ternus Just Made an $8.5 Billion Deal With Micron. Is Apple Stock a Buy in December?",
-      "summary": "Securing a critical component years in advance is smart, but it might not help shareholders anytime soon.",
-      "publisher": "Motley Fool",
-      "published": "2026-12-21 20:50 UTC",
-      "link": "https://www.fool.com/investing/2026/12/21/apple-ceo-john-ternus-made-usd8-billion-deal-micron-apple-stock-buy-december/"
-     },
-     {
-      "title": "Anthropic, Inflation And Santa: 3 Things To Watch",
-      "summary": "Last week the S&P 500 rose 5.9% in three days, its best three days since April 2025, yet the S&P 500 fund is only back where it stood on Nov 18. Three things this week show whether that jump holds: Anthropic's first days in the Nasdaq-100 after a 12.8% index-day jump to $155.07, Wednesday's November reading of the Fed's preferred inflation gauge after core prices rose 3.3% in the year to October, and a Santa window that missed in 2023, 2024 and 2025.",
+      "title": "Three 401(k) Rollover Choices That Are Hard To Undo",
+      "summary": "If you have left your job or plan to soon, the largest pile of money you own may sit in your old employer's retirement plan. Moving it into an IRA, an individual retirement account you control, is mostly paperwork. But three choices are hard to undo, and one of them can hold back a fifth of the money before it reaches you. Which one matters most depends on your age and what you hold.",
       "publisher": "Trefis",
-      "published": "2026-12-21 20:30 UTC",
-      "link": "https://www.trefis.com/stock/ant/articles/636985/3-things-to-watch-this-week-anthropic-s-155-inflation-s-0-3-and-santa-s-3-year-miss/2026-12-21"
+      "published": "2026-12-22 20:40 UTC",
+      "link": "https://www.trefis.com/stock/qqq/articles/637754/moving-your-401-k-three-choices-that-are-hard-to-undo/2026-12-22"
      },
      {
-      "title": "No \u201cSupply Agreements With Customers in China,\u201d Says Micron\u2019s CEO. China\u2019s Order Cuts Can\u2019t Touch Its Backlog",
-      "summary": "Key TakeawaysMicron CEO Sanjay Mehrotra told CNBC that Micron has no supply agreements with customers in China. A day earlier, Alibaba and other Chinese cloud giants were reported to be pushing to shrink their memory contracts.",
-      "publisher": "TIKR",
-      "published": "2026-12-21 19:38 UTC",
-      "link": "https://www.tikr.com/blog/no-supply-agreements-with-customers-in-china-says-microns-ceo-chinas-order-cuts-cant-touch-its-backlog?ref=yahoofinance&tlnk=yf-261221-8979g4gv"
-     },
-     {
-      "title": "28 of 30 Chip Stocks Are Now Beating Nvidia",
-      "summary": "The chip industry is booming, yet the world's most famous chipmaker sits near the bottom of its own benchmark. A delayed filing, a regulatory cloud, and a strangely cheap valuation raise the question of what the market sees that investors don't.",
-      "publisher": "24/7 Wall St.",
-      "published": "2026-12-21 19:32 UTC",
-      "link": "https://247wallst.com/investing/2026/12/21/28-of-30-chip-stocks-are-now-beating-nvidia/"
-     },
-     {
-      "title": "Wells Fargo's $100 Target Keeps Weighing on Sandisk Stock as NAND Prices Slide",
-      "summary": "Sandisk shares fell 4.11%. The company just earned an 85% gross margin, but half of its fiscal 2027 output isn't covered by long-term contracts.",
+      "title": "Argus Cuts Micron Stock Target by $300 and Still Says Buy",
+      "summary": "Shares fell 4.57% as Micron's contracts guarantee about $43 billion over 12 months, less than one quarter's forecast revenue.",
       "publisher": "GuruFocus.com",
-      "published": "2026-12-21 19:26 UTC",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/wells-fargos-100-target-keeps-192649685.html"
+      "published": "2026-12-22 20:17 UTC",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/argus-cuts-micron-stock-target-201707190.html"
      },
      {
-      "title": "Freedom Broker Cuts Micron Stock Target to $1,250 After a Record $63.6 Billion Quarter",
-      "summary": "Micron shares fell 1.31%. Revenue more than quadrupled, but gross margin held flat at 87% for a second straight quarter.",
-      "publisher": "GuruFocus.com",
-      "published": "2026-12-21 19:26 UTC",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/freedom-broker-cuts-micron-stock-192608585.html"
-     },
-     {
-      "title": "Opinion: With Micron, \u201cthe Best Is Behind Us,\u201d per a Fast Money Panelist. A Flat 87% Margin Backs Him",
-      "summary": "Key TakeawaysMicron Technology (MU:NASDAQ) guided fiscal Q2 revenue to $68. 0 billion, 7% above its record first quarter, with its adjusted gross margin flat at 87%.",
+      "title": "Jim Cramer: Selling Memory Is \u201ca Real Bad Idea.\u201d Micron\u2019s Sold-Out 2027 HBM Says He Has a Point",
+      "summary": "Key TakeawaysJim Cramer posted on X on Dec. 21 that selling memory stocks after Micron\u2019s record fiscal first quarter is \u201ca real bad idea.",
       "publisher": "TIKR",
-      "published": "2026-12-21 19:21 UTC",
-      "link": "https://www.tikr.com/blog/micron-best-is-behind-us-flat-87-percent-margin-fast-money?ref=yahoofinance&tlnk=yf-261221-rx6p886c"
+      "published": "2026-12-22 20:06 UTC",
+      "link": "https://www.tikr.com/blog/jim-cramer-selling-memory-is-a-real-bad-idea-microns-sold-out-2027-hbm-says-he-has-a-point?ref=yahoofinance&tlnk=yf-261222-j8rr742x"
      },
      {
-      "title": "Export controls are the new hottest issue in AI: What to watch this week",
-      "summary": "The week before Christmas may have a light calendar, but a volatile \u2014 if resurgent \u2014 stock market still has a lot on its mind. Here's a preview.",
+      "title": "A $19 Billion Fund Bought These 3 Stocks Last Quarter",
+      "summary": "Key TakeawaysPentwater Capital Management made Oracle and Boeing its No. 2 and No.",
+      "publisher": "TIKR",
+      "published": "2026-12-22 19:50 UTC",
+      "link": "https://www.tikr.com/blog/a-19-billion-fund-bought-these-3-stocks-last-quarter?ref=yahoofinance&tlnk=yf-261222-cp3x4mmj"
+     },
+     {
+      "title": "Micron Just Delivered Another Record Quarter. But Wall Street Is Looking Beyond the Numbers.",
+      "summary": "Is Wall Street overlooking the long-term AI opportunity, or looking ahead to the next memory downturn?",
+      "publisher": "Motley Fool",
+      "published": "2026-12-22 19:50 UTC",
+      "link": "https://www.fool.com/investing/2026/12/22/micron-just-delivered-another-record-quarter-but-wall-street-is-looking-beyond-the-numbers/"
+     },
+     {
+      "title": "Micron Falls 3% as Congress Sends Trump the \u201cStrongest Package of Export Controls of All Time\u201d",
+      "summary": "Key TakeawaysMicron fell 3% today after Congress sent President Trump a bill tightening China export controls on AI chips and chipmaking tools. The bill hits toolmakers like ASML more directly, since Micron says China is a single-digit share of its revenue.",
+      "publisher": "TIKR",
+      "published": "2026-12-22 19:03 UTC",
+      "link": "https://www.tikr.com/blog/micron-falls-3-as-congress-sends-trump-the-strongest-package-of-export-controls-of-all-time?ref=yahoofinance&tlnk=yf-261222-2773xwhv"
+     },
+     {
+      "title": "2 AI Stocks That Crushed the Mag 7 in 2026 - More Upside Ahead",
+      "summary": "The Mag 7 lost momentum in 2026, but AMD and Micron soared. Discover what's driving their rallies and the catalysts for further gains.",
+      "publisher": "Zacks",
+      "published": "2026-12-22 19:00 UTC",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/2-ai-stocks-crushed-mag-190000853.html"
+     },
+     {
+      "title": "Nvidia stock sinks 4% as S&P cuts chip giant's credit rating",
+      "summary": "Nvidia stock led the chip sector lower on Tuesday as AI trade headwinds mounted.",
       "publisher": "Yahoo Finance",
-      "published": "2026-12-20 11:00 UTC",
-      "link": "https://finance.yahoo.com/markets/article/export-controls-are-the-new-hottest-issue-in-ai-what-to-watch-this-week-110000347.html"
+      "published": "2026-12-22 13:55 UTC",
+      "link": "https://finance.yahoo.com/markets/article/nvidia-stock-extends-losses-as-sp-cuts-chip-giants-credit-rating-175130150.html"
      }
     ],
     "model": "claude-haiku-5-5",
-    "status": "analysis failed: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFawrPoBphPGTWa1oAEd\"}"
+    "status": "analysis failed: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiHUkoXQRULC2FMC92qog\"}"
    },
    {
     "ticker": "DELL",
     "headlines": [
      {
-      "title": "Trump thanks Musk, Dells, Anthropic co-founder for Account contributions",
-      "summary": "President Trump touted Trump Accounts for children and thanked donors, including Dell (DELL) founder Michael Dell, SpaceX (SPCX) CEO Elon Musk, and Anthropic (ANT) co-founder Tom Brown.",
-      "publisher": "Yahoo Finance Video",
-      "published": "2026-12-21 20:21 UTC",
-      "link": "https://finance.yahoo.com/video/trump-thanks-musk-dells-anthropic-co-founder-for-account-contributions-202149116.html"
+      "title": "Can Dell Technologies (DELL) Justify Its Price On Cash Flow?",
+      "summary": "Dell Technologies has seen its share price move sharply in recent years, which puts a spotlight on whether the cash the business can generate over time really supports where the stock trades today. With investors focused on AI infrastructure deals, data center projects and new partnerships, the question now is how those stories translate into actual cash flows that can justify the current valuation. Over the past 5 years Dell Technologies has delivered a very large share price gain, so a lot...",
+      "publisher": "Simply Wall St.",
+      "published": "2026-12-22 20:08 UTC",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/dell-technologies-dell-justify-price-200849081.html"
      },
      {
-      "title": "Opinion: With Micron, \u201cthe Best Is Behind Us,\u201d per a Fast Money Panelist. A Flat 87% Margin Backs Him",
-      "summary": "Key TakeawaysMicron Technology (MU:NASDAQ) guided fiscal Q2 revenue to $68. 0 billion, 7% above its record first quarter, with its adjusted gross margin flat at 87%.",
-      "publisher": "TIKR",
-      "published": "2026-12-21 19:21 UTC",
-      "link": "https://www.tikr.com/blog/micron-best-is-behind-us-flat-87-percent-margin-fast-money?ref=yahoofinance&tlnk=yf-261221-rx6p886c"
-     },
-     {
-      "title": "Dell Is Up 181% This Year and Bloom Energy 143%. Only One Solves the Data Center Power Bottleneck",
-      "summary": "Dell's backlog hit a record $132.3 billion, yet every order hinges on whether the customer's site has power ready. One of these two AI winners controls the constraint that caps the other, and a cash flow gap raises a catch.",
-      "publisher": "24/7 Wall St.",
-      "published": "2026-12-21 15:27 UTC",
-      "link": "https://247wallst.com/investing/2026/12/21/dell-is-up-181-this-year-and-bloom-energy-143-only-one-solves-the-data-center-power-bottleneck/"
-     },
-     {
-      "title": "Companies \u201cAren\u2019t Going to Be the First to Know\u201d When Memory Turns, per Mike Santoli. Discount Micron\u2019s Sold-Out Talk?",
-      "summary": "Key TakeawaysMicron reported record fiscal first-quarter revenue of $63. 61 billion on Dec.",
-      "publisher": "TIKR",
-      "published": "2026-12-21 14:50 UTC",
-      "link": "https://www.tikr.com/blog/companies-arent-going-to-be-the-first-to-know-when-memory-turns-per-mike-santoli-discount-microns-sold-out-talk?ref=yahoofinance&tlnk=yf-261221-m2jrqrv2"
-     },
-     {
-      "title": "Dell Could Be Entering a New Upgrade Cycle That Extends Beyond AI",
-      "summary": "Dell has already ridden the AI boom to a huge run, but the next leg may come from machines nobody is talking about. Aging servers and neglected PCs could turn a hot stock into a 2027 story with a bold price tag.",
-      "publisher": "24/7 Wall St.",
-      "published": "2026-12-21 14:47 UTC",
-      "link": "https://247wallst.com/investing/2026/12/21/dell-could-be-entering-a-new-upgrade-cycle-that-extends-beyond-ai/"
-     },
-     {
-      "title": "AI\u2019s Build-Out \u201cReally Comes Down to a Financing Question.\u201d Micron\u2019s Neocloud Buyers Feel It First",
-      "summary": "Key TakeawaysOn its Dec. 17 call, Micron\u2019s CEO said demand from some neoclouds had been hit, though other large data center customers more than made up for it.",
-      "publisher": "TIKR",
-      "published": "2026-12-21 14:20 UTC",
-      "link": "https://www.tikr.com/blog/ais-build-out-really-comes-down-to-a-financing-question-microns-neocloud-buyers-feel-it-first?ref=yahoofinance&tlnk=yf-261221-3fvc4h69"
-     },
-     {
-      "title": "China Imported $31.4 Billion More AI Chips Than Taiwan Exported: \u201cProbably All Smuggled Chips.\u201d Nvidia Could Face a Fine",
-      "summary": "Key TakeawaysChina\u2019s customs data show $31. 4 billion more Taiwan-made AI chips coming in over 2025 and 2026 than Taiwan reported shipping to China.",
-      "publisher": "TIKR",
-      "published": "2026-12-21 12:36 UTC",
-      "link": "https://www.tikr.com/blog/china-imported-31-4-billion-more-ai-chips-than-taiwan-exported-probably-all-smuggled-chips-nvidia-could-face-a-fine?ref=yahoofinance&tlnk=yf-261221-q8ghp7xf"
-     },
-     {
-      "title": "Dell Stock Is Up 181% and Still Trades at 10 Times Forward Earnings. Buy or Take Profits?",
-      "summary": "Dell has nearly tripled this year, yet its valuation looks surprisingly ordinary. With record AI backlog, rising memory costs, and insiders selling near the peak, one question decides whether the rally has room left.",
-      "publisher": "24/7 Wall St.",
-      "published": "2026-12-21 12:13 UTC",
-      "link": "https://247wallst.com/investing/2026/12/21/dell-stock-is-up-181-and-still-trades-at-10-times-forward-earnings-buy-or-take-profits/"
-     },
-     {
-      "title": "How Far Could HPE Stock Fall In A Year?",
-      "summary": "Hewlett Packard Enterprise sells the servers, storage and network gear that companies use to run AI. On November 23, it told investors it expects memory and other key parts to stay scarce until at least the second half of 2028. When parts are short, how fast HPE can ship the orders it already holds, and what it pays to build them, both get harder to predict, and so does the stock. If you own the shares, how far could they move on you over the coming year.",
+      "title": "Apple Stock At $337.76: Own More Than You Think?",
+      "summary": "Apple closed at $337.76 on Friday, December 18, about 10.3 times its sales, and services drive that price: they were 25.8% of Apple's fiscal 2026 sales but 40.2% of its gross profit. Four times since 2012, when sales growth stalled, the stock fell 30% to 44%. Many investors also own more Apple than they think, because it is 7.79% of the iShares Core S&P 500 fund.",
       "publisher": "Trefis",
-      "published": "2026-12-21 11:00 UTC",
-      "link": "https://www.trefis.com/stock/hpe/articles/637089/how-far-could-hpe-stock-fall-in-a-year/2026-12-21"
+      "published": "2026-12-22 19:10 UTC",
+      "link": "https://www.trefis.com/stock/aapl/articles/637242/apple-stock-at-337-76-own-more-than-you-think/2026-12-21"
      },
      {
-      "title": "Trump\u2019s Attorney General Won\u2019t Rule Out Nvidia Charges: \u201cI Haven\u2019t Said There Is No National Security Problem\u201d",
-      "summary": "Key TakeawaysNvidia added nearly $350 billion of market value on Dec. 17 as Commerce Secretary Howard Lutnick\u2019s testimony seemed to clear Jensen Huang.",
+      "title": "The Best Stock in the S&P 500 This Year Is Up 733%, and It Isn\u2019t an AI Stock",
+      "summary": "While AI hardware names grabbed the headlines, a money-losing vaccine maker quietly outran them all on the strength of one cancer trial. Wall Street analysts still refuse to believe it, and the numbers show why.",
+      "publisher": "24/7 Wall St.",
+      "published": "2026-12-22 18:02 UTC",
+      "link": "https://247wallst.com/investing/2026/12/22/the-best-stock-in-the-sp-500-this-year-is-up-733-and-it-isnt-an-ai-stock/"
+     },
+     {
+      "title": "Super Micro Falls 2% on \u201cMost Comprehensive\u201d Chip Export Curbs",
+      "summary": "Key TakeawaysSuper Micro fell 2% today after the House voted 331-0 to send chip export curbs, including location tracking for AI chips, to President Trump. Commerce Secretary Howard Lutnick has said smuggled chips likely went through packagers like Dell or Super Micro, so chip tracking puts them in the spotlight.",
       "publisher": "TIKR",
-      "published": "2026-12-21 07:18 UTC",
-      "link": "https://www.tikr.com/blog/trumps-attorney-general-wont-rule-out-nvidia-charges-i-havent-said-there-is-no-national-security-problem?ref=yahoofinance&tlnk=yf-261221-9p5hgrv6"
+      "published": "2026-12-22 18:01 UTC",
+      "link": "https://www.tikr.com/blog/super-micro-falls-2-on-most-comprehensive-chip-export-curbs?ref=yahoofinance&tlnk=yf-261222-xj76p36x"
+     },
+     {
+      "title": "What Must Be True To Buy IBM Stock Now?",
+      "summary": "International Business Machines stock has returned about 26% over the past month, dividends included, while the S&P 500 returned 2.5%. After that run, a buyer today pays more than the market for each dollar of IBM's profit, even though IBM's sales have grown more slowly than the market's. Whether that price holds up depends mostly on one part of the company, its software business.",
+      "publisher": "Trefis",
+      "published": "2026-12-22 17:30 UTC",
+      "link": "https://www.trefis.com/stock/ibm/articles/637483/what-must-be-true-to-buy-ibm-stock-now/2026-12-22"
+     },
+     {
+      "title": "Dell Technologies (DELL) is an Incredible Growth Stock: 3 Reasons Why",
+      "summary": "Dell Technologies (DELL) is well positioned to outperform the market, as it exhibits above-average growth in financials.",
+      "publisher": "Zacks",
+      "published": "2026-12-22 16:45 UTC",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/dell-technologies-dell-incredible-growth-164503830.html"
+     },
+     {
+      "title": "Celestica Is Up 21% in a Week as Jabil Sees \u201ca Broader Set of Customers\u201d for AI. Time to Buy?",
+      "summary": "Key TakeawaysCelestica shares rose 21% in the week through Monday, Dec. 21, with no news of their own, mostly after Jabil raised its outlook.",
+      "publisher": "TIKR",
+      "published": "2026-12-22 16:06 UTC",
+      "link": "https://www.tikr.com/blog/celestica-is-up-21-in-a-week-as-jabil-sees-a-broader-set-of-customers-for-ai-time-to-buy?ref=yahoofinance&tlnk=yf-261222-c65v5hmj"
+     },
+     {
+      "title": "Elon Musk just answered my biggest question about getting free SpaceX stock for my kids",
+      "summary": "It took the world's richest man offering my kids free shares in his rocket company to get me to finally claim their Trump Accounts. Your kids can still get free SpaceX stock if you sign up later.",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-22 15:58 UTC",
+      "link": "https://finance.yahoo.com/technology/article/elon-musk-just-answered-my-biggest-question-about-getting-free-spacex-stock-for-my-kids-155814076.html"
+     },
+     {
+      "title": "DELL's AI Momentum Accelerates: Can HPE and SMCI Slow Its Growth?",
+      "summary": "Dell Technologies' surging AI server demand, record backlog and expanding enterprise footprint strengthen its competitive position against HPE and SMCI.",
+      "publisher": "Zacks",
+      "published": "2026-12-22 15:06 UTC",
+      "link": "https://finance.yahoo.com/technology/ai/articles/dells-ai-momentum-accelerates-hpe-150600488.html"
+     },
+     {
+      "title": "What Could Derail Arista Stock?",
+      "summary": "If you own Arista Networks, the past year has treated you well. The stock returned about 85%, against about 10% for the S&P 500, and revenue grew 58.5% from a year earlier in the quarter that ended in September. Yet on the call where Arista raised its outlook, management described a problem sitting underneath everything it ships. What is that problem, and is it showing up yet.",
+      "publisher": "Trefis",
+      "published": "2026-12-22 15:00 UTC",
+      "link": "https://www.trefis.com/stock/anet/articles/637502/what-could-derail-arista-stock/2026-12-22"
      }
     ],
     "model": "claude-haiku-5-5",
-    "status": "analysis failed: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFawrwXRQ8GWigMx8V22\"}"
+    "status": "analysis failed: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiHUkpD5pdHLGZ8xAwbPn\"}"
    },
    {
-    "ticker": "AMD",
+    "ticker": "MPC",
     "headlines": [
      {
-      "title": "28 of 30 Chip Stocks Are Now Beating Nvidia",
-      "summary": "The chip industry is booming, yet the world's most famous chipmaker sits near the bottom of its own benchmark. A delayed filing, a regulatory cloud, and a strangely cheap valuation raise the question of what the market sees that investors don't.",
+      "title": "Can Advance Auto Parts\u2019 (AAP) Restructuring Strategy Turn the Business Around?",
+      "summary": "TCW Funds, an investment management company, released its third-quarter 2026 investor letter for \u201cTCW Relative Value Mid Cap Fund\u201d. The letter can be downloaded here. U.S. equities advanced modestly during the quarter, supported by strong corporate earnings and resilient economic activity, despite rising energy prices and persistent inflation. The Federal Reserve raised interest rates by [\u2026]",
+      "publisher": "Insider Monkey",
+      "published": "2026-12-22 18:30 UTC",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/advance-auto-parts-aap-restructuring-183014878.html"
+     },
+     {
+      "title": "Jabil (JBL) Retracts as Market Scrutinizes Valuation After Strong Advance",
+      "summary": "TCW Funds, an investment management company, released its third-quarter 2026 investor letter for \u201cTCW Relative Value Mid Cap Fund\u201d. The letter can be downloaded here. U.S. equities advanced modestly during the quarter, supported by strong corporate earnings and resilient economic activity, despite rising energy prices and persistent inflation. The Federal Reserve raised interest rates by [\u2026]",
+      "publisher": "Insider Monkey",
+      "published": "2026-12-22 18:23 UTC",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/jabil-jbl-retracts-market-scrutinizes-182330170.html"
+     },
+     {
+      "title": "What Makes LPL Financial (LPLA) a Strong Bet?",
+      "summary": "TCW Funds, an investment management company, released its third-quarter 2026 investor letter for \u201cTCW Relative Value Mid Cap Fund\u201d. The letter can be downloaded here. U.S. equities advanced modestly during the quarter, supported by strong corporate earnings and resilient economic activity, despite rising energy prices and persistent inflation. The Federal Reserve raised interest rates by [\u2026]",
+      "publisher": "Insider Monkey",
+      "published": "2026-12-22 18:21 UTC",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/makes-lpl-financial-lpla-strong-182152015.html"
+     },
+     {
+      "title": "MasTec (MTZ) Fell Following Disappointing Earnings and Reduced Guidance",
+      "summary": "TCW Funds, an investment management company, released its third-quarter 2026 investor letter for \u201cTCW Relative Value Mid Cap Fund\u201d. The letter can be downloaded here. U.S. equities advanced modestly during the quarter, supported by strong corporate earnings and resilient economic activity, despite rising energy prices and persistent inflation. The Federal Reserve raised interest rates by [\u2026]",
+      "publisher": "Insider Monkey",
+      "published": "2026-12-22 18:19 UTC",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/mastec-mtz-fell-following-disappointing-181927622.html"
+     },
+     {
+      "title": "Equinix (EQIX): Is Its Data Center Growth Story Already Reflected in the Stock Price?",
+      "summary": "TCW Funds, an investment management company, released its third-quarter 2026 investor letter for \u201cTCW Relative Value Mid Cap Fund\u201d. The letter can be downloaded here. U.S. equities advanced modestly during the quarter, supported by strong corporate earnings and resilient economic activity, despite rising energy prices and persistent inflation. The Federal Reserve raised interest rates by [\u2026]",
+      "publisher": "Insider Monkey",
+      "published": "2026-12-22 18:18 UTC",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/equinix-eqix-data-center-growth-181800721.html"
+     },
+     {
+      "title": "Marathon Petroleum Stock Has More Than Doubled in Its Best Year Ever, and It Trades at 6 Times Forward Earnings",
+      "summary": "Refiners look cheapest right when profits peak, and Marathon Petroleum has never looked cheaper. Analysts already expect earnings to fall in 2027, so what do buybacks and a pipeline partner say about the stock's next move?",
       "publisher": "24/7 Wall St.",
-      "published": "2026-12-21 19:32 UTC",
-      "link": "https://247wallst.com/investing/2026/12/21/28-of-30-chip-stocks-are-now-beating-nvidia/"
+      "published": "2026-12-22 16:27 UTC",
+      "link": "https://247wallst.com/investing/2026/12/22/marathon-petroleum-stock-has-more-than-doubled-in-its-best-year-ever-and-it-trades-at-6-times-forward-earnings/"
      },
      {
-      "title": "OpenAI Unveils GPT-Ada as AI Access Battle With Anthropic Intensifies",
-      "summary": "More than a billion people use ChatGPT every week, but OpenAI\u2019s newest model won\u2019t be available in ChatGPT. OpenAI unveiled GPT-Ada on Monday and is offering it only to a select group of companies and research organizations, including AMD (NASDAQ:AMD),...",
-      "publisher": "Benzinga Private Markets",
-      "published": "2026-12-21 19:30 UTC",
-      "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64356336/openai-gpt-ada-anthropic?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral"
-     },
-     {
-      "title": "OpenAI Unveils GPT-Ada as AI Access Battle With Anthropic Intensifies",
-      "summary": "More than a billion people use ChatGPT every week, but OpenAI\u2019s newest model won\u2019t be available in ChatGPT. OpenAI unveiled GPT-Ada on Monday and is offering it only to a select group of companies and research organizations, including AMD (NASDAQ:AMD),...",
-      "publisher": "Benzinga Prediction Markets",
-      "published": "2026-12-21 19:30 UTC",
-      "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64356336/openai-gpt-ada-anthropic?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral"
-     },
-     {
-      "title": "AMD Stock Falls 2.4% on China Chip Curbs Despite 'Not Material' China GPU Sales",
-      "summary": "AMD shares slipped with other chipmakers ahead of the House vote, though AMD has told investors its China data center GPU sales are too small to matter.",
-      "publisher": "GuruFocus.com",
-      "published": "2026-12-21 19:25 UTC",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/amd-stock-falls-2-4-192539599.html"
-     },
-     {
-      "title": "Is Marvell Stock Priced Right Against Its Chip Peers?",
-      "summary": "Marvell Technology stock costs about 110 times its earnings over the past four quarters, the second-highest price in a group of five chip makers. Yet Marvell ranks fourth of the five on sales growth and is tied with Advanced Micro Devices for the lowest operating margin, the share of sales left over as profit. Buyers appear to be paying for the faster growth Marvell expects. Is the stock priced right against its peers.",
+      "title": "Where Does Your Gas Money Go?",
+      "summary": "Most of your gas money buys crude oil. A gallon of regular gas averaged $3.82 in November 2026, and about $2.13 of that was crude. The rest paid for the refinery, the pipeline, the gas station and taxes.",
       "publisher": "Trefis",
-      "published": "2026-12-21 18:26 UTC",
-      "link": "https://www.trefis.com/stock/mrvl/articles/637040/is-marvell-stock-priced-right-against-its-chip-peers/2026-12-21"
+      "published": "2026-12-22 15:20 UTC",
+      "link": "https://www.trefis.com/stock/xom/articles/631687/where-does-your-gas-money-go/2026-12-22"
      },
      {
-      "title": "Cathie Wood\u2019s ARK Boosted Its AMD Stake by 14% in Two Weeks. The Chip Stock Just Fell 3% Today After an 18% Weekly Surge",
-      "summary": "While ARK quietly loaded up on AMD and dumped nearly half its NVIDIA shares, a record quarter and a red-hot rally collided with rising rates. Why is Cathie Wood leaning toward the challenger, and what could trip it up?",
-      "publisher": "24/7 Wall St.",
-      "published": "2026-12-21 17:58 UTC",
-      "link": "https://247wallst.com/investing/2026/12/21/cathie-woods-ark-boosted-its-amd-stake-by-14-in-two-weeks-the-chip-stock-just-fell-3-today-after-an-18-weekly-surge/"
-     },
-     {
-      "title": "\u2018The Knives Are Going to Be Sharper,\u2019 Says Dan Ives of NVIDIA\u2019s Washington Fight. The Stock Is Up 11% in a Week. Here\u2019s What It Means for a 65-Year-Old With $150,000 in NVDA",
-      "summary": "NVIDIA's rebound has calmed nerves, but a wave of subpoenas, unfinished probes and three export bills could arrive in January. For investors nearing retirement with a big NVDA stake, the real danger may not be what earnings show.",
-      "publisher": "24/7 Wall St.",
-      "published": "2026-12-21 16:56 UTC",
-      "link": "https://247wallst.com/investing/2026/12/21/the-knives-are-going-to-be-sharper-says-dan-ives-of-nvidias-washington-fight-the-stock-is-up-11-in-a-week-heres-what-it-means-for-a-65-year-old-with-150000-in-nvda/"
-     },
-     {
-      "title": "BAI ETF Is Bouncing Back. Should You Add Now?",
-      "summary": "The iShares A.I. Innovation and Tech Active ETF (BAI), a fund of artificial-intelligence and tech companies, has climbed about 26% since its November low, though it is still well below its June record. For owners wondering whether to put more in now, its short record holds one earlier big fall, and a bounce this size held that time. The bigger question is how much of your whole plan already rides on chip makers.",
-      "publisher": "Trefis",
-      "published": "2026-12-21 16:40 UTC",
-      "link": "https://www.trefis.com/stock/bai/articles/636711/bai-etf-is-bouncing-back-should-you-add-now/2026-12-21"
-     },
-     {
-      "title": "Jim Cramer\u2019s Intel exit leaves $95 share buyers down 38%",
-      "summary": "Intel sold $23 billion of new stock at $95 in August. The shares closed at $58.80 on Dec. 18, a week after Cramer called Intel his worst mistake.",
-      "publisher": "TheStreet",
-      "published": "2026-12-21 16:07 UTC",
-      "link": "https://www.thestreet.com/investing/stocks/jim-cramers-intel-exit-leaves-95-share-buyers-down-38"
-     },
-     {
-      "title": "Lutnick Says Nvidia Could Face \u201cHuge Amounts of Money\u201d in Fines if Its Customer Vetting Failed. Now Senators Want Its Chairman and Top Lawyer to Testify",
-      "summary": "A single date in June 2025 could decide whether Nvidia faces civil or even criminal liability over chips that reached China. Senators now want the company's board and top lawyer to explain what happened, and the clock is ticking.",
-      "publisher": "24/7 Wall St.",
-      "published": "2026-12-21 15:51 UTC",
-      "link": "https://247wallst.com/investing/2026/12/21/lutnick-says-nvidia-could-face-huge-amounts-of-money-in-fines-if-its-customer-vetting-failed-now-senators-want-its-chairman-and-top-lawyer-to-testify/"
+      "title": "Will MPLX's $748M Midstream Asset Sale Proceeds Boost Future Growth?",
+      "summary": "MPLX's $748 million asset divestiture gives the partnership greater flexibility to fund growth projects and deliver higher returns to unitholders.",
+      "publisher": "Zacks",
+      "published": "2026-12-21 13:05 UTC",
+      "link": "https://finance.yahoo.com/energy/articles/mplxs-748m-midstream-asset-sale-130500102.html"
      }
     ],
     "model": "claude-haiku-5-5",
-    "status": "analysis failed: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFawsQpCkdyuQ2BxeUrG\"}"
+    "status": "analysis failed: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiHUkpyiGAwumo1Sf2h1V\"}"
    },
    {
     "ticker": "SPCX",
     "headlines": [
      {
-      "title": "Musk\u2019s donated SpaceX shares distributed to US kids via Trump Accounts",
-      "summary": "Investing.com -- Elon Musk and SpaceX have begun sending shares to children across the United States through Trump Accounts, following a pledge that could total more than $20 billion in value.",
-      "publisher": "Investing.com",
-      "published": "2026-12-21 21:11 UTC",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/musk-donated-spacex-shares-distributed-211107779.html"
+      "title": "Trump Accounts get SpaceX shares. What Texas parents should know",
+      "summary": "SpaceX has begun depositing shares into Trump Accounts for children. Learn Texas pareents can to claim and activate their child accounts.",
+      "publisher": "USA TODAY",
+      "published": "2026-12-22 21:14 UTC",
+      "link": "https://www.usatoday.com/story/news/state/texas/2026/12/22/trump-accounts-elon-musk-spacex-stocks-for-texas-kids/93348635007/"
      },
      {
-      "title": "\u201cNot Yet a Leading Model\u201d: Musk Pours Cold Water on Grok 4.8 Before It Even Releases",
-      "summary": "Key TakeawaysOn Dec. 17, Elon Musk said Grok 4.",
-      "publisher": "TIKR",
-      "published": "2026-12-21 21:06 UTC",
-      "link": "https://www.tikr.com/blog/not-yet-a-leading-model-musk-pours-cold-water-on-grok-4-8-before-it-even-releases?ref=yahoofinance&tlnk=yf-261221-qjf42685"
+      "title": "Sector Update: Tech Stocks Fall Late Afternoon",
+      "summary": "Tech stocks fell late Tuesday afternoon, with the State Street Technology Select Sector SPDR ETF (XL",
+      "publisher": "MT Newswires",
+      "published": "2026-12-22 20:53 UTC",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-fall-afternoon-205328951.html"
      },
      {
-      "title": "SpaceX shares hit Trump Accounts today",
-      "summary": "SpaceX shares donated by Elon Musk and his rocket company are now sitting in 9.2 million Trump Accounts, the savings accounts for children created by the One Big Beautiful Bill Act, SpaceX said Monday.",
-      "publisher": "Axios",
-      "published": "2026-12-21 20:59 UTC",
-      "link": "https://www.axios.com/2026/12/21/spacex-musk-trump-accounts#utm_source=yahoo_finance&utm_medium=partner&utm_campaign=subs-partner-yahoo-finance-AI"
+      "title": "Is it too late to get SpaceX shares in my kids' Trump Account?",
+      "summary": "President Donald Trump held a roundtable to promote the Trump Accounts the same day the SpaceX shares were deposited. Is it too late to claim yours?",
+      "publisher": "USA TODAY",
+      "published": "2026-12-22 20:53 UTC",
+      "link": "https://www.usatoday.com/story/news/politics/2026/12/22/trump-accounts-spacex-shares-eligibility/93345273007/"
      },
      {
-      "title": "Is AST SpaceMobile Stock a Buy After AT&T, Verizon, and T-Mobile's Joint Venture Picked It as a Satellite Partner?",
-      "summary": "The satellite company's newest partnership could make it easier for wireless carriers across the U.S. to offer its service.",
-      "publisher": "Motley Fool",
-      "published": "2026-12-21 20:57 UTC",
-      "link": "https://www.fool.com/investing/2026/12/21/is-ast-spacemobile-stock-a-buy-after-at-and-t-verizon-and-t-mobile-s-joint-venture-picked-it-as-a-satellite-partner/"
-     },
-     {
-      "title": "Trump thanks Musk, Dells, Anthropic co-founder for Account contributions",
-      "summary": "President Trump touted Trump Accounts for children and thanked donors, including Dell (DELL) founder Michael Dell, SpaceX (SPCX) CEO Elon Musk, and Anthropic (ANT) co-founder Tom Brown.",
+      "title": "Are Trump Accounts good for the kids but bad for the company?",
+      "summary": "Host Pras Subramanian and his panel of experts weigh in on Trump Accounts, praising the financial-literacy upside while countering that companies like SpaceX (SPCX) and Anthropic (ANT) shouldn't give away shareholder capital.\n\nToday's panel includes Mark Malek, Siebert Financial chief investment officer; Seana Smith, Global X ETFs Senior Investment Strategist; and Ryan Payne, Payne Capital Management president and \"Payne Points of Wealth\" podcast host.",
       "publisher": "Yahoo Finance Video",
-      "published": "2026-12-21 20:21 UTC",
-      "link": "https://finance.yahoo.com/video/trump-thanks-musk-dells-anthropic-co-founder-for-account-contributions-202149116.html"
+      "published": "2026-12-22 19:01 UTC",
+      "link": "https://finance.yahoo.com/video/are-trump-accounts-good-for-the-kids-but-bad-for-the-company-190103923.html"
      },
      {
-      "title": "Uber will match government's $1,000 Trump Account contributions for drivers' children",
-      "summary": "Uber's announcement comes as Fannie Mae and Freddie Mac also said they will match employee contributions to Trump Accounts.",
+      "title": "Elon Musk just answered my biggest question about getting free SpaceX stock for my kids",
+      "summary": "It took the world's richest man offering my kids free shares in his rocket company to get me to finally claim their Trump Accounts. Your kids can still get free SpaceX stock if you sign up later.",
       "publisher": "Yahoo Finance",
-      "published": "2026-12-21 20:20 UTC",
-      "link": "https://finance.yahoo.com/economy/policy/article/uber-will-match-governments-1000-trump-account-contributions-for-drivers-children-202026441.html"
+      "published": "2026-12-22 15:58 UTC",
+      "link": "https://finance.yahoo.com/technology/article/elon-musk-just-answered-my-biggest-question-about-getting-free-spacex-stock-for-my-kids-155814076.html"
      },
      {
-      "title": "Musk Said Kids Would Get SpaceX Shares \u201ca Few Days Before Christmas.\u201d He Delivered. Holders Shouldn\u2019t Expect It to Stop",
-      "summary": "Key TakeawaysSpaceX shares started arriving in children\u2019s Trump Accounts on Dec. 21, two per child: one from SpaceX and one from Elon Musk.",
-      "publisher": "TIKR",
-      "published": "2026-12-21 20:11 UTC",
-      "link": "https://www.tikr.com/blog/musk-said-kids-would-get-spacex-shares-a-few-days-before-christmas-he-delivered-holders-shouldnt-expect-it-to-stop?ref=yahoofinance&tlnk=yf-261221-cc3vpv33"
-     },
-     {
-      "title": "SpaceX eyes Starship launch retry after scrubbing over leak",
-      "summary": "\u201cThe 8:30\" hosts Jake Conley, Julie Hyman, and Pras Subramanian discuss SpaceX (SPCX) scrubbing the weekend's Starship Flight 16 launch over a ground-system fuel leak and its plans for another attempt, with a double catch of the Super Heavy booster and Starship in play.",
+      "title": "AI chip curbs passed by Congress, SpaceX lands Starship booster, Nike ends deal with Durant",
+      "summary": "The 8:30 hosts Jake Conley, Julie Hyman, and Pras Subramanian break down the Export Controls Modernization Act and provisions of the MATCH Act that could tighten restrictions on semiconductor manufacturing equipment exports and on China's access to US-based cloud computing services. Plus, SpaceX's (SPCX) Starship Flight 16 and the launch tower arms have successfully caught the Super Heavy booster. ",
       "publisher": "Yahoo Finance Video",
-      "published": "2026-12-21 14:35 UTC",
-      "link": "https://finance.yahoo.com/video/spacex-eyes-starship-launch-retry-after-scrubbing-over-leak-143540167.html"
+      "published": "2026-12-22 14:38 UTC",
+      "link": "https://finance.yahoo.com/video/ai-chip-curbs-passed-by-congress-spacex-lands-starship-booster-nike-ends-deal-with-durant-143854828.html"
      },
      {
-      "title": "Nvidia's $952 billion day leads the year that rewrote the record book for one-day stock swings: Chart of the Day",
-      "summary": "From Nvidia to newcomer SpaceX, 2026's biggest stocks swung by record amounts in a single day.",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-21 13:30 UTC",
-      "link": "https://finance.yahoo.com/markets/article/nvidias-952-billion-day-leads-the-year-that-rewrote-the-record-book-for-one-day-stock-swings-chart-of-the-day-133011498.html"
+      "title": "SpaceX catches Super Heavy booster after Starship Flight 16 launch",
+      "summary": "\u201cThe 8:30\" hosts Jake Conley, Julie Hyman, and Pras Subramanian discuss SpaceX's  (SPCX) Starship Flight 16 and the launch tower arms successfully catching the Super Heavy booster.",
+      "publisher": "Yahoo Finance Video",
+      "published": "2026-12-22 14:24 UTC",
+      "link": "https://finance.yahoo.com/video/spacex-catches-super-heavy-booster-after-starship-flight-16-launch-142429154.html"
      },
      {
-      "title": "Musk says SpaceX's Starship flight delay is 'prudent,' eyes Monday attempt",
-      "summary": "SpaceX scrubbed Starship's 16th flight due to technical issues, with liftoff now targeted for Monday at the earliest.",
+      "title": "Nvidia, Alphabet, and SpaceX turned 2026 into a trillion-dollar soap opera: Chart of the Day",
+      "summary": "A CEO affair, an AI spending spree, and a broken Musk merger made three giants the year's biggest stock dramas.",
       "publisher": "Yahoo Finance",
-      "published": "2026-12-20 23:44 UTC",
-      "link": "https://finance.yahoo.com/markets/article/musk-says-spacexs-starship-flight-delay-is-prudent-eyes-monday-attempt-234412426.html"
+      "published": "2026-12-22 13:41 UTC",
+      "link": "https://finance.yahoo.com/markets/article/nvidia-alphabet-and-spacex-turned-2026-into-a-trillion-dollar-soap-opera-chart-of-the-day-134109655.html"
+     },
+     {
+      "title": "Tesla: 3 wild events that defined an eventful 2026",
+      "summary": "It's another year in the books for Tesla investors. And just like last year, it was a roller coaster.\u00a0",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-22 11:00 UTC",
+      "link": "https://finance.yahoo.com/technology/article/tesla-3-wild-events-that-defined-an-eventful-2026-110000016.html"
+     },
+     {
+      "title": "SpaceX catches both Starship and Super Heavy booster in major milestone for space industry",
+      "summary": "SpaceX (SPCX) completed the second leg of its \"double catch\" of both Starship and Super Heavy booster in its latest launch, with Starship landing at Starbase's Mechazilla platform around 2:45pm ET on Tuesday.",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-21 22:03 UTC",
+      "link": "https://finance.yahoo.com/markets/stocks/article/spacex-catches-both-starship-and-super-heavy-booster-in-major-milestone-for-space-industry-200041514.html"
      }
     ],
     "model": "claude-haiku-5-5",
-    "status": "analysis failed: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFawstLSikeFLvserTvp\"}"
+    "status": "analysis failed: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiHUkqbvAJqxxHRZvfERt\"}"
    },
    {
     "ticker": "PLTR",
     "headlines": [
      {
-      "title": "Palantir vs. Snowflake: The Rare Phenomenon That Revenue Trends Reveal to Investors About These AI Data Companies",
-      "summary": "The two enterprises have seen sales soar in the last eight quarters, but one has experienced outsize revenue growth in 2026.",
+      "title": "Michael Burry Dumps Nvidia and Bets Against Palantir Again",
+      "summary": "Michael Burry Reopens His $208 Palantir Short as His AI Stock Skepticism Deepens",
+      "publisher": "GuruFocus.com",
+      "published": "2026-12-22 20:20 UTC",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-dumps-nvidia-bets-202001434.html"
+     },
+     {
+      "title": "Michael Burry Makes $208 Bet Against Palantir Stock",
+      "summary": "A powerful AI stock rebound faces a fresh test.",
+      "publisher": "GuruFocus.com",
+      "published": "2026-12-22 20:18 UTC",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-makes-208-bet-201856760.html"
+     },
+     {
+      "title": "Top Analyst Reports for JPMorgan Chase, Palantir & Caterpillar",
+      "summary": "JPMorgan Chase, Palantir and Caterpillar benefit from diversified operations, rising AI adoption and strong infrastructure demand despite economic headwinds.",
+      "publisher": "Zacks",
+      "published": "2026-12-22 20:17 UTC",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/top-analyst-reports-jpmorgan-chase-201700903.html"
+     },
+     {
+      "title": "Cathie Wood Sells $8.5 Million in Tech Stocks, Buys Archer",
+      "summary": "The investor continues buying the struggling air-taxi stock.",
+      "publisher": "GuruFocus.com",
+      "published": "2026-12-22 18:02 UTC",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-sells-8-5-180242365.html"
+     },
+     {
+      "title": "4 Megacaps Cathie Wood Just Sold, and Why She Might Be Wrong",
+      "summary": "Ark Invest trimmed four of the biggest names in tech on the same day, yet its funds still own all four. Here is how to read the trims.",
       "publisher": "Motley Fool",
-      "published": "2026-12-21 19:40 UTC",
-      "link": "https://www.fool.com/coverage/charts/2026/12/21/palantir-vs-snowflake-the-rare-phenomenon-that-revenue-trends-reveal-to-investors-about-these-ai-data-companies/"
+      "published": "2026-12-22 17:38 UTC",
+      "link": "https://www.fool.com/investing/2026/12/22/4-megacaps-cathie-wood-just-sold-and-why-she-might-be-wrong/"
      },
      {
-      "title": "Alex Karp Bets on Shorter Contracts as Palantir Stock Tops $500 Billion",
-      "summary": "Palantir shares rose 2.11% as its CEO argued that customers will come back on their own once they see results.",
-      "publisher": "GuruFocus.com",
-      "published": "2026-12-21 19:26 UTC",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/alex-karp-bets-shorter-contracts-192602583.html"
-     },
-     {
-      "title": "Was There Any Sign Palantir Stock Would Run?",
-      "summary": "Palantir Technologies stock rose about 59% between June 18 and December 18, 2026, while the S&P 500 slipped 2.3%. The run came as Palantir's sales kept growing faster each quarter, led by U.S. companies buying its AI software. That speedup was readable in the company's filings months before June, though the stock fell first. The same growth figures are still the ones to follow now.",
-      "publisher": "Trefis",
-      "published": "2026-12-21 18:40 UTC",
-      "link": "https://www.trefis.com/stock/pltr/articles/636895/was-there-any-sign-palantir-stock-would-run-2/2026-12-21"
-     },
-     {
-      "title": "Why Palantir Stock Climbed Today",
-      "summary": "Palantir Stock Nears $500 Billion as AI Demand and Government Contracts Fuel the Rally",
-      "publisher": "GuruFocus.com",
-      "published": "2026-12-21 18:13 UTC",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/why-palantir-stock-climbed-today-181307318.html"
-     },
-     {
-      "title": "FAA Singles Out Palantir as Stock Nears 52-Week High",
-      "summary": "The aviation regulator plans to extend its relationship with the AI software developer, citing limited alternatives.",
-      "publisher": "GuruFocus.com",
-      "published": "2026-12-21 18:10 UTC",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/faa-singles-palantir-stock-nears-181015066.html"
-     },
-     {
-      "title": "Top Bank Picks Palantir, Microsoft and Other 3 as AI Winners for 2027",
-      "summary": "Yorkville Ives Names 5 Tech Stocks Poised to Win Big From the Next AI Boom",
-      "publisher": "GuruFocus.com",
-      "published": "2026-12-21 17:54 UTC",
-      "link": "https://finance.yahoo.com/technology/ai/articles/top-bank-picks-palantir-microsoft-175429873.html"
-     },
-     {
-      "title": "Is Palantir Stock Overvalued?",
-      "summary": "At its close on Friday, December 18, Palantir Technologies stock traded at about 134 times its net income over the past year. That is a steep price for one year of profit, but the picture changes once you look two years out. So what are you betting on when you buy Palantir at this price.",
-      "publisher": "Trefis",
-      "published": "2026-12-21 15:51 UTC",
-      "link": "https://www.trefis.com/stock/pltr/articles/637161/is-palantir-stock-overvalued/2026-12-21"
-     },
-     {
-      "title": "Dan Ives Says Market Is Mispricing These 5 AI Tech Winners For 2027 \u2014 Names MSFT, PLTR, AAPL, CRWD, AMZN",
-      "summary": "Apple\u2019s AI vision and monetization could add $75 per share to its valuation, while AI-influenced revenue could comprise an additional 15%+ of Services revenue over the next few years, according to Ives.",
-      "publisher": "Stocktwits",
-      "published": "2026-12-21 14:18 UTC",
-      "link": "https://stocktwits.com/news-articles/markets/equity/dan-ives-says-market-is-mispricing-these-5-ai-tech-winners-for-2027-names-msft-pltr-aapl-crwd-amzn/cNdQ9C6Ra36"
-     },
-     {
-      "title": "Cathie Wood Sells $48.9 Million in Nvidia Stock, Bets on Biotech",
-      "summary": "Ark Invest trims major tech holdings while expanding its biotech exposure.",
-      "publisher": "GuruFocus.com",
-      "published": "2026-12-21 14:16 UTC",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-sells-48-9-141627784.html"
-     },
-     {
-      "title": "Palantir Stock Is About $3 a Share From $500 Billion. Time to Take Profits?",
-      "summary": "Palantir's revenue nearly doubled and its margins keep climbing, yet one overlooked number could signal trouble ahead for 2027. Before the stock pushes toward a new milestone, here is the warning sign worth watching.",
+      "title": "Michael Burry Ditched His NVIDIA Calls in Less Than a Week. Today It\u2019s Sliding 4% as Congress Sends China Chip Curbs to Trump",
+      "summary": "The investor who bet against housing just exited a hedge he barely had time to unpack, and Washington's new chip law is rattling the whole AI sector. Why Burry walked away matters more than the quick round trip suggests.",
       "publisher": "24/7 Wall St.",
-      "published": "2026-12-21 13:33 UTC",
-      "link": "https://247wallst.com/investing/2026/12/21/palantir-stock-is-about-3-a-share-from-500-billion-time-to-take-profits/"
+      "published": "2026-12-22 16:54 UTC",
+      "link": "https://247wallst.com/investing/2026/12/22/michael-burry-ditched-his-nvidia-calls-in-less-than-a-week-today-its-sliding-4-as-congress-sends-china-chip-curbs-to-trump/"
+     },
+     {
+      "title": "What Just Happened To PLTR Stock?",
+      "summary": "Palantir Technologies stock rose about 82% in the six months to December 21, while the S&P 500 was roughly flat. In that stretch, Palantir reported two quarters in which revenue nearly doubled from a year earlier, and it raised its revenue forecast for 2026 both times. If you own the stock or nearly bought it, the real question is how much of the business moved along with the price.",
+      "publisher": "Trefis",
+      "published": "2026-12-22 15:50 UTC",
+      "link": "https://www.trefis.com/stock/pltr/articles/637499/what-just-happened-to-pltr-stock/2026-12-22"
+     },
+     {
+      "title": "Michael Burry: \u201cThe AI Bubble Has Popped.\u201d He\u2019s Shorting Palantir Again and Circling Anthropic",
+      "summary": "Key TakeawaysMichael Burry sold his Nvidia call options five days after buying them, and he is shorting Palantir again at around $208. He says the AI bubble has popped, that a short on Anthropic is getting close, and that Oracle could fail if OpenAI collapses.",
+      "publisher": "TIKR",
+      "published": "2026-12-22 15:10 UTC",
+      "link": "https://www.tikr.com/blog/michael-burry-the-ai-bubble-has-popped-hes-shorting-palantir-again-and-circling-anthropic?ref=yahoofinance&tlnk=yf-261222-99vgc3hf"
+     },
+     {
+      "title": "3 Overlooked Stocks Under $20 That Could Lead a Small-Cap Comeback in 2027",
+      "summary": "Red Cat Holdings, Paysign, and Fundrise Innovation Fund are 3 contrarian microcaps with very different risk profiles and catalysts that could matter into 2027.",
+      "publisher": "MarketBeat",
+      "published": "2026-12-22 14:55 UTC",
+      "link": "https://www.marketbeat.com/articles/3-overlooked-stocks-under-20-that-could-lead-a-small-cap-comeback-in-2027/?utm_source=yahoofinance&utm_medium=yahoofinance"
+     },
+     {
+      "title": "Palantir Is Playing a Bigger Game as Wall Street Watches Closely",
+      "summary": "Palantir nearly doubled its revenue, yet the stock still sold off after earnings, and insiders cashed out while the multiple soared past its peers. Can a record growth story justify the richest valuation in its peer group?",
+      "publisher": "24/7 Wall St.",
+      "published": "2026-12-22 13:33 UTC",
+      "link": "https://247wallst.com/investing/2026/12/22/palantir-is-playing-a-bigger-game-as-wall-street-watches-closely/"
      }
     ],
     "model": "claude-haiku-5-5",
-    "status": "analysis failed: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFawtPqQ7nWQwq4hNLUN\"}"
+    "status": "analysis failed: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiHUkrQ3EHtQ4wSkrwfBi\"}"
    }
   ],
   "scanned": 528,
@@ -1290,172 +1219,172 @@
   "top": [
    {
     "ticker": "PANW",
-    "score": 91.5,
-    "momentum": 98.1,
-    "steadiness": 93.7,
+    "score": 90.4,
+    "momentum": 97.9,
+    "steadiness": 91.0,
     "trend": 100.0,
     "news": 50.0,
-    "ret_12m": 0.9460404641929063,
-    "recent": 94.6,
-    "ret_1m": 0.3636137306403038,
-    "ret_2w": 0.08375443575672525,
+    "ret_12m": 0.8371147172192426,
+    "recent": 93.2,
+    "ret_1m": 0.4356285516950802,
+    "ret_2w": 0.046210057541031135,
     "uptrend": true,
-    "vol": 0.04190875796761584,
+    "vol": 0.04157010241526417,
     "rank": 1
    },
    {
     "ticker": "FTNT",
-    "score": 90.1,
-    "momentum": 96.0,
-    "steadiness": 83.5,
+    "score": 89.1,
+    "momentum": 96.3,
+    "steadiness": 81.3,
     "trend": 100.0,
     "news": 50.0,
-    "ret_12m": 0.6484013381049176,
-    "recent": 97.8,
-    "ret_1m": 0.48432979550600486,
-    "ret_2w": 0.15879806158374432,
+    "ret_12m": 0.5523429819884862,
+    "recent": 95.8,
+    "ret_1m": 0.5793994828475821,
+    "ret_2w": 0.0659406064690784,
     "uptrend": true,
-    "vol": 0.04567947226509523,
+    "vol": 0.04565033209900289,
     "rank": 2
    },
    {
     "ticker": "OKTA",
-    "score": 89.2,
+    "score": 87.4,
     "momentum": 99.0,
-    "steadiness": 96.2,
+    "steadiness": 95.0,
     "trend": 100.0,
     "news": 50.0,
-    "ret_12m": 1.29247476901064,
-    "recent": 86.2,
-    "ret_1m": 0.0840221856958796,
-    "ret_2w": 0.07420709891129262,
+    "ret_12m": 1.122381206706188,
+    "recent": 81.8,
+    "ret_1m": 0.1801420089048651,
+    "ret_2w": 0.011097667311013026,
     "uptrend": true,
-    "vol": 0.04870959906312135,
-    "rank": 3
+    "vol": 0.04852826796690314,
+    "rank": 4
    },
    {
     "ticker": "ILMN",
-    "score": 87.8,
-    "momentum": 94.4,
-    "steadiness": 79.6,
+    "score": 86.2,
+    "momentum": 93.1,
+    "steadiness": 74.8,
     "trend": 100.0,
     "news": 50.0,
-    "ret_12m": 0.5375067972407208,
-    "recent": 94.3,
-    "ret_1m": 0.18518889157743157,
-    "ret_2w": 0.12047117702812127,
+    "ret_12m": 0.4306277568674175,
+    "recent": 93.3,
+    "ret_1m": 0.20563215636546772,
+    "ret_2w": 0.07944836813642331,
     "uptrend": true,
-    "vol": 0.04185937617238766,
+    "vol": 0.041934307143003266,
+    "rank": 5
+   },
+   {
+    "ticker": "NUE",
+    "score": 86.1,
+    "momentum": 95.8,
+    "steadiness": 92.1,
+    "trend": 100.0,
+    "news": 50.0,
+    "ret_12m": 0.5232438267042401,
+    "recent": 81.5,
+    "ret_1m": 0.12440530075136258,
+    "ret_2w": 0.021496749697554884,
+    "uptrend": true,
+    "vol": 0.02494885951754054,
     "rank": 6
    },
    {
-    "ticker": "P",
-    "score": 87.6,
-    "momentum": 94.8,
-    "steadiness": 71.0,
-    "trend": 100.0,
-    "news": 50.0,
-    "ret_12m": 0.5732180709941013,
-    "recent": 98.5,
-    "ret_1m": 0.3001895561037471,
-    "ret_2w": 0.2677449356543051,
-    "uptrend": true,
-    "vol": 0.054852134537875234,
-    "rank": 7
-   },
-   {
-    "ticker": "KEYS",
-    "score": 85.7,
-    "momentum": 89.6,
-    "steadiness": 74.2,
-    "trend": 100.0,
-    "news": 50.0,
-    "ret_12m": 0.4104145499395171,
-    "recent": 94.1,
-    "ret_1m": 0.16953304377312706,
-    "ret_2w": 0.13293860389989653,
-    "uptrend": true,
-    "vol": 0.037209684004046645,
-    "rank": 9
-   },
-   {
-    "ticker": "CRWD",
-    "score": 85.6,
-    "momentum": 98.3,
-    "steadiness": 93.8,
-    "trend": 100.0,
-    "news": 50.0,
-    "ret_12m": 1.0404810940135265,
-    "recent": 77.7,
-    "ret_1m": 0.052000279529275106,
-    "ret_2w": 0.04338613208751685,
-    "uptrend": true,
-    "vol": 0.042756485739887364,
-    "rank": 10
-   },
-   {
-    "ticker": "CIBR",
-    "score": 85.5,
-    "momentum": 84.4,
-    "steadiness": 78.7,
-    "trend": 100.0,
-    "news": 50.0,
-    "ret_12m": 0.33517633215908305,
-    "recent": 93.9,
-    "ret_1m": 0.22528978489193108,
-    "ret_2w": 0.09688707106218741,
-    "uptrend": true,
-    "vol": 0.02707379534709539,
-    "rank": 11
-   },
-   {
-    "ticker": "HUM",
+    "ticker": "MSI",
     "score": 85.5,
     "momentum": 92.5,
-    "steadiness": 85.0,
+    "steadiness": 98.1,
     "trend": 100.0,
     "news": 50.0,
-    "ret_12m": 0.4768031473911649,
-    "recent": 85.6,
-    "ret_1m": 0.1576579043739721,
-    "ret_2w": 0.028884849317137418,
+    "ret_12m": 0.41768396944248387,
+    "recent": 78.2,
+    "ret_1m": 0.09133178877291415,
+    "ret_2w": 0.02600926551888172,
     "uptrend": true,
-    "vol": 0.03075817714351626,
-    "rank": 12
+    "vol": 0.011805752950924063,
+    "rank": 8
    },
    {
     "ticker": "CRL",
-    "score": 84.4,
-    "momentum": 96.5,
-    "steadiness": 92.3,
+    "score": 84.9,
+    "momentum": 96.7,
+    "steadiness": 89.8,
     "trend": 100.0,
     "news": 50.0,
-    "ret_12m": 0.6916687250485156,
-    "recent": 76.0,
-    "ret_1m": 0.06751445474012185,
-    "ret_2w": 0.017645370128542837,
+    "ret_12m": 0.595047250676835,
+    "recent": 78.9,
+    "ret_1m": 0.10836089579070651,
+    "ret_2w": 0.019579157697344307,
     "uptrend": true,
-    "vol": 0.03310981593875359,
-    "rank": 15
+    "vol": 0.03312555953360679,
+    "rank": 9
+   },
+   {
+    "ticker": "P",
+    "score": 84.3,
+    "momentum": 86.9,
+    "steadiness": 60.6,
+    "trend": 100.0,
+    "news": 50.0,
+    "ret_12m": 0.33154935207532676,
+    "recent": 99.4,
+    "ret_1m": 0.48365022049405315,
+    "ret_2w": 0.2147114378148025,
+    "uptrend": true,
+    "vol": 0.05476848968077823,
+    "rank": 10
+   },
+   {
+    "ticker": "TRGP",
+    "score": 83.8,
+    "momentum": 96.5,
+    "steadiness": 97.5,
+    "trend": 100.0,
+    "news": 50.0,
+    "ret_12m": 0.5846573805681445,
+    "recent": 71.5,
+    "ret_1m": 0.12220629269637451,
+    "ret_2w": -0.00737376374857468,
+    "uptrend": true,
+    "vol": 0.023631405221032867,
+    "rank": 11
+   },
+   {
+    "ticker": "MRNA",
+    "score": 83.2,
+    "momentum": 100.0,
+    "steadiness": 99.8,
+    "trend": 100.0,
+    "news": 50.0,
+    "ret_12m": 4.769230899454848,
+    "recent": 66.4,
+    "ret_1m": 0.27851280799278855,
+    "ret_2w": -0.02871277593691035,
+    "uptrend": true,
+    "vol": 0.05479535254856827,
+    "rank": 13
    }
   ],
   "suggestions": [],
-  "status": "8-fund plan: GOOGL held (switch not armed yet), -13.0% vs 200-day",
+  "status": "8-fund plan: GOOGL held (switch not armed yet), -13.1% vs 200-day",
   "storm": true,
   "weather": {
    "storm": true,
-   "spy": 731.47998046875,
-   "ma200": 731.8802359008789,
-   "text": "STORM: S&P 500 (SPY 731.48) is -0.1% vs its 200-day average (731.88). Money waits in SGOV until SPY closes 2%+ above the average (746.52) 2 days in a row.",
-   "gap_pct": -0.05468865157101099
+   "spy": 728.7000122070312,
+   "ma200": 732.1696029663086,
+   "text": "STORM: S&P 500 (SPY 728.70) is -0.5% vs its 200-day average (732.17). Money waits in SGOV until SPY closes 2%+ above the average (746.81) 2 days in a row.",
+   "gap_pct": -0.4738780120371988
   },
   "funds": {
    "GOOGL": {
     "armed": false,
     "in": true,
-    "close": 290.1600036621094,
-    "ma200": 333.6976678466797,
-    "gap": -13.047038795780274
+    "close": 289.9200134277344,
+    "ma200": 333.61854537963865,
+    "gap": -13.098352162101145
    }
   }
  },
@@ -1580,8 +1509,8 @@
      "realized": -52.96
     }
    ],
-   "unrealized": 57.32,
-   "total": -63.2
+   "unrealized": 45.95,
+   "total": -74.57
   },
   "scorecard": [
    {
@@ -1591,13 +1520,13 @@
     "followed": "yes",
     "sell_then": 1356.6500244140625,
     "buy_then": 146.00967407226562,
-    "sell_now": 1408.56005859375,
-    "buy_now": 136.0800018310547,
-    "sell_ret": 0.03826339383446187,
-    "buy_ret": -0.06800694751428848,
-    "edge": -0.10627034134875035,
-    "days": 46,
-    "asof": "2026-12-21"
+    "sell_now": 1350.0,
+    "buy_now": 136.19000244140625,
+    "sell_ret": -0.004901798027781457,
+    "buy_ret": -0.0672535685957305,
+    "edge": -0.06235177056794905,
+    "days": 47,
+    "asof": "2026-12-22"
    },
    {
     "suggested_on": "2026-11-05",
@@ -1606,13 +1535,13 @@
     "followed": "yes",
     "sell_then": 116.31636047363281,
     "buy_then": 241.4600067138672,
-    "sell_now": 130.72999572753906,
-    "buy_now": 245.66000366210938,
-    "sell_ret": 0.12391752282494783,
-    "buy_ret": 0.017394172249896478,
-    "edge": -0.10652335057505136,
-    "days": 46,
-    "asof": "2026-12-21"
+    "sell_now": 132.14999389648438,
+    "buy_now": 249.30999755859375,
+    "sell_ret": 0.13612559194921525,
+    "buy_ret": 0.032510521935124714,
+    "edge": -0.10361507001409054,
+    "days": 47,
+    "asof": "2026-12-22"
    },
    {
     "suggested_on": "2026-11-05",
@@ -1621,28 +1550,28 @@
     "followed": "yes",
     "sell_then": 184.9049530029297,
     "buy_then": 278.1499938964844,
-    "sell_now": 191.1300048828125,
-    "buy_now": 299.0299987792969,
-    "sell_ret": 0.033666225694798824,
-    "buy_ret": 0.0750674288728661,
-    "edge": 0.04140120317806728,
-    "days": 46,
-    "asof": "2026-12-21"
+    "sell_now": 180.0800018310547,
+    "buy_now": 291.8599853515625,
+    "sell_ret": -0.026094223510597647,
+    "buy_ret": 0.04928992182606473,
+    "edge": 0.07538414533666238,
+    "days": 47,
+    "asof": "2026-12-22"
    },
    {
     "suggested_on": "2026-11-05",
     "sell": "QQQ",
     "buy": "CNC",
     "followed": "yes",
-    "sell_then": 647.0499877929688,
+    "sell_then": 645.9227294921875,
     "buy_then": 74.16999816894531,
-    "sell_now": 677.989990234375,
-    "buy_now": 64.1500015258789,
-    "sell_ret": 0.04781702036181157,
-    "buy_ret": -0.13509500998291435,
-    "edge": -0.18291203034472592,
-    "days": 46,
-    "asof": "2026-12-21"
+    "sell_now": 669.1900024414062,
+    "buy_now": 63.79999923706055,
+    "sell_ret": 0.03602175908488481,
+    "buy_ret": -0.13981392999719178,
+    "edge": -0.17583568908207658,
+    "days": 47,
+    "asof": "2026-12-22"
    },
    {
     "suggested_on": "2026-11-10",
@@ -1651,13 +1580,13 @@
     "followed": "yes",
     "sell_then": 250.8300018310547,
     "buy_then": 161.77999877929688,
-    "sell_now": 245.66000366210938,
-    "buy_now": 159.19000244140625,
-    "sell_ret": -0.02061156213851778,
-    "buy_ret": -0.016009372959780666,
-    "edge": 0.004602189178737115,
-    "days": 41,
-    "asof": "2026-12-21"
+    "sell_now": 249.30999755859375,
+    "buy_now": 160.63999938964844,
+    "sell_ret": -0.006059898183490509,
+    "buy_ret": -0.007046602783101985,
+    "edge": -0.0009867045996114765,
+    "days": 42,
+    "asof": "2026-12-22"
    },
    {
     "suggested_on": "2026-11-12",
@@ -1666,13 +1595,13 @@
     "followed": "yes",
     "sell_then": 70.2699966430664,
     "buy_then": 35.86000061035156,
-    "sell_now": 64.1500015258789,
-    "buy_now": 30.920000076293945,
-    "sell_ret": -0.08709257733814568,
-    "buy_ret": -0.13775796012205332,
-    "edge": -0.05066538278390764,
-    "days": 39,
-    "asof": "2026-12-21"
+    "sell_now": 63.79999923706055,
+    "buy_now": 31.15999984741211,
+    "sell_ret": -0.092073398535508,
+    "buy_ret": -0.13106527280935742,
+    "edge": -0.038991874273849425,
+    "days": 40,
+    "asof": "2026-12-22"
    },
    {
     "suggested_on": "2026-11-12",
@@ -1681,13 +1610,13 @@
     "followed": "yes",
     "sell_then": 146.0196075439453,
     "buy_then": 20.543642044067383,
-    "sell_now": 136.0800018310547,
-    "buy_now": 19.59000015258789,
-    "sell_ret": -0.06807034945563217,
-    "buy_ret": -0.0464202934140826,
-    "edge": 0.02165005604154957,
-    "days": 39,
-    "asof": "2026-12-21"
+    "sell_now": 136.19000244140625,
+    "buy_now": 19.68000030517578,
+    "sell_ret": -0.06731702178819232,
+    "buy_ret": -0.04203936853256285,
+    "edge": 0.025277653255629473,
+    "days": 40,
+    "asof": "2026-12-22"
    },
    {
     "suggested_on": "2026-11-16",
@@ -1696,13 +1625,13 @@
     "followed": "partly",
     "sell_then": 160.32000732421875,
     "buy_then": 461.25,
-    "sell_now": 159.19000244140625,
-    "buy_now": 439.9100036621094,
-    "sell_ret": -0.007048433328269876,
-    "buy_ret": -0.046265574716294,
-    "edge": -0.039217141388024124,
-    "days": 35,
-    "asof": "2026-12-21"
+    "sell_now": 160.63999938964844,
+    "buy_now": 422.8999938964844,
+    "sell_ret": 0.0019959584007662734,
+    "buy_ret": -0.08314364466886859,
+    "edge": -0.08513960306963486,
+    "days": 36,
+    "asof": "2026-12-22"
    },
    {
     "suggested_on": "2026-11-18",
@@ -1711,27 +1640,27 @@
     "followed": "partly",
     "sell_then": 20.15602684020996,
     "buy_then": 455.2200012207031,
-    "sell_now": 19.59000015258789,
-    "buy_now": 458.6300048828125,
-    "sell_ret": -0.02808225510460638,
-    "buy_ret": 0.007490891553458168,
-    "edge": 0.03557314665806455,
-    "days": 33,
-    "asof": "2026-12-21"
+    "sell_now": 19.68000030517578,
+    "buy_now": 464.1000061035156,
+    "sell_ret": -0.0236170818191479,
+    "buy_ret": 0.019507062209481507,
+    "edge": 0.04312414402862941,
+    "days": 34,
+    "asof": "2026-12-22"
    }
   ],
   "score_summary": {
    "all": {
     "count": 9,
     "scored": 9,
-    "beat": 4,
-    "avg_edge": -0.0424846279315601
+    "beat": 3,
+    "avg_edge": -0.03590386322069897
    },
    "followed": {
     "count": 9,
     "scored": 9,
-    "beat": 4,
-    "avg_edge": -0.0424846279315601
+    "beat": 3,
+    "avg_edge": -0.03590386322069897
    },
    "skipped": {
     "count": 0,
@@ -1744,10 +1673,10 @@
    "mode": "account",
    "since": "2026-03-27",
    "report_date": "2026-12-16",
-   "mine": 1040.12,
-   "sp500": 1092.38,
-   "edge": -52.26,
-   "spy_shares": 1.4933894408899588,
+   "mine": 1028.75,
+   "sp500": 1088.23,
+   "edge": -59.48,
+   "spy_shares": 1.4933894608488927,
    "deposited": 1100.94
   }
  },
