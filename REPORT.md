@@ -1,7 +1,7 @@
 # Paper trading scoreboard
 
 Each strategy started with **$100** of paper money on 2026-11-02.
-Last update: Dec 22, 2026 23:01 UTC · Bitcoin $48,603.28 · US stock market closed
+Last update: Dec 22, 2026 23:01 UTC · Bitcoin $48,599.56 · US stock market closed
 
 ## SpaceX watch (SPCX)
 
@@ -59,7 +59,7 @@ You'll get a GitHub notification for: a move of 5% or more in a day, crossing th
 | 23 | Microsoft trend (200 day) | Static rule | Stock | $83.90 | -$16.10 (-16.1%) | 3 |
 | 24 | Tesla trend (200 day) | Static rule | Stock | $67.09 | -$32.91 (-32.9%) | 11 |
 | 25 | Nvidia buy & hold | Hold | Stock | $65.75 | -$34.25 (-34.3%) | 1 |
-| 26 | Bitcoin buy & hold | Hold | Bitcoin | $62.75 | -$37.25 (-37.2%) | 1 |
+| 26 | Bitcoin buy & hold | Hold | Bitcoin | $62.75 | -$37.25 (-37.3%) | 1 |
 
 ## Holding vs trading, same asset
 
