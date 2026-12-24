@@ -73,3 +73,4 @@ time_utc,strategy,side,symbol,qty,price,strategy_cash_after
 2026-12-21 14:31,Microsoft trend (200 day),BUY,MSFT,0.18190706,462.32,0.44
 2026-12-21 14:31,Tesla trend (200 day),BUY,TSLA,0.17016608,403.78,0.36
 2026-12-24 00:01,Bitcoin trend bot (5/20 day),BUY,BTC/USD,0.00206846,47054.37,2.43
+2026-12-24 14:31,S&P 500 trend (200 day),BUY,SPY,0.12468066,736.68,0.48
