@@ -1,7 +1,7 @@
 # Paper trading scoreboard
 
 Each strategy started with **$100** of paper money on 2026-11-02.
-Last update: Dec 27, 2026 13:01 UTC · Bitcoin $49,766.15 · US stock market closed
+Last update: Dec 27, 2026 13:01 UTC · Bitcoin $49,772.54 · US stock market closed
 
 ## SpaceX watch (SPCX)
 
@@ -41,7 +41,7 @@ You'll get a GitHub notification for: a move of 5% or more in a day, crossing th
 | 5 | SpaceX buy & hold | Hold | Stock | $109.36 | +$9.36 (+9.4%) | 1 |
 | 6 | SpaceX trend (50 day) | Static rule | Stock | $107.09 | +$7.09 (+7.1%) | 1 |
 | 7 | Amazon trend (200 day) | Static rule | Stock | $106.91 | +$6.91 (+6.9%) | 3 |
-| 8 | Bitcoin trend bot (5/20 day) | Static rule | Bitcoin | $105.37 | +$5.37 (+5.4%) | 1 |
+| 8 | Bitcoin trend bot (5/20 day) | Static rule | Bitcoin | $105.38 | +$5.38 (+5.4%) | 1 |
 | 9 | Apple buy & hold | Hold | Stock | $102.68 | +$2.68 (+2.7%) | 1 |
 | 10 | Apple trend (200 day) | Static rule | Stock | $102.68 | +$2.68 (+2.7%) | 1 |
 | 11 | Anthropic trend (50 day) | Static rule | Stock | $100.00 | +$0.00 (+0.0%) | 0 |
@@ -65,7 +65,7 @@ You'll get a GitHub notification for: a move of 5% or more in a day, crossing th
 
 | Asset | Buy & hold | With trading rule | Better so far |
 |---|---:|---:|---|
-| Bitcoin | $64.20 | $105.37 | trading |
+| Bitcoin | $64.20 | $105.38 | trading |
 | S&P 500 | $97.65 | $92.75 | holding |
 | Apple | $102.68 | $102.68 | about even |
 | Microsoft | $89.96 | $85.35 | holding |
@@ -75,7 +75,7 @@ You'll get a GitHub notification for: a move of 5% or more in a day, crossing th
 | SpaceX | $109.36 | $107.09 | holding |
 | Anthropic | $149.03 | $100.00 | holding |
 
-**All together:** $2,583.29 from $2,600 (-16.71)
+**All together:** $2,583.32 from $2,600 (-16.68)
 
 ## What each one is doing
 
@@ -86,7 +86,7 @@ You'll get a GitHub notification for: a move of 5% or more in a day, crossing th
 - **SpaceX buy & hold:** SPCX $108.85, cash $0.51. Holding.
 - **SpaceX trend (50 day):** SPCX $106.58, cash $0.51. Signal: in the market (price $155.13 vs 50d avg $141.57).
 - **Amazon trend (200 day):** AMZN $106.39, cash $0.52. Signal: in the market (price $274.28 vs 200d avg $250.88).
-- **Bitcoin trend bot (5/20 day):** BTC/USD $102.94, cash $2.43. Signal: in the market (5d avg $48,668.48 vs 20d avg $47,014.47).
+- **Bitcoin trend bot (5/20 day):** BTC/USD $102.95, cash $2.43. Signal: in the market (5d avg $48,668.48 vs 20d avg $47,014.47).
 - **Apple buy & hold:** AAPL $102.17, cash $0.51. Holding.
 - **Apple trend (200 day):** AAPL $102.17, cash $0.51. Signal: in the market (price $345.83 vs 200d avg $311.92).
 - **Anthropic trend (50 day):** cash $100.00. Not enough price history (25/50 days).
