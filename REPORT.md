@@ -1,7 +1,7 @@
 # Paper trading scoreboard
 
 Each strategy started with **$100** of paper money on 2026-11-02.
-Last update: Dec 28, 2026 03:31 UTC · Bitcoin $48,516.70 · US stock market closed
+Last update: Dec 28, 2026 04:01 UTC · Bitcoin $48,515.08 · US stock market closed
 
 ## SpaceX watch (SPCX)
 
@@ -75,7 +75,7 @@ You'll get a GitHub notification for: a move of 5% or more in a day, crossing th
 | SpaceX | $109.36 | $107.09 | holding |
 | Anthropic | $149.03 | $100.00 | holding |
 
-**All together:** $2,579.00 from $2,600 (-21.00)
+**All together:** $2,578.99 from $2,600 (-21.01)
 
 ## What each one is doing
 
