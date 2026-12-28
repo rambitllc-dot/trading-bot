@@ -1,7 +1,7 @@
 # Paper trading scoreboard
 
 Each strategy started with **$100** of paper money on 2026-11-02.
-Last update: Dec 28, 2026 22:31 UTC · Bitcoin $48,567.29 · US stock market closed
+Last update: Dec 28, 2026 23:01 UTC · Bitcoin $48,573.40 · US stock market closed
 
 ## SpaceX watch (SPCX)
 
@@ -41,7 +41,7 @@ You'll get a GitHub notification for: a move of 5% or more in a day, crossing th
 | 5 | SpaceX buy & hold | Hold | Stock | $108.88 | +$8.88 (+8.9%) | 1 |
 | 6 | Amazon trend (200 day) | Static rule | Stock | $106.96 | +$6.96 (+7.0%) | 3 |
 | 7 | SpaceX trend (50 day) | Static rule | Stock | $106.62 | +$6.62 (+6.6%) | 1 |
-| 8 | Bitcoin trend bot (5/20 day) | Static rule | Bitcoin | $102.89 | +$2.89 (+2.9%) | 1 |
+| 8 | Bitcoin trend bot (5/20 day) | Static rule | Bitcoin | $102.90 | +$2.90 (+2.9%) | 1 |
 | 9 | Apple buy & hold | Hold | Stock | $102.21 | +$2.21 (+2.2%) | 1 |
 | 10 | Apple trend (200 day) | Static rule | Stock | $102.20 | +$2.20 (+2.2%) | 1 |
 | 11 | Anthropic trend (50 day) | Static rule | Stock | $100.00 | +$0.00 (+0.0%) | 0 |
@@ -65,7 +65,7 @@ You'll get a GitHub notification for: a move of 5% or more in a day, crossing th
 
 | Asset | Buy & hold | With trading rule | Better so far |
 |---|---:|---:|---|
-| Bitcoin | $62.71 | $102.89 | trading |
+| Bitcoin | $62.71 | $102.90 | trading |
 | S&P 500 | $97.47 | $92.59 | holding |
 | Apple | $102.21 | $102.20 | about even |
 | Microsoft | $89.37 | $84.80 | holding |
@@ -75,7 +75,7 @@ You'll get a GitHub notification for: a move of 5% or more in a day, crossing th
 | SpaceX | $108.88 | $106.62 | holding |
 | Anthropic | $146.27 | $100.00 | holding |
 
-**All together:** $2,565.36 from $2,600 (-34.64)
+**All together:** $2,565.38 from $2,600 (-34.62)
 
 ## What each one is doing
 
@@ -86,7 +86,7 @@ You'll get a GitHub notification for: a move of 5% or more in a day, crossing th
 - **SpaceX buy & hold:** SPCX $108.37, cash $0.51. Holding.
 - **Amazon trend (200 day):** AMZN $106.44, cash $0.52. Signal: in the market (price $274.28 vs 200d avg $250.88).
 - **SpaceX trend (50 day):** SPCX $106.11, cash $0.51. Signal: in the market (price $155.13 vs 50d avg $141.57).
-- **Bitcoin trend bot (5/20 day):** BTC/USD $100.46, cash $2.43. Signal: in the market (5d avg $48,923.28 vs 20d avg $47,106.71).
+- **Bitcoin trend bot (5/20 day):** BTC/USD $100.47, cash $2.43. Signal: in the market (5d avg $48,923.28 vs 20d avg $47,106.71).
 - **Apple buy & hold:** AAPL $101.70, cash $0.51. Holding.
 - **Apple trend (200 day):** AAPL $101.69, cash $0.51. Signal: in the market (price $345.83 vs 200d avg $311.92).
 - **Anthropic trend (50 day):** cash $100.00. Not enough price history (25/50 days).
@@ -116,7 +116,7 @@ Guessing if each 15-minute candle closes up or down. A win pays 0.8x the bet, so
 
 | Method | Type | Bets | Win rate | $100 is now | Worst drop |
 |---|---|---:|---:|---:|---:|
-| Reversal: bet against unusually big moves | Static (one fixed method) | 739 | 52.1% | $4.70 | -98% |
+| Reversal: bet against unusually big moves | Static (one fixed method) | 740 | 52.0% | $4.46 | -98% |
 | Coin flip (luck benchmark) | Luck benchmark | 531 | 47.1% | $1.00 (ran out) | -99% |
 | Session momentum: follow the busiest hour's direction | Static (one fixed method) | 757 | 49.9% | $0.99 (ran out) | -99% |
 | Trend: bet with the 1-hour trend when the last candle agrees | Static (one fixed method) | 496 | 46.4% | $0.98 (ran out) | -99% |
