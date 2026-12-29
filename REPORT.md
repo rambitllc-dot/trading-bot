@@ -1,7 +1,7 @@
 # Paper trading scoreboard
 
 Each strategy started with **$100** of paper money on 2026-11-02.
-Last update: Dec 29, 2026 23:01 UTC · Bitcoin $48,035.83 · US stock market closed
+Last update: Dec 29, 2026 23:31 UTC · Bitcoin $48,053.00 · US stock market closed
 
 ## SpaceX watch (SPCX)
 
@@ -43,7 +43,7 @@ You'll get a GitHub notification for: a move of 5% or more in a day, crossing th
 | 7 | SpaceX trend (50 day) | Static rule | Stock | $106.61 | +$6.61 (+6.6%) | 1 |
 | 8 | Apple buy & hold | Hold | Stock | $102.09 | +$2.09 (+2.1%) | 1 |
 | 9 | Apple trend (200 day) | Static rule | Stock | $102.09 | +$2.09 (+2.1%) | 1 |
-| 10 | Bitcoin trend bot (5/20 day) | Static rule | Bitcoin | $101.79 | +$1.79 (+1.8%) | 1 |
+| 10 | Bitcoin trend bot (5/20 day) | Static rule | Bitcoin | $101.83 | +$1.83 (+1.8%) | 1 |
 | 11 | Anthropic trend (50 day) | Static rule | Stock | $100.00 | +$0.00 (+0.0%) | 0 |
 | 12 | S&P 500 equal weight (RSP) buy & hold | Hold | ETF | $98.95 | -$1.05 (-1.1%) | 1 |
 | 13 | RSI dip-buying (S&P 500) | Static rule | ETF | $97.59 | -$2.41 (-2.4%) | 4 |
@@ -59,13 +59,13 @@ You'll get a GitHub notification for: a move of 5% or more in a day, crossing th
 | 23 | Microsoft trend (200 day) | Static rule | Stock | $84.44 | -$15.56 (-15.6%) | 3 |
 | 24 | Nvidia buy & hold | Hold | Stock | $68.10 | -$31.90 (-31.9%) | 1 |
 | 25 | Tesla trend (200 day) | Static rule | Stock | $65.71 | -$34.29 (-34.3%) | 11 |
-| 26 | Bitcoin buy & hold | Hold | Bitcoin | $62.05 | -$37.95 (-38.0%) | 1 |
+| 26 | Bitcoin buy & hold | Hold | Bitcoin | $62.07 | -$37.93 (-37.9%) | 1 |
 
 ## Holding vs trading, same asset
 
 | Asset | Buy & hold | With trading rule | Better so far |
 |---|---:|---:|---|
-| Bitcoin | $62.05 | $101.79 | trading |
+| Bitcoin | $62.07 | $101.83 | trading |
 | S&P 500 | $97.13 | $92.26 | holding |
 | Apple | $102.09 | $102.09 | about even |
 | Microsoft | $89.00 | $84.44 | holding |
@@ -75,7 +75,7 @@ You'll get a GitHub notification for: a move of 5% or more in a day, crossing th
 | SpaceX | $108.87 | $106.61 | holding |
 | Anthropic | $143.39 | $100.00 | holding |
 
-**All together:** $2,555.42 from $2,600 (-44.58)
+**All together:** $2,555.48 from $2,600 (-44.52)
 
 ## What each one is doing
 
@@ -88,7 +88,7 @@ You'll get a GitHub notification for: a move of 5% or more in a day, crossing th
 - **SpaceX trend (50 day):** SPCX $106.10, cash $0.51. Signal: in the market (price $154.45 vs 50d avg $141.69).
 - **Apple buy & hold:** AAPL $101.58, cash $0.51. Holding.
 - **Apple trend (200 day):** AAPL $101.58, cash $0.51. Signal: in the market (price $343.81 vs 200d avg $312.37).
-- **Bitcoin trend bot (5/20 day):** BTC/USD $99.36, cash $2.43. Signal: in the market (5d avg $49,315.43 vs 20d avg $47,190.50).
+- **Bitcoin trend bot (5/20 day):** BTC/USD $99.40, cash $2.43. Signal: in the market (5d avg $49,315.43 vs 20d avg $47,190.50).
 - **Anthropic trend (50 day):** cash $100.00. Not enough price history (26/50 days).
 - **S&P 500 equal weight (RSP) buy & hold:** RSP $98.44, cash $0.51. Holding.
 - **RSI dip-buying (S&P 500):** cash $97.59. In cash, waiting for a dip (RSI-2 74, buys below 10).
@@ -104,7 +104,7 @@ You'll get a GitHub notification for: a move of 5% or more in a day, crossing th
 - **Microsoft trend (200 day):** MSFT $84.00, cash $0.44. Signal: in the market (price $463.73 vs 200d avg $449.40).
 - **Nvidia buy & hold:** NVDA $67.59, cash $0.51. Holding.
 - **Tesla trend (200 day):** TSLA $65.35, cash $0.36. Signal: in the market (price $385.65 vs 200d avg $378.85).
-- **Bitcoin buy & hold:** BTC/USD $59.66, cash $2.39. Holding.
+- **Bitcoin buy & hold:** BTC/USD $59.68, cash $2.39. Holding.
 
 ## 15-minute Bitcoin betting test (paper)
 
