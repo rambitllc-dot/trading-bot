@@ -1,7 +1,7 @@
 # Paper trading scoreboard
 
 Each strategy started with **$100** of paper money on 2026-11-02.
-Last update: Dec 30, 2026 01:01 UTC · Bitcoin $48,112.12 · US stock market closed
+Last update: Dec 30, 2026 01:31 UTC · Bitcoin $48,110.45 · US stock market closed
 
 ## SpaceX watch (SPCX)
 
@@ -43,7 +43,7 @@ You'll get a GitHub notification for: a move of 5% or more in a day, crossing th
 | 7 | SpaceX trend (50 day) | Static rule | Stock | $106.61 | +$6.61 (+6.6%) | 1 |
 | 8 | Apple buy & hold | Hold | Stock | $102.09 | +$2.09 (+2.1%) | 1 |
 | 9 | Apple trend (200 day) | Static rule | Stock | $102.09 | +$2.09 (+2.1%) | 1 |
-| 10 | Bitcoin trend bot (5/20 day) | Static rule | Bitcoin | $101.95 | +$1.95 (+1.9%) | 1 |
+| 10 | Bitcoin trend bot (5/20 day) | Static rule | Bitcoin | $101.94 | +$1.94 (+1.9%) | 1 |
 | 11 | Anthropic trend (50 day) | Static rule | Stock | $100.00 | +$0.00 (+0.0%) | 0 |
 | 12 | S&P 500 equal weight (RSP) buy & hold | Hold | ETF | $98.95 | -$1.05 (-1.1%) | 1 |
 | 13 | RSI dip-buying (S&P 500) | Static rule | ETF | $97.59 | -$2.41 (-2.4%) | 4 |
@@ -65,7 +65,7 @@ You'll get a GitHub notification for: a move of 5% or more in a day, crossing th
 
 | Asset | Buy & hold | With trading rule | Better so far |
 |---|---:|---:|---|
-| Bitcoin | $62.14 | $101.95 | trading |
+| Bitcoin | $62.14 | $101.94 | trading |
 | S&P 500 | $97.13 | $92.26 | holding |
 | Apple | $102.09 | $102.09 | about even |
 | Microsoft | $89.00 | $84.44 | holding |
@@ -88,7 +88,7 @@ You'll get a GitHub notification for: a move of 5% or more in a day, crossing th
 - **SpaceX trend (50 day):** SPCX $106.10, cash $0.51. Signal: in the market (price $154.51 vs 50d avg $141.86).
 - **Apple buy & hold:** AAPL $101.58, cash $0.51. Holding.
 - **Apple trend (200 day):** AAPL $101.58, cash $0.51. Signal: in the market (price $343.42 vs 200d avg $312.84).
-- **Bitcoin trend bot (5/20 day):** BTC/USD $99.52, cash $2.43. Signal: in the market (5d avg $49,084.71 vs 20d avg $47,070.49).
+- **Bitcoin trend bot (5/20 day):** BTC/USD $99.51, cash $2.43. Signal: in the market (5d avg $49,084.71 vs 20d avg $47,070.49).
 - **Anthropic trend (50 day):** cash $100.00. Not enough price history (27/50 days).
 - **S&P 500 equal weight (RSP) buy & hold:** RSP $98.44, cash $0.51. Holding.
 - **RSI dip-buying (S&P 500):** cash $97.59. In cash, waiting for a dip (RSI-2 44, buys below 10).
@@ -116,7 +116,7 @@ Guessing if each 15-minute candle closes up or down. A win pays 0.8x the bet, so
 
 | Method | Type | Bets | Win rate | $100 is now | Worst drop |
 |---|---|---:|---:|---:|---:|
-| Reversal: bet against unusually big moves | Static (one fixed method) | 753 | 52.5% | $5.67 | -98% |
+| Reversal: bet against unusually big moves | Static (one fixed method) | 754 | 52.5% | $5.89 | -98% |
 | Coin flip (luck benchmark) | Luck benchmark | 531 | 47.1% | $1.00 (ran out) | -99% |
 | Session momentum: follow the busiest hour's direction | Static (one fixed method) | 757 | 49.9% | $0.99 (ran out) | -99% |
 | Trend: bet with the 1-hour trend when the last candle agrees | Static (one fixed method) | 496 | 46.4% | $0.98 (ran out) | -99% |
